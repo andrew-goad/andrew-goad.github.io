@@ -98,9 +98,9 @@
     {
       "path": "portfolio/index.html",
       "source": "portfolio/index.html",
-      "bytes": 165081,
-      "sha256": "900a6b39c8c72afd96223e30f0e6d86d94e1af6af36d855eb304c37b449817b1",
-      "git_blob_sha1": "1ae5a70ca0394ec8c5a09a5eaa74f17072c9b8d6"
+      "bytes": 686,
+      "sha256": "6738cd14368773eef9e541d51a0c1bff37d7933b047136eaa6006c4ce354ee19",
+      "git_blob_sha1": "eb855e3280f97c9c64119b4795776a8b45492d55"
     },
     {
       "path": "portfolio/leadership-cases.html",
