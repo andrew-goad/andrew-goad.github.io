@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "repository": "andrew-goad/andrew-goad.github.io",
+  "baseline_head": "94b104fdca947609e98c419e4b66eaa7b330bca0",
+  "status": "PRIVATE_P3_DISCLOSURE_REVISION; NOT PUBLISHED",
+  "baseline_source_files": [
+    {
+      "source": "README.md",
+      "bytes": 390,
+      "sha256": "8ba6b42ab7140fdadcbb4ddf62638f84181a6a6f4e5f15ff58458db37952abae",
+      "git_blob_sha1": "1b1046f2e7c01e7c2c62677ee3f87d0743d50ba3"
+    },
+    {
+      "source": "portfolio-preview.png",
+      "bytes": 59460,
+      "sha256": "45a163cae363ec2d6f1d3959175770221e7df3984f9609eeebf3041b000a672c",
+      "git_blob_sha1": "b779d7858658e9e06cae3d97887afec2fa555bfc"
+    }
+  ],
+  "files": [
+    {
+      "path": "FONT_NOTICES.txt",
+      "source": "FONT_NOTICES.txt",
+      "bytes": 21720,
+      "sha256": "0f2770a98528a66dcb84dce55e544e998a82649f93fd926ecdd4d565226006bb",
+      "git_blob_sha1": "21bbc80a9daa789083bac65df2806b3b92fd9471"
+    },
+    {
+      "path": "README.md",
+      "source": "README.md",
+      "bytes": 390,
+      "sha256": "8ba6b42ab7140fdadcbb4ddf62638f84181a6a6f4e5f15ff58458db37952abae",
+      "git_blob_sha1": "1b1046f2e7c01e7c2c62677ee3f87d0743d50ba3"
+    },
+    {
+      "path": "START_HERE.html",
+      "source": "START_HERE.html",
+      "bytes": 4613,
+      "sha256": "6d837dcc76302253f14220c6a83c06f8d96caea3e6adbc5baecfeb3f463dc47b",
+      "git_blob_sha1": "7c0480a2be9557e0057ffcda2c3be9bfb4ceac4f"
+    },
+    {
+      "path": "index.html",
+      "source": "index.html",
+      "bytes": 165107,
+      "sha256": "eaa5fd591da8c1335a93ba06030cf76bc1c236fd2c5d15a7f4457935df019d1f",
+      "git_blob_sha1": "fc1d7f815a92542c56404f1962d62e8f7ac61a45"
+    },
+    {
+      "path": "portfolio-preview.png",
+      "source": "portfolio-preview.png",
+      "bytes": 59460,
+      "sha256": "45a163cae363ec2d6f1d3959175770221e7df3984f9609eeebf3041b000a672c",
+      "git_blob_sha1": "b779d7858658e9e06cae3d97887afec2fa555bfc"
+    },
+    {
+      "path": "portfolio/ai-evidence.html",
+      "source": "portfolio/ai-evidence.html",
+      "bytes": 25348,
+      "sha256": "f58e2b10c21c8e4fa255be350ccf57d327487f1a550593cfc2093e64f5e9da8f",
+      "git_blob_sha1": "ce68f0240ee61d9807a4971d06241404a7358fc0"
+    },
+    {
+      "path": "portfolio/assets/evidence-stories.css",
+      "source": "portfolio/assets/evidence-stories.css",
+      "bytes": 11561,
+      "sha256": "9a0a32eca5753442ae07464048008b93c9b470455de965e31fcee2dda15b99df",
+      "git_blob_sha1": "93c7d112e7eb2ef60fea8962e7d9b9a6ba1d6586"
+    },
+    {
+      "path": "portfolio/assets/evidence-stories.js",
+      "source": "portfolio/assets/evidence-stories.js",
+      "bytes": 10204,
+      "sha256": "48526606004a01dc104fe3de1205e40ae01b0181018126bf75f86f98dbaf8060",
+      "git_blob_sha1": "e03b3b0d41fe51f1dc253f0422f25c15ec5d8a5d"
+    },
+    {
+      "path": "portfolio/assets/leadership/Chat_Continuity_Page_25_Controls_and_Campaign_Evidence.png",
+      "source": "portfolio/assets/leadership/Chat_Continuity_Page_25_Controls_and_Campaign_Evidence.png",
+      "bytes": 219891,
+      "sha256": "d7ba85915e2479a32c7cf4557e37a442002d108e9830003ead15fb6c335297f7",
+      "git_blob_sha1": "6804617b28fa7118e36570e5c002777f746ee387"
+    },
+    {
+      "path": "portfolio/assets/leadership/HITL_Page_28_Verify_and_Reconcile.png",
+      "source": "portfolio/assets/leadership/HITL_Page_28_Verify_and_Reconcile.png",
+      "bytes": 122434,
+      "sha256": "c481de525b98d632ece5fcba643489cc08b6f9c3c2db877fefa2904892af5e87",
+      "git_blob_sha1": "3e06843f0cb782e99811b4d5948c33e6ef403363"
+    },
+    {
+      "path": "portfolio/evidence-stories.html",
+      "source": "portfolio/evidence-stories.html",
+      "bytes": 16270,
+      "sha256": "85a65f989558ee4f03f852ec4248eaefd3f3b07d3d58fc12b41d054414c231bb",
+      "git_blob_sha1": "4bfe33a7abf13a3c72adb668a9693d4cf10c7c7e"
+    },
+    {
+      "path": "portfolio/index.html",
+      "source": "portfolio/index.html",
+      "bytes": 165030,
+      "sha256": "edc06ea2b3efffb2a9f2510cbd4cdbf9b8d138c403413990e762d09201b079cf",
+      "git_blob_sha1": "166f10a871b39622087eec873c28cb187f57e66a"
+    },
+    {
+      "path": "portfolio/leadership-cases.html",
+      "source": "portfolio/leadership-cases.html",
+      "bytes": 5094,
+      "sha256": "bec46e261e41a6f984a2b98701612ae7d321e60d5dbed10a43521006c4067443",
+      "git_blob_sha1": "25cb785a0052655bde10d6d3f56690ee46ba6793"
+    },
+    {
+      "path": "portfolio/portfolio-preview.png",
+      "source": "portfolio/portfolio-preview.png",
+      "bytes": 59460,
+      "sha256": "45a163cae363ec2d6f1d3959175770221e7df3984f9609eeebf3041b000a672c",
+      "git_blob_sha1": "b779d7858658e9e06cae3d97887afec2fa555bfc"
+    },
+    {
+      "path": "portfolio/presentations/Human_in_the_Loop_Analytical_Leadership.pdf",
+      "source": "portfolio/presentations/Human_in_the_Loop_Analytical_Leadership.pdf",
+      "bytes": 3828369,
+      "sha256": "29df08e5365846b107edfe49c2a332d4e5bb44fc94d53a5b6bf2dc71a05aa372",
+      "git_blob_sha1": "bd454aea430799bd06e44c7ea094382b73b3ad16"
+    },
+    {
+      "path": "portfolio/presentations/Human_in_the_Loop_Analytical_Leadership_LinkedIn_Carousel.pdf",
+      "source": "portfolio/presentations/Human_in_the_Loop_Analytical_Leadership_LinkedIn_Carousel.pdf",
+      "bytes": 1208024,
+      "sha256": "bebac79695b60884cc5115af7fce595c056683622e2fd7b43c4d32a7191c40cd",
+      "git_blob_sha1": "e1f9e500b192a98bf1f2968f7e406dcfe08e0e4a"
+    },
+    {
+      "path": "portfolio/presentations/When_the_Chat_Ends_Case_Study.pdf",
+      "source": "portfolio/presentations/When_the_Chat_Ends_Case_Study.pdf",
+      "bytes": 491938,
+      "sha256": "4858f549d076b9da18600ce539d2efaf35b2bd8b27f2faf6591c4826ffb6527f",
+      "git_blob_sha1": "1eab5d8139814bf55f2ffe5c9d275632323ae93d"
+    }
+  ],
+  "reviewed_baseline_source_changes": []
+}

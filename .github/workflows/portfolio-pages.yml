@@ -1,0 +1,47 @@
+name: Verify and publish the portfolio
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Enforce the curated public conversation boundary
+        run: python3 -B publication/check_conversation_boundary.py --root .
+      - name: Assemble only the complete reviewed public file list
+        run: python3 -B publication/assemble_portfolio_pages.py --checkout . --manifest publication/portfolio-P3-pages-allowlist.json --output ../portfolio-pages --receipt ../portfolio-pages-receipt.json
+      - name: Check the assembled publication conversation boundary
+        run: python3 -B publication/check_conversation_boundary.py --root . --artifact ../portfolio-pages
+      - name: Package the verified portfolio
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ../portfolio-pages
+
+  deploy:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the verified artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

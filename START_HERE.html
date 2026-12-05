@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lending decisions you can trace · Andrew R. Goad</title>
+<style>
+:root { color-scheme: light }
+* { box-sizing: border-box }
+body { margin: 0; background: #f8f7f0; color: #153b3d; font: 1.04rem/1.55 "Segoe UI", Arial, sans-serif }
+header, main, footer { width: min(1040px,100%); margin: auto; padding-inline: clamp(1.15rem,4.7vw,3.7rem) }
+header { margin-top: clamp(1.5rem,5vw,3.8rem) }
+header div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #c7d1c8; padding-bottom: .8rem }
+header span, footer { font-size: .88rem; color: #495b5d }
+main { padding-block: clamp(2.1rem,5vw,4rem) 1.7rem }
+h1,h2,p { margin: 0 }
+h1,h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; letter-spacing: -.035em; line-height: 1.09 }
+h1 { font-size: clamp(2.25rem,5.7vw,4.1rem); margin-bottom: .65rem }
+main>p { max-width: 73ch; color: #455f60 }
+a { color: #075b50; text-underline-offset: .18em }
+a:focus-visible { outline: 3px solid #a35e17; outline-offset: 3px }
+.choices,.projects { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(.65rem,2.3vw,1.9rem) }
+.choices { margin: 1.4rem 0 1rem }
+.open { min-width: 0; display: block; background: #173d3c; color: #fff; text-decoration: none; padding: .75rem clamp(.6rem,2.3vw,1.5rem); border-radius: 3px; line-height: 1.25 }
+.open:hover { background: #005b50 }
+.open small { display: block; margin-top: .22rem; font-size: .85rem; color: #e4f2ec }
+.projects { margin-bottom: 1.6rem }
+article { background: #fffef9; padding: clamp(1.2rem,2.5vw,2rem); border: 1px solid #c6d0c7; border-top: 3px solid #176b60 }
+h2 { font-size: clamp(1.65rem,3vw,2.24rem); margin: 0 0 .8rem }
+article p { margin: 0 0 1rem }
+.support { border-top: 1px solid #c7d1c8; padding-top: .9rem; font-size: .94rem; color: #425b5c }
+.support p+p { margin-top: .45rem }
+footer { padding-bottom: 2rem }
+.skip { position: fixed; top: .5rem; left: .5rem; z-index: 2; transform: translateY(-175%); background: white; padding: .6rem 1rem; }
+.skip:focus { transform: none }
+@media(max-width:660px) { .projects { grid-template-columns: 1fr } }
+@media print { .skip { display: none } .open { color: #153b3d; border: 1px solid #153b3d } .open small { color: #455f60 } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+<header><div><strong>Andrew R. Goad</strong><span>Lending studies</span></div></header>
+<main id="main-content" tabindex="-1">
+<h1>Lending decisions you can trace</h1>
+<p>Follow a policy change to the borrower who receives an offer, or a merchant financing decision through 120 days of collections.</p>
+<nav class="choices" aria-label="Choose a financing study">
+<a class="open" href="/credit_decisioning_strategy/index.html"><strong>Explore CDS →</strong><small>Consumer credit</small></a>
+<a class="open" href="/merchant-sales-based-financing-strategy-simulator/index.html"><strong>Explore MSBF →</strong><small>Merchant financing</small></a>
+</nav>
+<div class="projects">
+<article><h2>Credit Decisioning Strategy Simulator</h2><p>On standard requests, the challenger made 589 more offers and reduced projected contribution after capital by $4.51M. On larger requests it increased contribution by $6.04M under the same budget. Each comparison covers 50,000 matched applications.</p><a href="/credit_decisioning_strategy/portfolio.html#recorded-comparisons">Compare standard and larger requests →</a></article>
+<article><h2>Merchant Sales-Based Financing</h2><p>In the original Local DBeaver study of 750 applications, all 27 stress advances paid by day 120. The campaign still projected a $22,418.64 loss after acquisition. Explore the approved advances, priced reviews and daily payments behind the results.</p><a href="/merchant-sales-based-financing-strategy-simulator/portfolio.html?study=take4&amp;app=462#monitor">Compare two funded payment paths →</a></article>
+</div>
+<div class="support"><p><a href="portfolio/index.html">Meet Andrew and explore all six projects.</a> The other four projects and career documents open their existing public editions.</p><p><a href="/credit_decisioning_strategy/SOURCE_NOTICE.md">CDS source notice</a> · <a href="/merchant-sales-based-financing-strategy-simulator/SOURCE_NOTICE.md">MSBF source notice</a> · <a href="FONT_NOTICES.txt">Font notices</a></p></div>
+</main>
+<footer>Study edition · December 3, 2026</footer>
+</body></html>
