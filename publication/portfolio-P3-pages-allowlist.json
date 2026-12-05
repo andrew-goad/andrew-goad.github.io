@@ -42,9 +42,9 @@
     {
       "path": "index.html",
       "source": "index.html",
-      "bytes": 164594,
-      "sha256": "03239afa719b6aabe0c509b79ccaafdea8d0764c7d4a22a293f1ad3085d4fbeb",
-      "git_blob_sha1": "02c2c6a879b3bba532878ed62c5f0519f3461787"
+      "bytes": 175758,
+      "sha256": "1f36d1434f13fddf56bb5fc96ee2830dd73ca590627a944a1528c11835fd2051",
+      "git_blob_sha1": "01a7dd2b2fe4ee62c21b071aff8f4a8ace64afab"
     },
     {
       "path": "portfolio-preview.png",
@@ -59,6 +59,13 @@
       "bytes": 25348,
       "sha256": "f58e2b10c21c8e4fa255be350ccf57d327487f1a550593cfc2093e64f5e9da8f",
       "git_blob_sha1": "ce68f0240ee61d9807a4971d06241404a7358fc0"
+    },
+    {
+      "path": "portfolio/assets/Andrew_Goad_original.webp",
+      "source": "portfolio/assets/Andrew_Goad_original.webp",
+      "bytes": 48590,
+      "sha256": "2db6ae2b7a5f02abf38b918b691f0d4e9488a2b567f5eaf491a68668bc571434",
+      "git_blob_sha1": "1350992e4ff0af14d7a52154f33a1c376af529b0"
     },
     {
       "path": "portfolio/assets/evidence-stories.css",
