@@ -42,9 +42,9 @@
     {
       "path": "index.html",
       "source": "index.html",
-      "bytes": 165107,
-      "sha256": "eaa5fd591da8c1335a93ba06030cf76bc1c236fd2c5d15a7f4457935df019d1f",
-      "git_blob_sha1": "fc1d7f815a92542c56404f1962d62e8f7ac61a45"
+      "bytes": 165158,
+      "sha256": "7e5b5b3188d2e7a95c0468daebb77b34bf474efbaacf64d5f74581fc28462f0d",
+      "git_blob_sha1": "57008d95f6000beafa749bb734e2aef085258c74"
     },
     {
       "path": "portfolio-preview.png",
@@ -98,9 +98,9 @@
     {
       "path": "portfolio/index.html",
       "source": "portfolio/index.html",
-      "bytes": 165030,
-      "sha256": "edc06ea2b3efffb2a9f2510cbd4cdbf9b8d138c403413990e762d09201b079cf",
-      "git_blob_sha1": "166f10a871b39622087eec873c28cb187f57e66a"
+      "bytes": 165081,
+      "sha256": "900a6b39c8c72afd96223e30f0e6d86d94e1af6af36d855eb304c37b449817b1",
+      "git_blob_sha1": "1ae5a70ca0394ec8c5a09a5eaa74f17072c9b8d6"
     },
     {
       "path": "portfolio/leadership-cases.html",
