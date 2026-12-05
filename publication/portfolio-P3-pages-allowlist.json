@@ -42,9 +42,9 @@
     {
       "path": "index.html",
       "source": "index.html",
-      "bytes": 165123,
-      "sha256": "7b74c172b33b5541c21d12c2d7b6ba06758930a3908c3d419cd7dde90507b3c7",
-      "git_blob_sha1": "7f47c46af6958435b87a476ee30cd9061a7a3a5f"
+      "bytes": 164594,
+      "sha256": "03239afa719b6aabe0c509b79ccaafdea8d0764c7d4a22a293f1ad3085d4fbeb",
+      "git_blob_sha1": "02c2c6a879b3bba532878ed62c5f0519f3461787"
     },
     {
       "path": "portfolio-preview.png",
