@@ -1,0 +1,11 @@
+Narration by Andrew Goad
+
+The lender priced two counteroffers. Which one actually put money into a business?
+
+Merchant three asked for fifty-four hundred dollars. The lender authorized twenty-five hundred. The business agreed to repay three thousand two hundred thirty dollars and thirty-six cents. A share of its daily sales paid that balance down to zero on day sixty-one.
+
+Merchant one had a six-thousand-dollar proposal. An underwriter still needed to assess whether the business could carry the payment and the total repayment. No money went out.
+
+We can check that distinction in the booking records. In a separate database test, an attempt to put a thousand dollars on an inactive account was rejected.
+
+Across both scenarios, all one hundred fifty authorizations funded. None of the two hundred sixty-five referrals did. Only the funded accounts entered daily monitoring.

@@ -10,8 +10,8 @@
   "retained": [
     "analytical daily/account/source histories",
     "narration transcripts and captions",
-    "technical SQL, data, guides, notices, licenses",
-    "individually reviewed curated excerpts and presentations"
+    "reviewed data, guides, notices and licenses",
+    "named selected code and illustrative excerpts under the SP2 disclosure register"
   ],
   "separate_review": [
     "PDF annotations/attachments",
@@ -20,5 +20,5 @@
     "uploaded release assets",
     "shared links/forks/caches"
   ],
-  "authority": "Private P3 proposal only; publication and historical withdrawal require owner action."
+  "authority": "SP2 private review candidate; working-conversation exclusion continues; public cutover remains gated."
 }

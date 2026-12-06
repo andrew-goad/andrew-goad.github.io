@@ -1,0 +1,13 @@
+Narration by Andrew Goad
+
+Both versions of this request clear the lender’s return target. So why did only one get funded?
+
+This business needed working capital. The lender could see all thirty days of sales. In the baseline case, the bank balance was negative on fifteen of those days.
+
+The merchant would receive seventeen thousand seven hundred dollars and agree to repay just over twenty-one thousand. To finish in ninety days, it would need to pay about two hundred thirty-eight dollars a day. That was more than the agreed share of its average sales would bring in, so the lender tested affordability at the higher amount.
+
+For automatic approval, the lender wanted fifteen days of cash on hand. This merchant had nineteen in the baseline case and just seven under stress. Under stress, its ability to withstand disruption also needed review.
+
+About twelve thousand three hundred dollars was exposed over the repayment period. Higher risk and lower assumed recovery pushed modeled loss up by about three hundred seventy-three dollars. Even then, the lender expected to earn about ninety-one dollars more than its minimum after costs and loss. The cash cushion and resilience checks sent the request to an underwriter.
+
+Only the baseline account funded. On day ninety-one the merchant paid another two hundred thirty-eight dollars and sixty-two cents. More than eighty-three hundred dollars was still due past the ninety-day target. That is why the account triggered an alert.

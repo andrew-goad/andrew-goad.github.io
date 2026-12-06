@@ -1,13 +1,29 @@
-# Public disclosure boundary
+# Public demonstration and private implementation
 
-Public editions carry selected leadership explanations, approved excerpts and the technical source/output evidence needed to understand the demonstrations. Complete working conversations are excluded from this edition and preserved as private audit evidence.
+This edition publishes recorded synthetic studies, selected browser calculations, result exports, documentation and explicitly bounded illustrations. It withholds the full CDS, MSBF and Metro 2 native generators, decision/remediation engines, configured source, orchestration and implementation-rich reproduction packages, including translated core-policy copies in Enterprise.
 
-[Selected leadership evidence](https://andrew-goad.github.io/portfolio/ai-evidence.html) · [Human-in-the-Loop account](https://andrew-goad.github.io/portfolio/ai-evidence.html#hitl) · [When the Chat Ends account](https://andrew-goad.github.io/portfolio/ai-evidence.html#chat-ends)
+## What remains public
 
-The next public tree must exclude the exact working-collection directories `Chat_History/` and `docs/project_history/`, including their readers, search indexes, metadata and attachments. The publishing guard checks these named path segments and direct text link targets, including URL-encoded targets. It does not reject ordinary analytical account/daily/source histories, narration transcripts or captions. Those remain part of the technical and accessible experience.
+- Recorded study exploration, search, filtering, individual-record evidence and printing.
+- CDS budget, borrower-pricing and threshold-distance illustrations.
+- MSBF recorded economics and the daily sales-share payment calculator.
+- Named result/payment/receipt verification helpers; native generation and monitoring-policy replays are excluded.
+- The two brief SQL illustrations on pages 17–18 of *When the Chat Ends*, the accepted leadership material and the named short illustrations in existing recorded walkthrough videos.
+- Recorded CDS Module 1 validation views, saved case explanations and original report images, including their selected intermediate risk explanations. MSBF browser evidence, selected data exports and study PDFs remain available.
+- Enterprise's generic reconciliation starter and native SAS review tool, and the separate Survival/Forensic tools.
 
-Curated material is not an assertion that the full conversation is public, nor that a selected excerpt proves every claim in an earlier source. Case-specific technical claims retain their SQL, policy snapshots, recorded outputs and stated limitations. Original licenses, notices and third-party terms remain in force.
+Browser-delivered code, data, formulas and documents remain inspectable and copyable. This boundary does not promise that readers cannot infer rules or independently implement similar ideas.
 
-Run `python3 -B publication/check_conversation_boundary.py --root .` on the complete proposed tracked tree, then include `--artifact <assembled-public-folder>` for the final publication artifact. Existing numerical, link, inventory and build gates still apply. A passing check is bounded to the named collections and direct text links; inspect PDF annotations and compressed archive contents separately.
+## Private reporting workbooks
 
-Current-tree removal and link revision do not erase older Git commits, tags, auto-generated source archives, uploaded release assets, third-party copies or existing shared links. Their disposition is separately recorded for the owner. This private P3 preparation grants no publication, deletion, history-rewrite, access or license authority.
+The exact CDS `Module1_V1_V2_Release_Validation.pbix` and all five editable MSBF Power BI models are retained privately. The public edition does not offer those workbook downloads. Their separately packaged recorded browser evidence remains available; withholding the editable workbooks does not remove accepted receipt explanations or make every intermediate quantity private.
+
+## Native studies
+
+This edition does not offer new native studies for CDS, MSBF or Metro 2. Visitors can investigate recorded studies and use the selected browser tools while the full generators, policy/remediation engines and execution interfaces remain private. Framework, parameter and process explanations demonstrate capabilities without distributing those implementations. A hosted execution option may be considered separately later; this edition makes no availability promise. Future approved pitch videos or screenshots may show the private CDS/MSBF interfaces, without granting access to them.
+
+## Provenance and earlier editions
+
+Historical source identifiers and hashes remain useful provenance without supplying source bodies. The original histories and release assets are to be retained privately during the approved transition. Existing licenses and permissions associated with earlier editions are not retroactively cancelled by this policy. Third-party terms and retained notices remain applicable.
+
+The frozen P3 visitor archive remains a separately identified historical edition; it is not silently modified. Current public files, downloads and anonymous source-withdrawal results require their own acceptance. This document is not a completed-confidentiality assertion.

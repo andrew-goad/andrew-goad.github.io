@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily payment calculator · MSBF decision workbench</title>
+<link rel="stylesheet" href="explorer.css">
+<style>
+.calculator-wrap{max-width:58rem;margin:0 auto;padding:0 1.25rem 3rem}.calculator-intro{padding:2.2rem 0 1rem}.calculator-wrap h1{font:500 clamp(2.4rem,5vw,4.3rem)/1.07 Georgia,serif;max-width:18ch;margin:.4rem 0 1rem}.calculator-wrap h2{font:500 1.55rem/1.25 Georgia,serif;margin:.3rem 0 .8rem}.calculator-intro>p,.reading-note{max-width:65ch}.calculator-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:white;margin:1rem 0}.calculator-form,.answer{padding:clamp(.95rem,3vw,1.7rem)}.calculator-form label{display:block;font-size:.94rem;font-weight:650;margin:.9rem 0 .15rem}.calculator-form input{max-width:19rem;font-variant-numeric:tabular-nums}.calculator-form input[aria-invalid=true]{border-color:#a53231}.answer{background:#183638;color:#fff;overflow-wrap:anywhere}.answer h2{color:#bdddd3;font:600 1rem/1.4 system-ui,sans-serif}.answer .figure{margin:.25rem 0 .9rem;font:500 clamp(1.8rem,4vw,3rem)/1.2 Georgia,serif;font-variant-numeric:tabular-nums}.answer dl{margin:1.25rem 0}.answer dl div{display:flex;justify-content:space-between;gap:.55rem;padding:.55rem 0;border-top:1px solid #507270}.answer dd{font-variant-numeric:tabular-nums;text-align:right;margin:0}.answer p{max-width:37ch}.presets{display:flex;flex-wrap:wrap;gap:.45rem}.presets button{min-height:44px}.presets button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}.calculator-wrap .error{color:#912d28}.calc-skip{position:absolute;left:-100vw}.calc-skip:focus{left:.5rem;top:.5rem;background:white;padding:.5rem;z-index:20}.calculator-wrap .helper{margin:.45rem 0}.calculator-wrap .links{display:flex;flex-wrap:wrap;gap:.4rem 1rem}.menu nav{z-index:20}.calculator-wrap input{min-height:44px}@media(max-width:650px){.calculator-grid{grid-template-columns:1fr}.calculator-intro{padding-top:1.35rem}.calculator-wrap{padding:0 .85rem 2rem}.calculator-form input{max-width:none}}@media print{.presets,header,.links{display:none}.answer{color:#183638;background:white}.answer h2{color:#183638}}
+</style>
+</head>
+<body><a class="calc-skip" href="#calculator">Skip to calculator</a>
+<header><div class="wide header"><a class="brand" href="https://andrew-goad.github.io/" aria-label="Andrew R. Goad, portfolio home"><span class="mark" aria-hidden="true">AG</span> Andrew R. Goad</a>
+<details class="menu"><summary>Contents</summary><nav aria-label="Contents"><a href="index.html">Decision workbench</a><a href="index.html#study-finder">Find any merchant</a><a href="#calculator">Daily payment calculator</a><a href="evidence.html">Research &amp; evidence</a></nav></details></div></header>
+<main class="calculator-wrap"><div class="calculator-intro"><p class="eyebrow">Daily monitoring · 750 Local GUI · Baseline</p>
+<h1>What should the lender collect today?</h1>
+<p>Merchant 462 received $146,600 to repair equipment. The business agreed to repay $184,463.41 from 9.7672% of its eligible sales. Follow three days from the ledger, or change the inputs to try your own example.</p></div>
+<section id="calculator" aria-labelledby="choose-title"><h2 id="choose-title">Choose a day</h2>
+<div class="presets" role="group" aria-labelledby="choose-title"><button type="button" data-day="1" aria-pressed="true">Day 1 · First payment</button><button type="button" data-day="3" aria-pressed="false">Day 3 · No sales</button><button type="button" data-day="111" aria-pressed="false">Day 111 · Payoff</button></div>
+<div class="calculator-grid"><div class="calculator-form"><h2 id="input-title">Payment inputs</h2><p class="helper" id="scenario">Merchant 462 · Day 1</p>
+<label for="sales">Eligible sales that day ($)</label><input id="sales" type="text" inputmode="decimal" maxlength="20" value="24302.06" aria-describedby="input-help error">
+<label for="rate">Agreed share of sales (%)</label><input id="rate" type="text" inputmode="decimal" maxlength="12" value="9.7672" aria-describedby="input-help error">
+<label for="balance">Balance before payment ($)</label><input id="balance" type="text" inputmode="decimal" maxlength="20" value="184463.41" aria-describedby="input-help error">
+<p class="helper" id="input-help">Enter dollars and cents. The agreed share accepts up to four decimal places.</p><p class="error" id="error" role="status"></p></div>
+<div class="answer" role="status" aria-live="polite" aria-atomic="true"><h2>Payment collected</h2><div class="figure" id="paid">$2,373.63</div><dl><div><dt>Sales × agreed share</dt><dd id="share">$2,373.63</dd></div><div><dt>Balance after payment</dt><dd id="closing">$182,089.78</dd></div></dl><p id="explain">The sales share sets today’s payment. The remaining balance carries forward.</p></div></div>
+<noscript><p>The figures shown are the recorded first payment. Enable JavaScript to change the day or inputs.</p></noscript>
+<p class="reading-note">The engine rounds the sales share to the nearest cent, with a half cent rounding up. It collects the smaller of that amount and the balance owed.</p>
+<p class="links"><a id="ledger" href="index.html#study=take4&amp;merchant=000462&amp;day=1&amp;view=monitoring">Inspect merchant 462 on day 1</a><a href="index.html#decision-guide">Return to funding and monitoring rules</a></p></section></main>
+<script>
+const presets = {
+  1: ['24302.06','9.7672','184463.41'],
+  3: ['0.00','9.7672','180074.46'],
+  111: ['31024.48','9.7672','1486.49']
+};
+const fieldNames = ['sales','rate','balance'];
+const fields = fieldNames.map(id => document.getElementById(id));
+const byId = id => document.getElementById(id);
+const buttons = [...document.querySelectorAll('[data-day]')];
+const format = new Intl.NumberFormat('en-US', {style:'currency',currency:'USD'});
+const dollars = cents => format.format(Number(cents)/100);
+function scaledDecimal(text,places) {
+  const match = /^(\d*)(?:\.(\d*))?$/.exec(text.trim());
+  if (!match || !(match[1] || match[2]) || (match[2] || '').length > places) return null;
+  const whole = match[1].replace(/^0+/,'');
+  if (whole.length > 11) return null;
+  return BigInt(whole || '0') * 10n ** BigInt(places) + BigInt((match[2] || '').padEnd(places,'0'));
+}
+function calculate() {
+  const [sales,rate,balance] = fields.map((input,i) => scaledDecimal(input.value,i === 1 ? 4 : 2));
+  const errors = [sales === null, rate === null || rate > 1000000n, balance === null];
+  fields.forEach((input,i) => input.setAttribute('aria-invalid',String(errors[i])));
+  const errorMessages = ['Enter nonnegative sales in dollars, up to 11 whole digits and two decimal places.','Enter a share from 0 to 100%, with up to four decimal places.','Enter a nonnegative balance in dollars, up to 11 whole digits and two decimal places.'];
+  byId('error').textContent = errors.includes(true) ? errorMessages[errors.indexOf(true)] : '';
+  if (errors.includes(true)) {
+    for (const id of ['paid','share','closing']) byId(id).textContent = '—';
+    byId('explain').textContent = 'Correct the highlighted input to see the payment.';
+    return;
+  }
+  const share = (sales * rate + 500000n) / 1000000n;
+  const paid = share < balance ? share : balance;
+  byId('paid').textContent = dollars(paid);
+  byId('share').textContent = dollars(share);
+  byId('closing').textContent = dollars(balance-paid);
+  let reason = 'The sales share sets today’s payment. The remaining balance carries forward.';
+  if (balance === 0n) reason = 'The business has already repaid its balance. Collection stops.';
+  else if (share > balance) reason = 'The sales share exceeds the balance owed. The balance caps the final payment.';
+  else if (paid === balance) reason = 'The sales share exactly pays off the remaining balance.';
+  else if (sales === 0n) reason = 'Zero eligible sales produce a zero payment. The balance carries forward.';
+  else if (share === 0n) reason = 'The sales share comes to zero cents today. The balance carries forward.';
+  byId('explain').textContent = reason;
+}
+function chooseDay(day) {
+  fields.forEach((input,i) => {input.value = presets[day][i];});
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.day===day)));
+  byId('scenario').textContent = 'Merchant 462 · Day '+day;
+  byId('ledger').href = 'index.html#study=take4&merchant=000462&day='+day+'&view=monitoring';
+  byId('ledger').textContent = 'Inspect merchant 462 on day '+day;
+  calculate();
+}
+buttons.forEach(b=>b.addEventListener('click',()=>chooseDay(b.dataset.day)));
+fields.forEach(field=>field.addEventListener('input',()=>{
+  buttons.forEach(b=>b.setAttribute('aria-pressed','false'));
+  byId('scenario').textContent = 'Your example';
+  calculate();
+}));
+const firstDay = location.hash.slice(1);
+chooseDay(Object.hasOwn(presets,firstDay) ? firstDay : '1');
+window.addEventListener('hashchange',()=>{
+  const requested=location.hash.slice(1);
+  if (Object.hasOwn(presets,requested)) chooseDay(requested);
+});
+document.querySelector('nav').addEventListener('click',()=>{document.querySelector('.menu').open=false;});
+document.addEventListener('keydown',e=>{const menu=document.querySelector('.menu');if(e.key==='Escape' && menu.open){menu.open=false;menu.querySelector('summary').focus();}});
+</script></body></html>

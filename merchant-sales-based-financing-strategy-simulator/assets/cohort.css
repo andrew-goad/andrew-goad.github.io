@@ -1,0 +1,31 @@
+.dispatch > *, .case-layout > * { min-width: 0; }
+.dispatch { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.hero-byline strong { color: #fff9ea; }
+.executive-chart h2 { font-size: clamp(1.75rem, 2.8vw, 2.8rem); }
+.executive-chart { padding: clamp(1rem, 2vw, 2rem); }
+.route-mix { width: 100%; table-layout: fixed; margin-block: .9rem; }
+.route-mix th, .route-mix td { line-height: 1.25; padding: .3rem .3rem; }
+.route-mix th:first-child { width: 44%; text-align: left; padding-left: 0; }
+.route-mix thead th { vertical-align: bottom; color: #435c51; font-size: .79rem; }
+.route-mix tbody th { font-size: .86rem; font-weight: 500; }
+.route-mix td { font-weight: 650; font-size: .86rem; }
+.route-mix td i { display: block; height: 3px; margin-top: .16rem; background: #00756b; }
+.route-mix td:last-child i { background: #a25a18; }
+.chart-key { font-size: .85rem; line-height: 1.4; color: #42574d; }
+.source-pair { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin-top: .85rem; font-size: .82rem; }
+.source-pair span { font-weight: 600; }
+.outcome-section { padding-block: clamp(1.8rem, 4vw, 4rem); }
+.outcome-section .section-intro h2 { max-width: 32ch; }
+.funded-table { width: 100%; max-width: 56rem; table-layout: fixed; margin: 1.2rem 0; }
+.funded-table th, .funded-table td { padding: .53rem .55rem; }
+.funded-table th:first-child { width: 45%; padding-left: 0; }
+.funded-table th { color: #36514b; } .funded-table tbody th { font-weight: 500; }
+.funded-table small { white-space: nowrap; color: #4b605a; }
+.case-band { background: #eaf0e6; border-block: 1px solid #bbcabb; }
+.case-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; padding-block: clamp(1.8rem, 4vw, 4rem); }
+.study-foot { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; padding-block: 1.3rem 2.5rem; }
+@media(max-width: 760px) {
+  .dispatch, .case-layout { grid-template-columns: 1fr; }
+  .funded-table { font-size: .88rem; } .funded-table th, .funded-table td { padding: .45rem .2rem; }
+  .funded-table th:first-child { width: 39%; } .funded-table small { display: block; }
+}

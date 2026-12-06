@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "status": "APPROVED_FOR_RECORDED_SHOWCASE_CUTOVER",
+  "owner_selected_option": "B",
+  "exact_public_cutover_approved": true,
+  "private_execution_qualified": false,
+  "download_content_review_complete": true,
+  "media_disclosure_review_complete": true,
+  "note": "This gate records the approved recorded-study showcase boundary. It does not certify post-deployment routing, source withdrawal, authenticated private recovery or native qualification. Native service and hosting remain deferred.",
+  "same_url_routing_plan_reviewed": true,
+  "post_deployment_routing_acceptance": "OPEN; execute after approved staging and project Pages transition, before original repository privacy",
+  "current_publication_scope": "Recorded studies, framework explanations and permitted browser tools; no new native study execution for CDS/MSBF/Metro2",
+  "private_execution_required_for_this_edition": false,
+  "native_self_service_withdrawn": true,
+  "owner_scope_changed_eastern_date": "2026-12-05",
+  "native_self_service_evidence": "Owner scope + focused current-page/archive checks for CDS/MSBF/Metro2; no new-study service is offered",
+  "media_scope": "Owner-accepted existing videos/short illustrations; bounded recorded static/media review retained; no new interface or pitch media publication"
+}

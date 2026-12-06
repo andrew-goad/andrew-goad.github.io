@@ -1,0 +1,174 @@
+{
+  "finding": "Zero-sales streak after a positive sale",
+  "studies": {
+    "local750": {
+      "account_scenario_paths": 130,
+      "dated_account_days": 15600,
+      "open_eligible_days": 5362,
+      "early_raw_alert_days": 0,
+      "early_operational_family_days": 0,
+      "changed_status_days": 0,
+      "changed_distinct_paths": 0,
+      "changed_endpoint_statuses": 0,
+      "source_status_or_floor_mismatches": 0,
+      "ledger_sha256": "7938a76616e6e91cdc1e77e43da76b0eee6a4b04a8ea191b888e309ffc8304d0",
+      "changed_days": []
+    },
+    "take4": {
+      "account_scenario_paths": 150,
+      "dated_account_days": 18000,
+      "open_eligible_days": 5657,
+      "early_raw_alert_days": 1,
+      "early_operational_family_days": 1,
+      "changed_status_days": 1,
+      "changed_distinct_paths": 1,
+      "changed_endpoint_statuses": 0,
+      "source_status_or_floor_mismatches": 0,
+      "ledger_sha256": "bb03500b26b5f5c5c663eb0d3ca21cde592030cd232e692994d666140e98d313",
+      "changed_days": [
+        {
+          "merchant_scenario": "M000459:B",
+          "day": 65,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 349734,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        }
+      ]
+    },
+    "aws750": {
+      "account_scenario_paths": 136,
+      "dated_account_days": 16320,
+      "open_eligible_days": 5220,
+      "early_raw_alert_days": 1,
+      "early_operational_family_days": 0,
+      "changed_status_days": 0,
+      "changed_distinct_paths": 0,
+      "changed_endpoint_statuses": 0,
+      "source_status_or_floor_mismatches": 0,
+      "ledger_sha256": "b7926c92cf227621c71b74e23ce1884406d997c7abdcea6abb295402322c6a11",
+      "changed_days": []
+    },
+    "aws2500": {
+      "account_scenario_paths": 429,
+      "dated_account_days": 51480,
+      "open_eligible_days": 18146,
+      "early_raw_alert_days": 3,
+      "early_operational_family_days": 2,
+      "changed_status_days": 1,
+      "changed_distinct_paths": 1,
+      "changed_endpoint_statuses": 0,
+      "source_status_or_floor_mismatches": 0,
+      "ledger_sha256": "6d90da052e472ecb831d664c53119954e10ecf394eb7eb539676ef5efb514340",
+      "changed_days": [
+        {
+          "merchant_scenario": "M000961:B",
+          "day": 60,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 427041,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        }
+      ]
+    },
+    "aws25000": {
+      "account_scenario_paths": 4342,
+      "dated_account_days": 521040,
+      "open_eligible_days": 175102,
+      "early_raw_alert_days": 20,
+      "early_operational_family_days": 8,
+      "changed_status_days": 8,
+      "changed_distinct_paths": 8,
+      "changed_endpoint_statuses": 0,
+      "source_status_or_floor_mismatches": 0,
+      "ledger_sha256": "fd8aeadb287ec2c3d5836e508c706602faea927a145cae8f51cf51cf10ff9063",
+      "changed_days": [
+        {
+          "merchant_scenario": "M007155:B",
+          "day": 59,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 465809,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M008542:B",
+          "day": 84,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 118848,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M008639:S",
+          "day": 89,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 277715,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M013849:B",
+          "day": 29,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 296556,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M014737:B",
+          "day": 46,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 48177,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M016491:B",
+          "day": 60,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 5286780,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M018867:B",
+          "day": 46,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 323284,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        },
+        {
+          "merchant_scenario": "M023994:B",
+          "day": 39,
+          "actual_consecutive_zero_days": 9,
+          "closing_receivable_cents": 5684004,
+          "recorded_primary_family": "SALES_DORMANCY",
+          "archived_status": "SEVERE_SHORTFALL",
+          "literal_counter_status": "UNDERPERFORMING"
+        }
+      ]
+    }
+  },
+  "totals": {
+    "account_scenario_paths": 5187,
+    "dated_account_days": 622440,
+    "open_eligible_days": 209487,
+    "early_raw_alert_days": 25,
+    "early_operational_family_days": 11,
+    "changed_status_days": 10,
+    "changed_distinct_paths": 10,
+    "changed_endpoint_statuses": 0,
+    "source_status_or_floor_mismatches": 0
+  }
+}

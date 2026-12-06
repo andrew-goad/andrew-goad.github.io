@@ -1,0 +1,11 @@
+.money-amount{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:normal;font-variant-numeric:tabular-nums}
+.amount-bounds{display:inline-flex;flex-direction:column;align-items:flex-end;gap:.18em}
+.amount-bound{display:inline-flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;gap:.08em .35em}
+.bound-label{font:600 .73em/1.1 system-ui,sans-serif;color:#536457;letter-spacing:.015em}
+.case-link{display:inline-block;margin-block:1rem .25rem;color:#086756;font-weight:650;text-underline-offset:.2em}
+#merchant-campaign .total td,#merchant-campaign .total th{font-weight:700;background:#edf2e8}
+#merchant-campaign details{margin-top:.6rem}
+@media(max-width:390px){.numtable td .money-amount{font-size:clamp(.58rem,2.95vw,.75rem)}.ledger .method .numtable td{font-size:.73rem}.amount-bound{flex-direction:column;align-items:flex-end;gap:.05em}}
+@media print{#print-sheet .amount-bounds{display:inline}#print-sheet .amount-bound{display:inline;white-space:nowrap}#print-sheet .amount-bound+.amount-bound{margin-left:.35em}#print-sheet .bound-label{font-size:.77em}}
+
+.explorer-conditional{display:block;margin-top:.6em}.ledger #overlap-conditional{padding:.55em .8em;border-inline-start:2px solid #a87c3b;background:#f7f3e8}

@@ -1,0 +1,22 @@
+#explorer-print-sheet { display: none; }
+.print-explorer { margin: .4rem 0 .2rem; }
+.explorer-scroll-help { font-size: .9rem; color: #36584e; margin: .4rem 0 .15rem; }
+.explorer-scroll-help[hidden] { display: none; }
+#accounts:focus-visible, #chart:focus-visible { outline: 2px solid #08665e; outline-offset: 2px; }
+@media print {
+  @page { margin: .48in .52in; }
+  body { margin: 0; padding: 0; background: white; color: #173b37; }
+  body > :not(#explorer-print-sheet) { display: none !important; }
+  #explorer-print-sheet { display: block; color: #173b37; font: 10pt/1.18 Arial,sans-serif; }
+  #explorer-print-sheet h1 { font: normal 21pt/1.12 Georgia,serif; letter-spacing: -.02em; margin: 5pt 0; }
+  #explorer-print-sheet h2 { font: normal 14pt/1.12 Georgia,serif; margin: 8pt 0 3pt; }
+  #explorer-print-sheet p { margin: 3pt 0; }
+  #explorer-print-sheet .print-byline { border-bottom: .75pt solid #528879; font-weight: bold; padding-bottom: 4pt; }
+  #explorer-print-sheet .print-scope { font-size: 10pt; }
+  #explorer-print-sheet .print-note { font-size: 9pt; margin: 4pt 0; }
+  #explorer-print-sheet table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0; font: inherit; }
+  #explorer-print-sheet th, #explorer-print-sheet td { font: inherit; font-size: 9.4pt; line-height: 1.15; border: 0; border-bottom: .35pt solid #c6d1ca; padding: 2pt 3pt; text-align: right; vertical-align: top; }
+  #explorer-print-sheet th:first-child { width: 52%; text-align: left; }
+  #explorer-print-sheet thead th, #explorer-print-sheet .print-total > * { font-weight: bold; }
+  #explorer-print-sheet tr { break-inside: avoid; }
+}

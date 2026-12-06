@@ -1,0 +1,9 @@
+.joint-funding{margin:.8rem 0 1rem}
+.joint-funding summary{font-weight:650;color:#145d50;cursor:pointer}
+.joint-funding table{width:100%;max-width:43rem;margin:.7rem 0;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.joint-funding caption{text-align:left;font-weight:600;padding-bottom:.4rem}
+.joint-funding th,.joint-funding td{padding:.4rem .35rem;border-bottom:1px solid #c4d1c8;text-align:right}
+.joint-funding th:first-child{text-align:left}
+.joint-funding tbody tr:last-child{font-weight:700}
+.joint-funding td{white-space:nowrap}
+@media(max-width:520px){.joint-funding table{font-size:.82rem}.joint-funding th,.joint-funding td{padding:.45rem .15rem}.feature:has(.joint-funding){padding-inline:.85rem}}

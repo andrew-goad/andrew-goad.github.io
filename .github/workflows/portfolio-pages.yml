@@ -18,10 +18,24 @@ jobs:
           persist-credentials: false
       - name: Enforce the curated public conversation boundary
         run: python3 -B publication/check_conversation_boundary.py --root .
+      - name: Check protected implementation across the public repository
+        run: python3 -B publication/check_native_boundary.py --repository .
       - name: Assemble only the complete reviewed public file list
-        run: python3 -B publication/assemble_portfolio_pages.py --checkout . --manifest publication/portfolio-P3-pages-allowlist.json --output ../portfolio-pages --receipt ../portfolio-pages-receipt.json
+        run: python3 -B publication/assemble_portfolio_pages.py --checkout . --manifest publication/portfolio-SP2-pages-allowlist.json --output ../portfolio-pages --receipt ../portfolio-pages-receipt.json
       - name: Check the assembled publication conversation boundary
         run: python3 -B publication/check_conversation_boundary.py --root . --artifact ../portfolio-pages
+      - name: Check the reviewed native implementation boundary
+        run: python3 -B publication/check_native_boundary.py --artifact ../portfolio-pages
+      - name: Require the exact current-edition publication gate
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python3 - <<'PYGATE'
+          import json
+          p=json.load(open('publication/SP2-publication-gate.json'))
+          gates=['exact_public_cutover_approved','native_self_service_withdrawn','download_content_review_complete','media_disclosure_review_complete','same_url_routing_plan_reviewed']
+          missing=[k for k in gates if p.get(k) is not True]
+          if missing: raise SystemExit('SHOWCASE PUBLICATION HOLD: '+', '.join(missing))
+          PYGATE
       - name: Package the verified portfolio
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v4

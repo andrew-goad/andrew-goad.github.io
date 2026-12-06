@@ -1,0 +1,43 @@
+> Historical framework and operator description. This guide explains how the retained studies were produced. The public edition offers recorded evidence and browser exploration; the native engines, Windows operator and five Power BI workbooks remain private. New native studies are not offered.
+
+# From a financing question to an account balance
+
+A business needs working capital now and can commit part of its future daily sales to repayment. How much can it receive? How much cash would the agreement collect if sales slow? The simulator follows both decisions for the same synthetic merchant. The operator chooses the population and policy, the engine evaluates the request, and the reports trace each result back to a decision or an account-day.
+
+## Recorded research edition and framework
+
+The **November 2026 research edition** pairs five completed studies with their decision counts, merchant ledgers, narrated films and saved workbooks. Start with the paper to understand how an advance works, then choose a study. [Read the paper from the beginning](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/) · [Check the published findings](evidence/STUDY_SOURCES.md#recalculate-the-exhibits)
+
+The **RC21 A3 Windows campaign console** produced the retained studies. The parameter guide explains its available settings, and the historical interface recordings show how its preflight checks flag incompatible choices. The console and Power BI workbooks remain private; public browsing includes recorded application evidence, report images and the named Tableau downloads. [Historical experiment walkthrough](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/archive/index.html#750b/experiment) · [Public evidence release](https://github.com/andrew-goad/andrew-goad.github.io/releases/tag/source-protection-showcase-2026-12-05-S2)
+
+The **historical source and acceptance records** identify the implementation behind each result. The public provenance index retains those identities without distributing native SQL or checkpoint-replay packages. [Stage and source provenance](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-170d066b14331ab4) · [Historical checkpoint provenance](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-b94198dfb05a1397)
+
+## Follow the original experiment workflow
+
+| Original operator workflow | What the engine does | What a reviewer can inspect |
+| --- | --- | --- |
+| Choose a population and policy in the campaign console. | The run records the effective settings and binds the experiment to its population. The form identifies conflicting settings before submission. | [Setup, parameter guide and submission walkthrough](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#750b/experiment) |
+| Submit the experiment and monitor progress. | Module 0 supplies run control. Module 1 constructs the synthetic merchant evidence. Baseline and Recession Energy assess the same applications. | [Run control](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-ad98df61e716408c) · [Merchant data and evidence](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-6cd3535122e2c533) |
+| Inspect who received financing and on what terms. | Module 2 evaluates eligibility and candidate offers, records the lending decision, and books authorized advances. A referral to underwriting leaves the decision with a reviewer. | [Requirements, source and validation by stage](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-508dc7faa0091de5) · [Decision counts](evidence/decision_counts.csv) |
+| Follow an account into monitoring and servicing. | Each funded path has 120 daily observations. The model applies the contracted remittance percentage to eligible sales and caps the collection at the balance owed. Subsequent stages evaluate alerts, servicing authority and account state. | [Daily monitoring requirements](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-42c4d45d44ae1dbd) · [Stage evidence](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-46bb2bdb9ffe6c32) |
+| Read the campaign report, then open the workbooks. | Tableau pairs application decisions across scenarios. Power BI follows funding, daily performance and servicing by scenario and date. | [Cohort reports](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#750b/reports) · [Study sources and verification](evidence/STUDY_SOURCES.md) |
+
+## Trace one requirement to one payment
+
+In the **750 · Local GUI** study, merchant 000462 owed **$1,486.49** when day 111 began in Baseline. Eligible sales of $31,024.48 would have produced $3,030.22 at the contracted 9.7672% remittance rate. The balance cap reduced the actual collection to $1,486.49 and closed the account. Under Recession Energy, that day’s eligible sales were $21,447.95, the collection was $2,094.86, and $14,894.22 remained. The same rule produced different payments because the sales and opening balances differed. [Inspect days 110–111 in the ledger](evidence/merchant_000462.csv) · [Read the balance-cap provenance](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-b265e2f59a09b91a)
+
+## Test an offer policy
+
+A business requesting $20,000 could receive an $8,000 counteroffer under a 40% minimum. Raising that minimum to 60% makes the smallest permitted offer $12,000. In the **750 Local GUI** study, 45 of 190 selected Baseline counteroffers and 10 of 48 under stress fell below 60%. These counts include offers sent for review. In the **separate 25,000 study**, 190 of 522 authorized Baseline counteroffers fell below the proposed minimum. These historical counts identify cases for investigation. A valid new test would preserve one population for both policies, raise the minimum offer from 40% to 60%, lower the linked maximum reduction from 60% to 40%, and hold all other settings fixed. It would then compare replacement offers, referrals, declines and outstanding balances. This explains the comparison design; it is not a completed policy rerun or a public execution offer. [Selected counteroffers by study](evidence/counteroffer_floor_sensitivity.csv)
+
+## Read the validation at the right level
+
+- **Requirements and architecture.** The historical charter maps business requirements to data and controls. The stage documentation gives the implementation and acceptance evidence for the named revision. [Requirements traceability](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-c716e4ad82677e19) · [Architecture diagrams](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html#ref-c0c19c6d42e31501)
+- **Campaign findings.** Each study has its own population, funding totals and monitoring records. Reconcile the scenario totals, then restrict both sides to merchants funded in both scenarios when comparing like borrowers. The five-study verifier also replays the daily paths for the featured Local GUI, 2,500 and 25,000 merchants. [Sources, denominators and reproduction command](evidence/STUDY_SOURCES.md)
+- **Open research question.** The model can show when a smaller offer preserves access and when a balance remains at day 120. Determining whether the arrangement leaves a real merchant enough cash for payroll requires evidence on operating outflows, balances and sales across payment channels. [Research behind the comparison](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#750b/sources)
+
+## Cite this work
+
+**For the five studies, merchant cases or workbook results**, cite Andrew R. Goad (November 2026), *When repayment follows sales*, Merchant Sales-Based Financing Strategy Simulator, November research edition. Include the study name and scenario with the figure. [Research release](https://github.com/andrew-goad/andrew-goad.github.io/releases/tag/source-protection-showcase-2026-12-05-S2)
+
+**For the August 2026 software edition**, cite Andrew R. Goad (2026), *Merchant Sales-Based Financing Strategy Simulator*, version 2.0.0. The citation file records that edition’s version and release date. [Historical software-edition provenance](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/provenance.html)

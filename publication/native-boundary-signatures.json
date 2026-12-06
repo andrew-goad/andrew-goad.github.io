@@ -1,0 +1,698 @@
+{
+  "schema": "andrew-goad-native-boundary-hashes-v1",
+  "window_tokens": 16,
+  "scope": "Private implementation identities and normalized excerpt fingerprints only; no source strings. Original SP2 audit methods/results are separately preserved.",
+  "normalization": "SQL comment removal; lowercase lexical tokens; SHA256 of tokens joined with U+001F. CRC32-derived rolling values prefilter only; full fragment SHA256 confirmation required.",
+  "sources": [
+    {
+      "source_id": "cds_engine",
+      "bytes": 2991912,
+      "sha256": "5620d2e6b309c06000364b95a8c20cb2b141853b9cfc61faf29c9d741a83cf07",
+      "token_count": 175414,
+      "token_sha256": "4a3e7adbc565fc38b1fdcc7099345250e64c472d6316d5b92ed90b8d9b3b1d65",
+      "fragments": [
+        {
+          "fragment_id": "CDS_engine_E1",
+          "token_count": 66,
+          "token_sha256": "19f43480fbbbd9d2ec29fa7c48c8bac48cc6a6179befa68ea26dbdcf838fa0ad",
+          "window_offset": 25,
+          "window_rolling64": "38b93f0e50aebf6d"
+        },
+        {
+          "fragment_id": "CDS_engine_E2",
+          "token_count": 115,
+          "token_sha256": "9a6a40916123a1f8aa0edc717fd7d5d13174858d6721b0b93ef2d49548f9a7f8",
+          "window_offset": 49,
+          "window_rolling64": "bd5db0b8faee58d7"
+        },
+        {
+          "fragment_id": "CDS_engine_E3",
+          "token_count": 84,
+          "token_sha256": "4ceb0bcba3556d6aa27920519e87e6443291e5dc317306443143f360e458c8bd",
+          "window_offset": 34,
+          "window_rolling64": "fb5e45c35e1773cc"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_generator",
+      "bytes": 112891,
+      "sha256": "f1eee9785687b49e776c54bfe146dd03f40df5b2ddc28ef862efe6e79e7d0f71",
+      "token_count": 13604,
+      "token_sha256": "e5c142349c4050f54d687744b5db984458db39888c7d277603e946d0ed4e0483",
+      "fragments": [
+        {
+          "fragment_id": "MSBF_generator_E1",
+          "token_count": 136,
+          "token_sha256": "a4b3c3095901709c12fbad4d15e9b43c014e60eca019ab16ee95fbc91f6e2d67",
+          "window_offset": 60,
+          "window_rolling64": "d9cd75ddbdd75705"
+        },
+        {
+          "fragment_id": "MSBF_generator_E2",
+          "token_count": 74,
+          "token_sha256": "5a75dd71dc1de6cb307df39c84f46fbb1ed10a46054abcc130134be0685a1c24",
+          "window_offset": 29,
+          "window_rolling64": "cda27e0c4a181982"
+        },
+        {
+          "fragment_id": "MSBF_generator_E3",
+          "token_count": 88,
+          "token_sha256": "d964d1ca68b38636a01f76e2e12fd7f6a5f8af700726a3b67aacc44aec40f288",
+          "window_offset": 36,
+          "window_rolling64": "c94533285dbce8d2"
+        }
+      ]
+    },
+    {
+      "source_id": "metro_engine",
+      "bytes": 68814,
+      "sha256": "5fffaaee2cf665070d96ba55804a5b45c1e42935fe3c728d483a37f977e2c3f6",
+      "token_count": 5444,
+      "token_sha256": "7a49b7a06e9c9ad853e7b6a7abebce5c3f89aa08162fe07a98b50be939a4df4f",
+      "fragments": [
+        {
+          "fragment_id": "Metro_engine_E1",
+          "token_count": 112,
+          "token_sha256": "15dfd9d47c10512c3b3787a1061db5ad52a88e00ffccb0fc8bbbbe5a0e8024e0",
+          "window_offset": 48,
+          "window_rolling64": "4043291ed1b9adc2"
+        },
+        {
+          "fragment_id": "Metro_engine_E2",
+          "token_count": 19,
+          "token_sha256": "832028a39fbe799da19b1c91b00bcc9b8655ad1a574d0ac18fa2a3f7da1d0a4f",
+          "window_offset": 1,
+          "window_rolling64": "9b1dc6a9f99aa3e9"
+        },
+        {
+          "fragment_id": "Metro_engine_E3",
+          "token_count": 74,
+          "token_sha256": "3312f2107a78f92f787497ab9345e30e5ba04284c6a3422dabe8325c109de6cf",
+          "window_offset": 29,
+          "window_rolling64": "b8d7d4fb1331f8dd"
+        }
+      ]
+    },
+    {
+      "source_id": "metro_generator",
+      "bytes": 52429,
+      "sha256": "8a10a6310df2dd14bea3473176d4b71b2f46420123ac34726f76514274058290",
+      "token_count": 3877,
+      "token_sha256": "21fd3963092ca9ac1dee3fd49445c297d37f523c74a2b6bb8db62c8f8ec04abd",
+      "fragments": [
+        {
+          "fragment_id": "Metro_generator_E1",
+          "token_count": 90,
+          "token_sha256": "449530ac65da0cbda3e597aa3b04573e37ad1c36e2dc9c49b44383d2df65856f",
+          "window_offset": 37,
+          "window_rolling64": "5c903644f093a600"
+        },
+        {
+          "fragment_id": "Metro_generator_E2",
+          "token_count": 28,
+          "token_sha256": "cafb9fd94d77fb5a4b37fac0c467e88a408ccfb7dafdb772bca790307388d868",
+          "window_offset": 6,
+          "window_rolling64": "acf7ba123397583a"
+        },
+        {
+          "fragment_id": "Metro_generator_E3",
+          "token_count": 123,
+          "token_sha256": "422e6ba4cd567d46b9afc0f8b42567f2e4b75f8259c50e74d5c3fd439339fea8",
+          "window_offset": 53,
+          "window_rolling64": "115ab2d86156dd76"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_01",
+      "bytes": 18664,
+      "sha256": "3d5988b215fdba4bfffdb34a2a5a6e3c7d30ae87792f7d8bab3129f933e8ceb3",
+      "token_count": 3274,
+      "token_sha256": "31dfb8696d7c28c8078fa31186e26101bcc9aaf4431794d29b8eb9245db12482",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_01_part_1",
+          "token_count": 64,
+          "token_sha256": "4496625aa79eeded0909b0f992d84e0d890c27ac9a07b7a3da99893d33074565",
+          "window_offset": 24,
+          "window_rolling64": "50ad1c65a2ec5ef0"
+        },
+        {
+          "fragment_id": "msbf_dictionary_01_part_2",
+          "token_count": 64,
+          "token_sha256": "c80421b2783812c680e3b472d7dd163592473c6296fe77c98ec90f345cfa1b0e",
+          "window_offset": 24,
+          "window_rolling64": "00414ec2afda47b4"
+        },
+        {
+          "fragment_id": "msbf_dictionary_01_part_3",
+          "token_count": 64,
+          "token_sha256": "b5a1a2e852cbfe96fd018a65bd84edaad69c22ad0341f9498c7f45a86d88b1bc",
+          "window_offset": 24,
+          "window_rolling64": "4210ace61e6d8962"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_02",
+      "bytes": 11670,
+      "sha256": "3c92852115f1ea08c1f2d3609feb78b14821bb94c72f76ed209691057b910197",
+      "token_count": 2537,
+      "token_sha256": "a79aa27ba4729db36d97e2889512f6563f6be80cef0d5ceb11de749d79bcd587",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_02_part_1",
+          "token_count": 64,
+          "token_sha256": "0d43c1ca6cb11711713c05d2bdbf18bf56f794f21009543e741e2519648860e6",
+          "window_offset": 24,
+          "window_rolling64": "d406a88040b12826"
+        },
+        {
+          "fragment_id": "msbf_dictionary_02_part_2",
+          "token_count": 64,
+          "token_sha256": "e398ee0914669e50c7cab9c2809e92257fce508620d6c874d1f1c8c4127327e2",
+          "window_offset": 24,
+          "window_rolling64": "7022dc975ff3fba0"
+        },
+        {
+          "fragment_id": "msbf_dictionary_02_part_3",
+          "token_count": 64,
+          "token_sha256": "c56df6ad399e67cd197a8b4d39d1cd1eceb5ddd074a22248d6ecab8676a4604a",
+          "window_offset": 24,
+          "window_rolling64": "679a885d189e7e9d"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_03",
+      "bytes": 11291,
+      "sha256": "a8468b9e994e54f1e84d6b1081b0a3549a1edd541b2a708f4c494620725e4bf0",
+      "token_count": 2363,
+      "token_sha256": "1857c21b692679825f381355d20055dc8a737c0cc4c5f46540cb285e65dfd849",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_03_part_1",
+          "token_count": 64,
+          "token_sha256": "16080262962ac28d263f73a644d3968203b556754dbf2598a94ce94957da0477",
+          "window_offset": 24,
+          "window_rolling64": "45d6dc4716382d9e"
+        },
+        {
+          "fragment_id": "msbf_dictionary_03_part_2",
+          "token_count": 64,
+          "token_sha256": "af44fe3f029cf1884b9f7e0e3774061fe5f55ceaadbd50593bbf5e98f8bd90b6",
+          "window_offset": 24,
+          "window_rolling64": "f9ad6da06e022ebb"
+        },
+        {
+          "fragment_id": "msbf_dictionary_03_part_3",
+          "token_count": 64,
+          "token_sha256": "6d798d9e2cb7e50aab0fb3df22c90a9007d2bc91eae4563dda4ee9d6a0bdfa09",
+          "window_offset": 24,
+          "window_rolling64": "00c950d82784a53c"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_04",
+      "bytes": 3256,
+      "sha256": "2a1559559a405ffd55f3e56dbaee79739cb4641e59b16f50ec36efb0bac71ad8",
+      "token_count": 648,
+      "token_sha256": "b8f8228e94d549347fae7bfc5c58da49b2111337a8e175ec8098b7c2b95aa9ea",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_04_part_1",
+          "token_count": 64,
+          "token_sha256": "55022889fdc8f55c5f02184723cc3246ad65817a6247aca8d75b4974be272a85",
+          "window_offset": 24,
+          "window_rolling64": "8cb2c774c2f1f158"
+        },
+        {
+          "fragment_id": "msbf_dictionary_04_part_2",
+          "token_count": 64,
+          "token_sha256": "27e410255fd93776aead78ff380da93066c6ea8aff4ab38113541a2d2b13aaaf",
+          "window_offset": 24,
+          "window_rolling64": "dbcabbc3d56e6299"
+        },
+        {
+          "fragment_id": "msbf_dictionary_04_part_3",
+          "token_count": 64,
+          "token_sha256": "995897d3d1782626c0ada0a0b0881a59b463e3dc973ea207df37a71bd412e73a",
+          "window_offset": 24,
+          "window_rolling64": "9b55399b345e29af"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_05",
+      "bytes": 6188,
+      "sha256": "2f1a347c4f9eb3fa3cbf152fc0980e33bb1101022cea3a7784aec7dd9a2bfb9e",
+      "token_count": 1104,
+      "token_sha256": "95ac6ec93eeae5e05edb7386ce6a81c8da73a4f97871047a29afdc5853e4285d",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_05_part_1",
+          "token_count": 64,
+          "token_sha256": "90194ff44d487d64bc11e548b2507c1bd0292dfe8f4fde530aad4d9725044855",
+          "window_offset": 24,
+          "window_rolling64": "f3fd4377016e9ceb"
+        },
+        {
+          "fragment_id": "msbf_dictionary_05_part_2",
+          "token_count": 64,
+          "token_sha256": "51055007ee9a64e664da8a581127b7d60a01c82d598afee8b09212ad486211d9",
+          "window_offset": 24,
+          "window_rolling64": "f088a7d2301ca4db"
+        },
+        {
+          "fragment_id": "msbf_dictionary_05_part_3",
+          "token_count": 64,
+          "token_sha256": "892cbd64a5cfe2dee94955db7c7515f382a05246f4235000084b5f16b6725e5c",
+          "window_offset": 24,
+          "window_rolling64": "f2ff7d1f66dd94aa"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_06",
+      "bytes": 11307,
+      "sha256": "6fa5e195b9b1a639ad97dee393b14d06b3fea06fa18d8805860ab9dba8560cff",
+      "token_count": 2178,
+      "token_sha256": "86b24b01d71c1dcab34f5794ae47a4148b8e1eb7a9d0c2b776503f296be86d6f",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_06_part_1",
+          "token_count": 64,
+          "token_sha256": "97a41cdd1b8f2f2f10ae278812998338627d1a8fb2f25e59955e49654ce5ac5b",
+          "window_offset": 24,
+          "window_rolling64": "722e1063b859e0a6"
+        },
+        {
+          "fragment_id": "msbf_dictionary_06_part_2",
+          "token_count": 64,
+          "token_sha256": "216460b47a537aac1f2ccb06f9972f4986399519e593215e064560f29c640355",
+          "window_offset": 24,
+          "window_rolling64": "f4cc80596985c02b"
+        },
+        {
+          "fragment_id": "msbf_dictionary_06_part_3",
+          "token_count": 64,
+          "token_sha256": "5c7772323d62f9b5ff7f3ca1983d43533f32c5f8ba65c52dc41b4284db15da54",
+          "window_offset": 24,
+          "window_rolling64": "cda8766bde3b1e4f"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_07",
+      "bytes": 5126,
+      "sha256": "6e7cba19af8c2f2cfc96babd1ba14456a8c12af2ead29746787fd162ea4a4f93",
+      "token_count": 1099,
+      "token_sha256": "6ff3b6a4cb61f31106176d640324c31fe12ec89343ab7f7b69319c20deb6cdc2",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_07_part_1",
+          "token_count": 64,
+          "token_sha256": "12c95a39b220580f9bd5a670196c728e92b46830ebc331e6ed4547f3808c1df8",
+          "window_offset": 24,
+          "window_rolling64": "2b596ace5471730a"
+        },
+        {
+          "fragment_id": "msbf_dictionary_07_part_2",
+          "token_count": 64,
+          "token_sha256": "812800fc635a1f65fbb876a7f299393d41342dcd8009557a94be3023b0627995",
+          "window_offset": 24,
+          "window_rolling64": "c9b2344973361267"
+        },
+        {
+          "fragment_id": "msbf_dictionary_07_part_3",
+          "token_count": 64,
+          "token_sha256": "01f62a839190ee8b92f4d0091f83453982acb4695c5ecb22a0b31174f68626e9",
+          "window_offset": 24,
+          "window_rolling64": "b08ab3f471b6b376"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_08",
+      "bytes": 10639,
+      "sha256": "1c9312f355092eb0ba1c614e1ecd8a3bd1ce2e6db5bf879c7a15cc0651d6646f",
+      "token_count": 2145,
+      "token_sha256": "0468d9d5824ed01ee50d183d1bb00eb79d77b5ff6984d34843dd1a0d6e7bf695",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_08_part_1",
+          "token_count": 64,
+          "token_sha256": "d443977afb1d19854e84fbe52ee4fa36faaadb94e08899f1288b878c132de8f3",
+          "window_offset": 24,
+          "window_rolling64": "c81e8d319d49e3d0"
+        },
+        {
+          "fragment_id": "msbf_dictionary_08_part_2",
+          "token_count": 64,
+          "token_sha256": "0cdb0559ca4ef19bc47a0525abf080080f99b19d37de7796156be82cf27a8afb",
+          "window_offset": 24,
+          "window_rolling64": "4c563ac02053f6b0"
+        },
+        {
+          "fragment_id": "msbf_dictionary_08_part_3",
+          "token_count": 64,
+          "token_sha256": "680a8d154fe37e3dbe74a8176404906bf885de3cee8991e7b63905c7bdecdc8c",
+          "window_offset": 24,
+          "window_rolling64": "4a05a5a574afc31d"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_09",
+      "bytes": 13423,
+      "sha256": "6b1a9632a98145da7b874b6b6491cfece6f5fe90fcc30a1ec1c2ad966dbd33a8",
+      "token_count": 2693,
+      "token_sha256": "b5a83cdb8c7e00373da9ecc59dc4d1f5a47ec8f97e606972fa5d020b3652817c",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_09_part_1",
+          "token_count": 64,
+          "token_sha256": "8e12c2fca5b75c6655f113e0d990f576b1f483fffda7176ce278fdace18d2221",
+          "window_offset": 24,
+          "window_rolling64": "142f297388d0ea74"
+        },
+        {
+          "fragment_id": "msbf_dictionary_09_part_2",
+          "token_count": 64,
+          "token_sha256": "8864ceaf57f044412020e741472ebf02ab143daa0853a302241d4c1dba2966d4",
+          "window_offset": 24,
+          "window_rolling64": "8ee18bf7e194ac6f"
+        },
+        {
+          "fragment_id": "msbf_dictionary_09_part_3",
+          "token_count": 64,
+          "token_sha256": "c7f75e6fcc993273ebb610b3f6f5bd0693385d6d40538e72969f7444d69ebed0",
+          "window_offset": 24,
+          "window_rolling64": "c6c3658bbeea92e1"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_10",
+      "bytes": 2968,
+      "sha256": "88c25157ad2ffd64958c839098e7f7f8ac48db91f68065a642de034c73d8ed35",
+      "token_count": 636,
+      "token_sha256": "71313efda6fdbc97a35aa420934b6fdd65ef72b544c615f33bcd90f3e1b36bb6",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_10_part_1",
+          "token_count": 64,
+          "token_sha256": "d582aca7e50265f8655b5f060f7120f77f93475224db8f79ea25ff24dcaa1894",
+          "window_offset": 24,
+          "window_rolling64": "6235fa692919d97a"
+        },
+        {
+          "fragment_id": "msbf_dictionary_10_part_2",
+          "token_count": 64,
+          "token_sha256": "94990b88aba828769fb2e385ec57c1b0c2b425421bd84ce0acdddccc1ee0f5e6",
+          "window_offset": 24,
+          "window_rolling64": "302dc98efe55350b"
+        },
+        {
+          "fragment_id": "msbf_dictionary_10_part_3",
+          "token_count": 64,
+          "token_sha256": "397e4703d2a030e8ec7bcdcbda92d28fd0507a077f54c59d14f6e6f8c8e46b9a",
+          "window_offset": 24,
+          "window_rolling64": "c227ea4a82ca1fc5"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_11",
+      "bytes": 3072,
+      "sha256": "3dcfdb6115f859c951dddb70d17573529d72f88d16b34c1f1c3f5fed8297d395",
+      "token_count": 542,
+      "token_sha256": "b11d359983ee115c82930022a2567af61786974fd95d37bf4ede7c0a2d076efb",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_11_part_1",
+          "token_count": 64,
+          "token_sha256": "3aec17eda1e0b79d661df684d1a120cbd2f9d71cd9730b2522473dfe2f5e89d2",
+          "window_offset": 24,
+          "window_rolling64": "73b6c334907accb0"
+        },
+        {
+          "fragment_id": "msbf_dictionary_11_part_2",
+          "token_count": 64,
+          "token_sha256": "68a0de4fd1a4b34513728dab40e28a5da3dca79b1efa342ce709034470aee560",
+          "window_offset": 24,
+          "window_rolling64": "34633566304451d5"
+        },
+        {
+          "fragment_id": "msbf_dictionary_11_part_3",
+          "token_count": 64,
+          "token_sha256": "ef81578a2f670020d0e5f2977e84ab027f324719d1a82b869bba87992084577e",
+          "window_offset": 24,
+          "window_rolling64": "7e9ac770b2c8a165"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_12",
+      "bytes": 8224,
+      "sha256": "29213603aaea24c98437c9f661c8a9c5a877f9673ce1b3286ae7130984771796",
+      "token_count": 1489,
+      "token_sha256": "9aa2f6341e035aff4c654898c653ed61737fcd8ea265f4f7fba2cf8b4c86d7f9",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_12_part_1",
+          "token_count": 64,
+          "token_sha256": "cf88566220ae9b4d521d3696b1b3317bafde492fbf14a0355bd6d8d43cb459c9",
+          "window_offset": 24,
+          "window_rolling64": "1aecfa25b1f06908"
+        },
+        {
+          "fragment_id": "msbf_dictionary_12_part_2",
+          "token_count": 64,
+          "token_sha256": "193eaf5ed885202ea7bc06e46678013f755831071e0512c8e15d198bb53c5390",
+          "window_offset": 24,
+          "window_rolling64": "3c14450a4cd042bf"
+        },
+        {
+          "fragment_id": "msbf_dictionary_12_part_3",
+          "token_count": 64,
+          "token_sha256": "724ed687affcdf85cbe86da9f7e4f3e24ffe229e98421d73797c6b4a1bc06d80",
+          "window_offset": 24,
+          "window_rolling64": "8bb417256d43442f"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_13",
+      "bytes": 1684,
+      "sha256": "46a44938c1768a018aee214927f7cf5b6d09f8e5310996198014fabe3f6bf048",
+      "token_count": 364,
+      "token_sha256": "127582f3bdc8bf9cb0b1dd038c7ccb529cb8ad63107cb698407f386c4241e983",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_13_part_1",
+          "token_count": 64,
+          "token_sha256": "d4e266516e1e4410881fa7c3512459e13228f20d643a52cc4077cc34360e9379",
+          "window_offset": 24,
+          "window_rolling64": "7534ea83e5d2ea47"
+        },
+        {
+          "fragment_id": "msbf_dictionary_13_part_2",
+          "token_count": 64,
+          "token_sha256": "4ae1eb3a021d61088ff19bbc5eef1f49abe0f4266d40a6a7803ee628408a70e2",
+          "window_offset": 24,
+          "window_rolling64": "4804e8bb4d722ec7"
+        },
+        {
+          "fragment_id": "msbf_dictionary_13_part_3",
+          "token_count": 64,
+          "token_sha256": "aeb8303cb6fe9c04a28871d78b7df70936656cf82469bf899063b3efa5aa97a8",
+          "window_offset": 24,
+          "window_rolling64": "2574fca782bd04e2"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_dictionary_14",
+      "bytes": 2505,
+      "sha256": "6028f71fc8b8062528ac6b6980763b45ef68fce2c5d4f4c4ccf0a1ea14b1f9d3",
+      "token_count": 586,
+      "token_sha256": "6021c594793a5537f9f52b64a9842954ed0be6a175e37e27e32ec9bfe3c83fce",
+      "fragments": [
+        {
+          "fragment_id": "msbf_dictionary_14_part_1",
+          "token_count": 64,
+          "token_sha256": "61d731bb9394732daa121e9e5692f8a8511d192950f57c71d7aa3d4550fcf658",
+          "window_offset": 24,
+          "window_rolling64": "4418c742ed0a6342"
+        },
+        {
+          "fragment_id": "msbf_dictionary_14_part_2",
+          "token_count": 64,
+          "token_sha256": "e25f52a551ead2a2db18829b8d5f564b610e0d933b8cddc8d08bafe0ca520671",
+          "window_offset": 24,
+          "window_rolling64": "6734e3f1cec4188b"
+        },
+        {
+          "fragment_id": "msbf_dictionary_14_part_3",
+          "token_count": 64,
+          "token_sha256": "16ff835eaf39cfe4ce85f2862812df37ab3a027c6c12824426e6b7736c209c62",
+          "window_offset": 24,
+          "window_rolling64": "ac1d0d5e6d4d7a25"
+        }
+      ]
+    },
+    {
+      "source_id": "enterprise_replay_policy_routes",
+      "bytes": 11858,
+      "sha256": "b610db10784db33722d16a3d9278b0fac20e9b2178b8e42432a74554b3829cdb",
+      "token_count": 2918,
+      "token_sha256": "b48eabf43f33a369791824c6dacf6be43c6e0377696730d377f2fd86f14388af",
+      "fragments": [
+        {
+          "fragment_id": "enterprise_replay_policy_routes_part_1",
+          "token_count": 64,
+          "token_sha256": "79defea488386327d48988499e47502e591163d9de23d0ec76fa8e725c428a0b",
+          "window_offset": 24,
+          "window_rolling64": "4ea0f1516567cf64"
+        },
+        {
+          "fragment_id": "enterprise_replay_policy_routes_part_2",
+          "token_count": 64,
+          "token_sha256": "b0df3b04bd7e3572315a010fdea9d6a1eb9026bc0484f3eeb01b6abfafcc2b37",
+          "window_offset": 24,
+          "window_rolling64": "f9a466fcd5d7fcb7"
+        },
+        {
+          "fragment_id": "enterprise_replay_policy_routes_part_3",
+          "token_count": 64,
+          "token_sha256": "0ade4f552a02da89d518214971598f04a47873d822e66109fca41d60eb91f71b",
+          "window_offset": 24,
+          "window_rolling64": "c32e0ef812f787b0"
+        }
+      ]
+    },
+    {
+      "source_id": "enterprise_recover_gate_fields",
+      "bytes": 2836,
+      "sha256": "8717f04019ed387e7b034e75432dfb41a5cd94565092080003f1013f2543adb8",
+      "token_count": 781,
+      "token_sha256": "74e1c7bb4842bf3587e22fa5424aca37c40a0ee0dc11158f3d1c6f6a4e28cacb",
+      "fragments": [
+        {
+          "fragment_id": "enterprise_recover_gate_fields_part_1",
+          "token_count": 64,
+          "token_sha256": "98291a97741e24ca261cba8444909a5ce2dee883ba820b793ee204f16259979f",
+          "window_offset": 24,
+          "window_rolling64": "2da61c28204df882"
+        },
+        {
+          "fragment_id": "enterprise_recover_gate_fields_part_2",
+          "token_count": 64,
+          "token_sha256": "2856fbd9fc9a967aa702bc6e91d2303c3d40dd7321735dd6f717675ef78f83af",
+          "window_offset": 24,
+          "window_rolling64": "5bc5e600a79adb63"
+        },
+        {
+          "fragment_id": "enterprise_recover_gate_fields_part_3",
+          "token_count": 64,
+          "token_sha256": "907d48df42d60117718c150119a499a1ce175b04e1c0a9e4293dd0da259d9567",
+          "window_offset": 24,
+          "window_rolling64": "8ae266d845b23370"
+        }
+      ]
+    },
+    {
+      "source_id": "enterprise_check_cg06_rule",
+      "bytes": 15506,
+      "sha256": "ddbbf6b04d9be2a47837a3e8f5bc991afd7c0e01a4b519197cdea0bb5341e869",
+      "token_count": 3658,
+      "token_sha256": "76afb2767c78b3bed1a75c02711d1af649170092d54e99701130efc1ffcd8f79",
+      "fragments": [
+        {
+          "fragment_id": "enterprise_check_cg06_rule_part_1",
+          "token_count": 64,
+          "token_sha256": "726fb8ee9ce7dbc5509d725b8c1bd8b542fb1339bc8364b4d47738a0b82bea19",
+          "window_offset": 24,
+          "window_rolling64": "65a1dfc639c6bc62"
+        },
+        {
+          "fragment_id": "enterprise_check_cg06_rule_part_2",
+          "token_count": 64,
+          "token_sha256": "d481af6b44f7c2a3fd283b3d994e67799d0e5bf88135b9acb2d22f2072dac6c5",
+          "window_offset": 24,
+          "window_rolling64": "b295113ed95986bf"
+        },
+        {
+          "fragment_id": "enterprise_check_cg06_rule_part_3",
+          "token_count": 64,
+          "token_sha256": "f61c1fc174aa01e6002e031befd0b4956801e05a3a7caeef0c042556f4dbc099",
+          "window_offset": 24,
+          "window_rolling64": "e4ec00cf7e730bf4"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_private_replay_stress_draw",
+      "bytes": 377,
+      "sha256": "23f54455c6b8ac68777a4ac644fe4867e6b70b8a3d085b235071bbd86303f91c",
+      "token_count": 93,
+      "token_sha256": "88c2fb5b4614f906c4c07c960dd290f2e7d3d9155d3f1ae7a08a618b2fe2e65d",
+      "fragments": [
+        {
+          "fragment_id": "msbf_private_replay_stress_draw_part_1",
+          "token_count": 64,
+          "token_sha256": "00c537d75b96acdccd6d4c60b51b618295cb7671ad309432d2aa1db6c8958ccd",
+          "window_offset": 24,
+          "window_rolling64": "01a357c1b00123f0"
+        },
+        {
+          "fragment_id": "msbf_private_replay_stress_draw_part_2",
+          "token_count": 64,
+          "token_sha256": "cad1a2c220ba1dec1243992cd8ae313880e5c93b64354994e81b5728210d748e",
+          "window_offset": 24,
+          "window_rolling64": "0d68680ff53e2a94"
+        },
+        {
+          "fragment_id": "msbf_private_replay_stress_draw_part_3",
+          "token_count": 64,
+          "token_sha256": "3ef22bf63e4c7ba3cb86553060e4136c6efcd0724afdec30f5bd6ef0b525bf0b",
+          "window_offset": 24,
+          "window_rolling64": "d8bc84df26b94b3a"
+        }
+      ]
+    },
+    {
+      "source_id": "msbf_private_replay_rank",
+      "bytes": 516,
+      "sha256": "c7b2015f3a03def8236d930b1f41de30509de9753dfe07b74adcf48379d4c3e6",
+      "token_count": 123,
+      "token_sha256": "75bfa3618fd1592e28953f9c55e1937c04cfea76a10a6191ff34b708292d6f34",
+      "fragments": [
+        {
+          "fragment_id": "msbf_private_replay_rank_part_1",
+          "token_count": 64,
+          "token_sha256": "b51b910607f30dc810ef65b8052de9c022dd5f2c5b1a731ffdfcde9ca52cd57d",
+          "window_offset": 24,
+          "window_rolling64": "2c80ad520a1ac17c"
+        },
+        {
+          "fragment_id": "msbf_private_replay_rank_part_2",
+          "token_count": 64,
+          "token_sha256": "c4c93cb143676be084d44f566fc9d9eb30c2a611d897854df311b0990ae46496",
+          "window_offset": 24,
+          "window_rolling64": "fd966b615b7e1a2c"
+        },
+        {
+          "fragment_id": "msbf_private_replay_rank_part_3",
+          "token_count": 64,
+          "token_sha256": "8e50265fa9b398ac8823caad1ec4cf852652f19aff6348fa9b60413152dd499b",
+          "window_offset": 24,
+          "window_rolling64": "f458b48e6aeb585c"
+        }
+      ]
+    }
+  ]
+}

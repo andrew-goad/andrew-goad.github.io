@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reproduce the financing and repayment findings · MSBF</title><style>
+:root{color-scheme:light;--ink:#16323d;--line:#bfd0cd;--accent:#006966}
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{border-bottom:1px solid var(--line);background:#fff} header div,main{width:min(62rem,calc(100% - 2.5rem));margin:auto}
+header div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem;padding:1rem 0}header a{font-weight:650;text-decoration:none}
+a{color:var(--accent);text-underline-offset:.18em}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #af5918;outline-offset:3px}
+main{padding:2.5rem 0 4rem}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;letter-spacing:-.02em;font-weight:500}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);margin:0 0 1.3rem}h2{font-size:clamp(1.6rem,3vw,2.15rem);margin:2.1rem 0 .75rem}
+p,li{max-width:78ch}h3{font-size:1.35rem}pre, code{font-family:ui-monospace,monospace;font-size:.9em}
+pre{overflow:auto;background:#f0f2ee;border-left:.25rem solid var(--accent);padding:1rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{padding:.6rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:#15534f}
+.table-wrap{overflow-x:auto;margin:1rem 0}main{overflow-wrap:anywhere}.table-wrap table{min-width:36rem}img{max-width:100%;height:auto}ol,ul{padding-left:1.5rem}
+</style></head><body>
+<header><div><a href="../index.html#750b/evidence">Return to the research</a><a href="../PROJECT_GUIDE.html">Project guide</a></div></header>
+<main><h1 id="reproduce-the-financing-and-repayment-findings">Reproduce the financing and repayment findings</h1>
+<p>The five studies each have a distinct synthetic population. Among the three 750-merchant runs, the <a href="official_750_r26_summary.csv">Local DBeaver summary</a> reports the original DBeaver campaign, the <a href="application_paths.csv">Local GUI paired decisions</a> follow Local Take 4, and the <a href="aws_750_take1_summary.csv">AWS GUI summary</a> records AWS Take 1. Look up each finding under its own run.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr class="header">
+<th>Study</th>
+<th>Source of its reported outcomes</th>
+<th style="text-align: right;">Decisions</th>
+<th style="text-align: right;">Daily monitoring records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>750 · Local DBeaver</td>
+<td><em>750-Merchant Cohort Validation</em>, pp. 2–3 and 28. Scenario aggregates include the certified ending balance after servicing.</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">15,600</td>
+</tr>
+<tr class="even">
+<td>750 · Local GUI</td>
+<td>Governed final decisions, bookings and daily remittances in the Local 750 return</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">18,000</td>
+</tr>
+<tr class="odd">
+<td>750 · AWS GUI</td>
+<td>EC2 campaign report for decisions, principal and monitoring rows. Power BI P04 for day-120 payoff and open counts.</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">16,320</td>
+</tr>
+<tr class="even">
+<td>2,500 · AWS PowerShell</td>
+<td>Validated decision, funding and monitoring extracts from the historical two-module study</td>
+<td style="text-align: right;">5,000</td>
+<td style="text-align: right;">51,480</td>
+</tr>
+<tr class="odd">
+<td>25,000 · AWS GUI</td>
+<td>AWS campaign decision summary, funding records, daily monitoring and matched Tableau data</td>
+<td style="text-align: right;">50,000</td>
+<td style="text-align: right;">521,040</td>
+</tr>
+</tbody>
+</table></div>
+<p>For 2,500 merchants, the operator launched two modules from PowerShell on AWS. For 25,000, the operator opened an early AWS campaign console from PowerShell and used the browser to submit and monitor the run.</p>
+<p>The records model financing offers to synthetic businesses. They support comparisons within each experiment. Observed performance in a real lending portfolio remains an empirical question.</p>
+<h2 id="recalculate-the-exhibits">Recalculate the exhibits</h2>
+<p>Download or clone the complete public delivery repository, <a href="https://github.com/andrew-goad/andrew-goad.github.io">andrew-goad/andrew-goad.github.io</a>, then run these commands from its root with Python 3.11 or later. Keep <code>projects/msbf/README.md</code> and the complete <code>merchant-sales-based-financing-strategy-simulator/</code> directory together. The checks use the included recorded extracts and Python standard library; downloading a checker alone is insufficient.</p>
+<pre class="powershell"><code>python -B merchant-sales-based-financing-strategy-simulator/evidence/verify_studies.py
+python -B merchant-sales-based-financing-strategy-simulator/evidence/check_readme_table.py --repository-root .</code></pre>
+<p>The first command checks the study file digests, reconciles the AWS 750 endpoint counts to funded accounts and checks the scenario aggregates. For Local Take 4 and the two larger studies it reconciles the financing decisions and day-120 contractual receivables, and recalculates the daily payments in each featured trace. It also checks the decision transition counts, the earlier payoff example, the counteroffer counts and the recorded durations. The second checks the current public project README comparison and the preserved five-study research page (<code>archive/index.html</code>) against the same extracts. It verifies Baseline and Recession Energy separately in each preserved funding table, including principal and supportable share, and checks each selector’s label and the decisions and monitoring totals at the top of each study. <a href="verify_studies.py">Study verifier</a> · <a href="check_readme_table.py">README and preserved research checks</a> · <a href="study_extract_sha256.json">Study file checksums</a></p>
+<p>These commands check recorded evidence and bounded payment arithmetic. Native generation, underwriting, monitoring classification, the current JavaScript workbench, browser navigation and the private service are <strong>NOT RUN</strong>.</p>
+<h2 id="choose-the-right-denominator">Choose the right denominator</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Records to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>How did the policy classify all applicants?</td>
+<td>The <a href="decision_counts.csv">seven decision categories</a> sum to the size of each cohort in each scenario. The 750 rows in this file cover Local Take 4. A supportable path includes either authorization or a referral for review. Only the two authorization categories funded in these studies.</td>
+</tr>
+<tr class="even">
+<td>Where did the same applicant go under stress?</td>
+<td>The <a href="governed_decision_transitions.csv">matched decisions</a> cross authorization, review and decline. The last column counts changes among the seven detailed categories, including a counteroffer replacing an approval for the full request. The totals are 241 of 750 in the Local Take 4 rehearsal, 822 of 2,500 and 8,163 of 25,000.</td>
+</tr>
+<tr class="odd">
+<td>Which merchants received financing in each scenario?</td>
+<td>For Local 750, compare <a href="application_paths.csv">all paired decisions and closing balances</a> with <a href="funding_pairs.csv">issued principal</a>. The <a href="funded_paths_2500.csv">2,500</a> and <a href="funded_paths_25000.csv">25,000</a> extracts include each merchant funded in at least one scenario.</td>
+</tr>
+<tr class="even">
+<td>How many still owed money after 120 days?</td>
+<td>A positive closing contractual receivable counts as open. A zero balance records payoff. A blank scenario balance denotes an application that received no financing in that scenario. Restrict both sides to merchants funded twice to compare the same borrowers.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="aws-750-endpoint">AWS 750 endpoint</h2>
+<p>In the AWS workbook, open <strong>P04 · Servicing &amp; Exceptions</strong> and read <strong>Endpoint monitoring posture</strong> for all accounts in each scenario. Baseline shows 105 paid off and 5 in severe shortfall. Recession Energy shows 25 paid off and 1 in severe shortfall. Every other category is zero. The funded portfolios contain 110 and 26 accounts, respectively. <a href="aws750/P04_All.png">Baseline capture</a> · <a href="aws750/P04_All_R.png">Recession Energy capture</a></p>
+<p>P04 counts distinct funded accounts by monitoring status on the last observation date, November 22, 2026 (day 120). Module 2.5 assigns “Paid off” when the closing contractual receivable reaches zero. The five Baseline accounts and one Recession Energy account in severe shortfall therefore ended with a positive contractual balance. The <code>paid_off</code> and <code>open_accounts</code> fields in the <a href="aws_750_take1_summary.csv">AWS study summary</a> record those endpoint counts.</p>
+<h2 id="follow-the-sales-into-the-payments">Follow the sales into the payments</h2>
+<p>The three detailed daily traces below follow merchants who received matching terms. Their first 60 collection days replay the same sales history. Day 61 first draws on a date affected by the energy shock. A daily payment equals eligible sales multiplied by the contractual remittance rate, rounded to cents and capped at the opening receivable. <a href="../figures/merchant_462_receivable.png">Local Take 4 · merchant 000462 and repayment chart</a> · <a href="merchant_000462.csv">Local Take 4 daily ledger</a> · <a href="merchant_002411.csv">2,500 · merchant 002411</a> · <a href="merchant_009886.csv">25,000 · merchant 009886</a></p>
+<p>The Local 750 files also show <a href="jointly_funded_terms_and_payoff.csv">terms and payoff dates for the 35 merchants funded twice</a>. Merchant 000499 repaid one day earlier under stress. The daily records let you inspect the replayed sales, simulation factors, eligible sales and actual collections behind that result. <a href="merchant_000499_stress_sales.csv">Merchant 000499</a></p>
+<p>The suggested GUI experiment raises the minimum counteroffer amount. The <a href="counteroffer_floor_sensitivity.csv">standard-policy counteroffer counts</a> show how many selected offers were below 60% of the request. Estimating the change in approvals or payments requires a separate challenger run.</p>
+<h2 id="interpreting-computation-time">Interpreting computation time</h2>
+<p>The 750 · Local GUI campaign recorded 1 h 59 min 33 s of financial computation. For the separate 750 · AWS GUI campaign, the operator estimated about 45 minutes of computation. For 2,500, the 2 h 24 min sums two module receipts from different executions. The displayed m7i.4xlarge is the reference configuration. The Module 1 receipt identifies m7i-flex.large, and the Module 2 receipt leaves the instance type unspecified. The 25,000 campaign recorded 15 h 26 min of computation. Study sizes, releases and execution procedures differ. <a href="execution_records.csv">Execution records, platforms and clock scope</a></p>
+<p><a href="../source-notices/MSBF_PROJECT_LICENSE.txt">Project license</a></p>
+</main>
+</body></html>
+<!-- Source SHA-256 4ebfe8117f50e5c891130de962bd08f550344938044cd5ce04f151d45ef53644 / HTML SHA-256 3085f1a82a5a08d739509eb3b68ee282145bd4bc361b6ccf617386123219404d / Renderer SHA-256 b5d38131c90cadcdf51a0a61f2b33e89238ba421403d2d160dce217f9173110f -->
