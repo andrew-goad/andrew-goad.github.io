@@ -176,9 +176,7 @@ function historyCase(id) {
 function drawHistory(r) {
   const runs=groups[state.key].pair.map(v=>D.g.runInfo[v].id);
   $('detail').innerHTML='<div class="kicker">'+esc(state.key)+' · '+runs.join(' / ')+'</div><h2>'+applicant(r.id)+' · '+esc(r.product)+'</h2>'
-    +para('The retained run history records a '+usd(r.src.request)+' request in this matched comparison. A detailed underwriting receipt for this borrower is unavailable in this sample.')
-    +comparison([tr('Policy run',runs),tr('Recorded decision',r.sides.map(s=>routes[s.decision])),
-      tr('Offer issued',r.sides.map(s=>s.decision<2?usd(s.amount):'No offer')),tr('Modeled loss on offer',r.sides.map(s=>s.decision<2?usd(s.loss):'—'))]);
+    +'<p class="recorded-summary-note">The original ledger retains the reasons, requested profile and final terms for this comparison. A detailed sizing workpaper is not supplied in this comparison view.</p>';
 }
 function describeMissing(wanted) {
   const scope=cd?state.key:studies[state.key];
@@ -268,7 +266,7 @@ function paintAccounts(forcePage=false) {
     ' Each applicant counts once. The chart and pricing ledger cover all '+fmt(pop)+' matched applications in the '+selection+'.'+
     (!stage.startsWith('sizing')&&!window.CDS_REQUEST_BOUNDARIES?' Requested-profile evidence could not be loaded.':''):
     fmt(available.length)+' retained applicant'+(available.length===1?'':'s')+' in this selection, including '+fmt(nDetailed)+' with detailed underwriting receipts.'+searchType+' The chart and pricing ledger cover all '+fmt(pop)+' matched applications.';
-  $('accounts').innerHTML=table([cd?'Application':'Merchant',cd?'Product':'Study / industry','Requested',...arms],items.map(r=>tr('<button type="button" data-id="'+r.id+'" data-key="'+keyOf(r)+'" aria-pressed="'+(keyOf(r)===state.sel)+'">'+applicant(r.id)+'</button>',[cd?esc(r.product)+(r.historyOnly?' · run history':''):studies[r.study]+'<br>'+esc(r.product),usd(cd?r.src.request:r.request),pairName(r,0),pairName(r,1)],keyOf(r)===state.sel?'chosen':'')));
+  $('accounts').innerHTML=table([cd?'Application':'Merchant',cd?'Product':'Study / industry','Requested',...arms],items.map(r=>tr('<button type="button" data-id="'+r.id+'" data-key="'+keyOf(r)+'" aria-pressed="'+(keyOf(r)===state.sel)+'">'+applicant(r.id)+'</button>',[cd?esc(r.product)+(r.historyOnly?' · recorded summary':''):studies[r.study]+'<br>'+esc(r.product),usd(cd?r.src.request:r.request),pairName(r,0),pairName(r,1)],keyOf(r)===state.sel?'chosen':'')));
   const n=available.length;
   $('pager').innerHTML=n>state.per?'<button data-step="-1" '+(state.page===0?'disabled':'')+'>Previous</button><span>'+fmt(start+1)+'–'+fmt(start+items.length)+' of '+fmt(n)+'</span><button data-step="1" '+(start+items.length>=n?'disabled':'')+'>Next</button>':'';
   const hasAccountFilters=Boolean(search||filtered||explicit);
@@ -277,9 +275,8 @@ function paintAccounts(forcePage=false) {
   if(current) { if(current.historyOnly) drawHistory(current); else drawAccount(current);
     const section=document.createElement('section');section.id='borrower-pricing';section.className='ledger receipt-pricing';
     section.innerHTML=window.CDSBudget.accountPricing(current);
-    const lead=$('detail').querySelector('.decision-lead, h2 + p');
-    (lead||$('detail').querySelector('h2')).after(section);
     window.CDSDecisionBasis.insert(state.key,current,$('detail'));
+    $('detail').append(section);
   }
   else {
     const info=describeMissing(missing);

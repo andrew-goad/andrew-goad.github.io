@@ -156,6 +156,8 @@
     let monthPage = 0;
     let monthView = 'all';
     let listedGroup = -1;
+    let renderedAccount = null;
+    let restoringAddress = false;
     const options = Object.entries(titles).filter(([key]) => all.some(a => a.remediation_treatment === key));
     root.setAttribute('aria-labelledby', 'ex-heading');
     root.innerHTML = `
@@ -324,12 +326,16 @@
         safeCode(endMark[1]) + ' (' + escapeText((codeMeaning[endMark[1]] || 'other history').toLowerCase()) + '). ' : '';
       const changesAfterIssue = chronological.filter(row => row[0] > a.impact_end_date && isChanged(row)).length;
       const extension = changesAfterIssue ? 'The proposed cleanup also changes ' + plural(changesAfterIssue, 'month') + ' after the bank issue ends.' : '';
-      monthView = 'all';
+      const previousMonthView = monthView;
+      const previousMonthPage = monthPage;
+      const sameAccount = renderedAccount === a.account;
+      monthView = sameAccount ? previousMonthView : 'all';
       const firstChange = chronological.findIndex(isChanged);
       const decisionMonth = current && lastSevere ? chronological.indexOf(lastSevere) :
         deleted ? chronological.findIndex(row => inWindow(row) && row[1] === 'L') : -1;
       const start = decisionMonth >= 0 ? decisionMonth : firstChange >= 0 ? firstChange : chronological.findIndex(inWindow);
-      monthPage = Math.max(0, Math.floor(start / pageSize));
+      monthPage = sameAccount ? previousMonthPage : Math.max(0, Math.floor(start / pageSize));
+      renderedAccount = a.account;
       function originalCell(key) {
         if (a[key] != null) return safeCode(a[key]);
         return key === 'date_of_first_delinquency' ? 'No date stored' : 'Blank';
@@ -355,6 +361,7 @@
       const ratingNote = ratingChanged && window.metro2Field25?.standardRating ? ' ' + escapeText(window.metro2Field25.standardRating(a)) : '';
       el('record').innerHTML = `
         <header class="ex-casehead" id="account=${encodeURIComponent(a.account)}"><div><h3 id="ex-account-heading">Account ${escapeText(a.account)}</h3><p class="ex-profile">Synthetic profile · ${escapeText(humanize(a.profile_type))}</p></div><a href="#account=${encodeURIComponent(a.account)}" class="ex-case-link">Link to account</a></header>
+        <div class="ex-study-context" aria-label="Selected account context"><p><strong>Recorded study</strong>${num(all.length)} accounts · ${escapeText(data.meta.sourceKind === 'replay' ? 'controlled replay' : 'supplied recorded data')}</p><p><strong>Observation</strong>${escapeText(a.latest_doai)} · history through ${month(a.php_left_byte_date)}</p><p><strong>Review state</strong>${hasReview(a) ? 'Open · original cure evidence still required' : 'Not in the monthly cure queue'} · ${escapeText(titleFor(a))}</p></div>
         <section class="ex-timing" aria-labelledby="ex-timing-title"><h4 id="ex-timing-title">When did the issue and its credit impact end?</h4>
           <p class="ex-asof">Account status (17A) as of <strong>${escapeText(a.latest_doai)}</strong> · Original payment history through <strong>${month(a.php_left_byte_date)}</strong></p>
           <table class="ex-dates"><caption class="ex-sr">Bank issue, credit impact and qualifying cure months for account ${escapeText(a.account)}</caption>
@@ -382,6 +389,9 @@
           <p>${clearFlags ? '“Clear stored date” is a SQL instruction. For a retained tradeline, a false clear flag and an empty replacement carry the existing date forward.' : 'This export lacks complete field-clear flags. An empty replacement with no clear flag can mean either an unchanged value or a request to clear the stored value.'} Full simulated history is stored newest first.</p>
           <p>The 2020 guide uses <code>00000000</code> in the 426-character record when Field 25 calls for zero fill. Consumer indicators can change the applicable rule. Confirm the current instructions in CDIA’s access-controlled guide. <a href="${escapeText(field25Guide)}">Field 25 guidance and exceptions</a></p>
         </details>`;
+      const monthPicker = el('month-filter');
+      if (!Array.from(monthPicker.options).some(option => option.value === monthView)) monthView = 'all';
+      monthPicker.value = monthView;
       renderMonths();
       el('live').textContent = plural(matches.length, 'matching account') + '. Showing account ' + formatId(a) + ', ' + titleFor(a) + '.';
     }
@@ -398,6 +408,7 @@
         el('months').innerHTML = '<p class="ex-month-empty">No months meet this selection.</p>';
         return;
       }
+      monthPage = Math.max(0, Math.min(monthPage, Math.ceil(rows.length / pageSize) - 1));
       const start = monthPage * pageSize;
       const end = Math.min(start + pageSize, rows.length);
       const markedCode = s => '<span class="ex-code ex-' + classification(s) + '"><b>' + escapeText(s) + '</b><span>' + (codeMeaning[s] || 'Other history') + '</span></span>';
@@ -419,37 +430,72 @@
       syncMatches(a);
     }
 
-    function hashId() {
-      return location.hash.startsWith('#account=') ? location.hash.slice('#account='.length) : null;
+    function addressParams() {
+      const hash = location.hash.slice(1);
+      if (/^(account|q|treatment|review|months|monthPage)=/.test(hash)) return new URLSearchParams(hash);
+      if (hash === 'explorer' || !hash) return new URLSearchParams(location.search);
+      return new URLSearchParams();
     }
 
-    function openLinked() {
-      const id = hashId() ?? (location.hash === '#explorer' || !location.hash ? new URLSearchParams(location.search).get('account') : null);
-      if (id === null) return false;
-      const a = /^\d+$/.test(id) ? byId.get(id.replace(/^0+(?=\d)/, '')) : null;
-      if (a) {
-        useGuide(a);
-        root.scrollIntoView();
-      } else {
-        resetFilters();
+    function openLinked(event) {
+      const params = addressParams();
+      const hasState = ['account','q','treatment','review','months','monthPage'].some(key => params.has(key));
+      if (!hasState) {
+        if (event && (!location.hash || location.hash === '#explorer')) {
+          resetFilters(); renderedAccount = null; syncMatches(guides[0]?.pick || all[0]);
+        }
+        return false;
+      }
+      restoringAddress = true;
+      resetFilters();
+      el('find').value = (params.get('q') || '').slice(0,80);
+      if (options.some(([value]) => value === params.get('treatment'))) el('treat').value = params.get('treatment');
+      if (['0','1','field'].includes(params.get('review'))) el('review').value = params.get('review');
+      const id = params.get('account');
+      const a = id && /^\d+$/.test(id) ? byId.get(id.replace(/^0+(?=\d)/, '')) : null;
+      if (id !== null && !a) {
         el('find').value = id;
         syncMatches(null, true);
-        root.scrollIntoView();
+      } else {
+        renderedAccount = null;
+        syncMatches(a);
+        if (selected) {
+          const picker = el('month-filter');
+          const requested = params.get('months');
+          if (Array.from(picker.options).some(option => option.value === requested)) monthView = requested;
+          const requestedPage = Number(params.get('monthPage'));
+          if (params.has('monthPage') && Number.isSafeInteger(requestedPage) && requestedPage >= 1) monthPage = requestedPage - 1;
+          picker.value = monthView;
+          renderMonths();
+        }
       }
+      restoringAddress = false;
+      for (let parent = root.parentElement; parent; parent = parent.parentElement) if (parent.tagName === 'DETAILS') parent.open = true;
+      if (!event || event.type === 'hashchange') root.scrollIntoView({block:'start'});
       return true;
     }
 
-    function syncLink() {
-      // Avoid adding a history entry for every keystroke or filter change.
-      if (hashId() === null && !new URLSearchParams(location.search).has('account')) return;
+    function syncLink(replace = false) {
+      if (restoringAddress) return;
+      const params = new URLSearchParams();
+      if (selected) params.set('account', String(selected.account));
+      if (el('find').value) params.set('q', el('find').value);
+      if (el('treat').value) params.set('treatment', el('treat').value);
+      if (el('review').value) params.set('review', el('review').value);
+      if (selected && monthView !== 'all') params.set('months', monthView);
+      // Explicit page one keeps generated views distinct from legacy account-link defaults.
+      if (selected) params.set('monthPage', String(monthPage + 1));
       const url = new URL(location.href);
-      url.searchParams.delete('account');
-      url.hash = selected ? 'account=' + encodeURIComponent(selected.account) : 'explorer';
-      try { history.replaceState(history.state, '', url); } catch { /* Downloaded files can have a restricted origin. */ }
+      // The fragment owns explorer state after an edit; retain other tools' query context.
+      for (const key of ['account', 'q', 'treatment', 'review', 'months', 'monthPage']) url.searchParams.delete(key);
+      url.hash = params.toString() || 'explorer';
+      if (url.href === location.href) return;
+      try { history[replace ? 'replaceState' : 'pushState'](history.state, '', url); }
+      catch { /* file: previews may have restricted history; the current view still works. */ }
     }
 
     root.addEventListener('input', event => {
-      if (event.target === el('find')) { syncMatches(); syncLink(); }
+      if (event.target === el('find')) { syncMatches(); syncLink(true); }
     });
     root.addEventListener('change', event => {
       const target = event.target;
@@ -459,7 +505,7 @@
         renderRecord();
         syncLink();
       }
-      if (target === el('month-filter')) { monthView = target.value; monthPage = 0; renderMonths(); }
+      if (target === el('month-filter')) { monthView = target.value; monthPage = 0; renderMonths(); syncLink(); }
     });
     root.addEventListener('click', event => {
       const btn = event.target.closest('button');
@@ -474,12 +520,14 @@
       if (btn.dataset.period) {
         monthPage += Number(btn.dataset.period);
         renderMonths();
+        syncLink();
         const same = root.querySelector('[data-period="' + btn.dataset.period + '"]');
         (same.disabled ? root.querySelector('[data-period]:not(:disabled)') : same)?.focus();
         el('live').textContent = root.querySelector('.ex-month-nav > span').textContent;
       }
     });
     window.addEventListener('hashchange', openLinked);
+    window.addEventListener('popstate', openLinked);
     if (!openLinked()) syncMatches(selected);
   }
 

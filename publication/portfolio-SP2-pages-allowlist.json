@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "andrew-goad/andrew-goad.github.io",
-  "baseline_head": "8465b6306b1ae00618625926e36240f1db53d637",
-  "status": "PROPOSED_S2_RECORDED_SHOWCASE_PRIVATE_WORKBOOKS; PUBLIC_CUTOVER_HOLD",
+  "baseline_head": "a5ccc76561e7e5a97cd5c0bbec9180ad9b6f77d7",
+  "status": "PRIVATE_E7_RECORDED_FACT_LAYOUT_FINISHING; PUBLICATION_HOLD",
   "baseline_source_files": [],
   "files": [
     {
@@ -95,6 +95,20 @@
       "bytes": 9908,
       "sha256": "987ba3d86e7bc6136cd59ad9c52588aee5a9d3bc8f9f861e7b1ff0d868d654b3",
       "git_blob_sha1": "322d9a90c0473ed2c955fdd153943c97922c449f"
+    },
+    {
+      "path": "credit_decisioning_strategy/assets/decision-explanation.css",
+      "source": "credit_decisioning_strategy/assets/decision-explanation.css",
+      "bytes": 6436,
+      "sha256": "9376fc5558b810156baeeed8e82e75444f9937c55f35e021ce5e70083b9582f6",
+      "git_blob_sha1": "4210cfba5bc163e7eb2095c64deaf924ef33e788"
+    },
+    {
+      "path": "credit_decisioning_strategy/assets/decision-explanation.js",
+      "source": "credit_decisioning_strategy/assets/decision-explanation.js",
+      "bytes": 30080,
+      "sha256": "36fdd0a71ed20ba67479aa8a9b4ccc01aec4ebf593ce759e3d5d90336ee99709",
+      "git_blob_sha1": "051d39febe70888998ca1b75ebc9fc257cec29b9"
     },
     {
       "path": "credit_decisioning_strategy/assets/decision-policy-context.js",
@@ -5989,6 +6003,20 @@
       "bytes": 58727,
       "sha256": "2814c61c6cf8449380e7f13600565563f73f964c443246481243b7a294d1abe8",
       "git_blob_sha1": "5ad11acc97293f893850657ee89110a7787598dc"
+    },
+    {
+      "path": "credit_decisioning_strategy/assets/selected-decision-data.js",
+      "source": "credit_decisioning_strategy/assets/selected-decision-data.js",
+      "bytes": 1326806,
+      "sha256": "49d6d7021a4235b1656c9d736be31612a0220bc4c631cc16917a02c64112e52c",
+      "git_blob_sha1": "300efac2c73ba1f1540884b95e8c91fe0217ccb2"
+    },
+    {
+      "path": "credit_decisioning_strategy/assets/selected-decision-evidence.js",
+      "source": "credit_decisioning_strategy/assets/selected-decision-evidence.js",
+      "bytes": 11865,
+      "sha256": "45b44921c9aa5d2e83835fd742798a2cc120312e37256703ac7cd20bffa7cf0a",
+      "git_blob_sha1": "0bb26a228c10a9b9b34b2854b75cfb8a48b50d77"
     },
     {
       "path": "credit_decisioning_strategy/assets/skip-navigation.js",
@@ -13056,9 +13084,9 @@
     {
       "path": "credit_decisioning_strategy/credit.js",
       "source": "credit_decisioning_strategy/credit.js",
-      "bytes": 61464,
-      "sha256": "80456dc02f430e319664cbaf4a5384dfad88af24d82d451d3883c5db7402e837",
-      "git_blob_sha1": "dccaf3c957c4d3b491f4009ab2ec53cfabe69f1c"
+      "bytes": 62624,
+      "sha256": "a6d5a2872866834b7de6b941109367b0b662dd61aa3a04046434891aa39b88eb",
+      "git_blob_sha1": "9a1caaba6eb8b4ef654d84d0afbb9a93e9767e37"
     },
     {
       "path": "credit_decisioning_strategy/cross-study/APP-00037759.html",
@@ -16668,9 +16696,9 @@
     {
       "path": "credit_decisioning_strategy/explorer.js",
       "source": "credit_decisioning_strategy/explorer.js",
-      "bytes": 23502,
-      "sha256": "5348f6e47a7d1b87b52195d638d3daec77c9c76cabfedd9d7da1fea9998f9c73",
-      "git_blob_sha1": "bd542928082019331bbc0820595cfdb09b1d3340"
+      "bytes": 23178,
+      "sha256": "cb52346e447f0979e3eda8a4e836817019b266c9b2c9b9e0b360fc54f0a99727",
+      "git_blob_sha1": "842eaac284a622998cb1f3334b55857e38075df0"
     },
     {
       "path": "credit_decisioning_strategy/guides/CDS-Credit-Policy-Parameter-Map.png",
@@ -16696,9 +16724,9 @@
     {
       "path": "credit_decisioning_strategy/portfolio.html",
       "source": "credit_decisioning_strategy/portfolio.html",
-      "bytes": 9679,
-      "sha256": "feb34293c7c21ee473eff2993c9c6524152b22333788e141afc310f8a2ea11a0",
-      "git_blob_sha1": "ff867a78b610d1d8f788848d496855cba23ec044"
+      "bytes": 9863,
+      "sha256": "c9b75abfd56b869853d128374c15f016f9cda92f82ec36fc6015aa91b53896f1",
+      "git_blob_sha1": "e62c207ae60a2b0d4c04d428d06f1081c83797d4"
     },
     {
       "path": "credit_decisioning_strategy/proof.css",
@@ -16920,9 +16948,9 @@
     {
       "path": "enterprise-reconciliation-reporting/START_HERE.md",
       "source": "enterprise-reconciliation-reporting/START_HERE.md",
-      "bytes": 8939,
-      "sha256": "ba438926ab326f1aa2dda5fd13dac30a59c518de8df87cde3bc152e3b1b8c133",
-      "git_blob_sha1": "9f20f9fa010436635ee63b6a7efcf721ac90c7d4"
+      "bytes": 1678,
+      "sha256": "0bb7a6d78d83c532ca35208b88c446b400f2be8e4c10f39db53630920e03ac3f",
+      "git_blob_sha1": "73d3ae103aaa9c63d59882d5d816dc441164bf38"
     },
     {
       "path": "enterprise-reconciliation-reporting/VALIDATION.md",
@@ -16967,6 +16995,13 @@
       "git_blob_sha1": "47a7f40902a47b5c41444ac0cffa7afc94c8e658"
     },
     {
+      "path": "enterprise-reconciliation-reporting/campaign-entrance-elevation.js",
+      "source": "enterprise-reconciliation-reporting/campaign-entrance-elevation.js",
+      "bytes": 53576,
+      "sha256": "03a4c34eff262a068cef8ccb14bc8db9fdf1ad60a179069be005ba9cc2ea878b",
+      "git_blob_sha1": "0c87ef09b4f90a683a03f891d7f33d68db0cdc51"
+    },
+    {
       "path": "enterprise-reconciliation-reporting/campaign-evidence-32cf3282f8f9.js",
       "source": "enterprise-reconciliation-reporting/campaign-evidence-32cf3282f8f9.js",
       "bytes": 7412433,
@@ -16976,30 +17011,30 @@
     {
       "path": "enterprise-reconciliation-reporting/campaign-insights.html",
       "source": "enterprise-reconciliation-reporting/campaign-insights.html",
-      "bytes": 33674,
-      "sha256": "5e64be8790cc7a891145ca9bd58818136a06cce110c3d70bdf526febbb586551",
-      "git_blob_sha1": "a3e22264f655021b3cb8b43fe6d5458e2f167e72"
+      "bytes": 33205,
+      "sha256": "a10953f8f2c9f1d090ec6df9fff90c06a6df82c0c6f942f227205277917f56a0",
+      "git_blob_sha1": "6d9316d43acf47ab56520aa7a82c112cacc9e243"
     },
     {
       "path": "enterprise-reconciliation-reporting/campaign.html",
       "source": "enterprise-reconciliation-reporting/campaign.html",
-      "bytes": 50926,
-      "sha256": "198b5857fab92cacdcdc2c9ec63724a5035172b87f6771463d9e138d9073d4b9",
-      "git_blob_sha1": "d3509697ccd48bfb7d0f2ad650dcd89ad4384ca9"
+      "bytes": 41778,
+      "sha256": "d95a4df9df8a0b0ffcc79cf142129a7a3f88e039742a9abd294f7a19e9669397",
+      "git_blob_sha1": "bb161bb00e1a557276a65e7b0a9b41ca6dba69ae"
     },
     {
       "path": "enterprise-reconciliation-reporting/comparison-preview.html",
       "source": "enterprise-reconciliation-reporting/comparison-preview.html",
-      "bytes": 12187,
-      "sha256": "2c481ef71616bf9ea0584a11ff280ac840f1ce8fe2bcec45d0e8bbafa804e66d",
-      "git_blob_sha1": "4e54182e2a0a7ea53df2eec719e1e7dc8b857e20"
+      "bytes": 12211,
+      "sha256": "41654d1341b959e5de378c682a736af093a17e93c8737fb26f477154fc7b7432",
+      "git_blob_sha1": "6b9a4892f84c6087e510af2299550420429ce84a"
     },
     {
       "path": "enterprise-reconciliation-reporting/documentation.html",
       "source": "enterprise-reconciliation-reporting/documentation.html",
-      "bytes": 11827,
-      "sha256": "4a67fcc439193fb519a50c441ef8ca32662a3d878d144f4f38b1ac6ae0a16e13",
-      "git_blob_sha1": "c55607ab83754b8379a1d567ad6185f2aa863b29"
+      "bytes": 11297,
+      "sha256": "e1d52f755a775862420e69d3dac643c2ac93b4e2989767df06223694fa851218",
+      "git_blob_sha1": "498ffb32d7782dbc26494960b33cb98467bfa7c8"
     },
     {
       "path": "enterprise-reconciliation-reporting/drill-data/index-CG01.js",
@@ -20656,6 +20691,20 @@
       "git_blob_sha1": "b510e080928a9853fe8b3e299f5611aa32a1a4a9"
     },
     {
+      "path": "enterprise-reconciliation-reporting/elevation.css",
+      "source": "enterprise-reconciliation-reporting/elevation.css",
+      "bytes": 8944,
+      "sha256": "54804310f60b3d9313cb991659dcb385e05e49039b77f5baa8e2531411c14e27",
+      "git_blob_sha1": "26ee226a8156f6d3b93baea20af1dd80293eba81"
+    },
+    {
+      "path": "enterprise-reconciliation-reporting/elevation.js",
+      "source": "enterprise-reconciliation-reporting/elevation.js",
+      "bytes": 8743,
+      "sha256": "93a5bf8a16af20ead6dd2f1634e4240bbcfd4b22f39153d01d5321461e7bf8a6",
+      "git_blob_sha1": "fecbf8cce9ba8fc4577498bc219eeb611a77b97f"
+    },
+    {
       "path": "enterprise-reconciliation-reporting/enterprise-shell.css",
       "source": "enterprise-reconciliation-reporting/enterprise-shell.css",
       "bytes": 792,
@@ -20665,23 +20714,23 @@
     {
       "path": "enterprise-reconciliation-reporting/evidence-provenance.html",
       "source": "enterprise-reconciliation-reporting/evidence-provenance.html",
-      "bytes": 15824,
-      "sha256": "39263f210665627665bf8b58185084eb64ac9b584768d68fe410abe2753d2eb8",
-      "git_blob_sha1": "1fe1beaed38f308ede68222dc6b3f0ec1e701566"
+      "bytes": 15382,
+      "sha256": "765a9802cb4c6eded4629a4927bf0ee4bc9ac47ee467aab7c4bc77f322510d1e",
+      "git_blob_sha1": "d162086c1743bca3c33c14bae544b0ae7443cbdb"
     },
     {
       "path": "enterprise-reconciliation-reporting/implementation.html",
       "source": "enterprise-reconciliation-reporting/implementation.html",
-      "bytes": 2841,
-      "sha256": "9c8bbdfb2876b0c3ea2727655a993ad842deaef9b4617b2edadd18ee332c4a39",
-      "git_blob_sha1": "149573ee6af9b944fcb6868805dde9f3b15412fa"
+      "bytes": 3709,
+      "sha256": "6f608027626996e4a7dad63f6715a9693c7bb23927256c1e80afb469cd1769c8",
+      "git_blob_sha1": "7724f43617e6641aebb78c82ba0e00568eb328f7"
     },
     {
       "path": "enterprise-reconciliation-reporting/index.html",
       "source": "enterprise-reconciliation-reporting/index.html",
-      "bytes": 50926,
-      "sha256": "bca62b645cce40b7bdc2d61fb73edb8a47ac264fc0f0d61a65dfaacfb08dc419",
-      "git_blob_sha1": "a7b02d9a11f8f15592f720b3dc1a378643a116fa"
+      "bytes": 28301,
+      "sha256": "853d98b4d79f66a2cc072d5df44ad3dfd8392abd0c910d52d65acda989d7d6a3",
+      "git_blob_sha1": "ce1808e6c02f7a026b337d882681ddfe0ce82bab"
     },
     {
       "path": "enterprise-reconciliation-reporting/operator/OPERATOR.md",
@@ -20938,9 +20987,9 @@
     {
       "path": "enterprise-reconciliation-reporting/run-your-own.html",
       "source": "enterprise-reconciliation-reporting/run-your-own.html",
-      "bytes": 37307,
-      "sha256": "438824f92a08d9d029a096a158a55973d1b79bf22653ed2b462944776beece0a",
-      "git_blob_sha1": "355330cb265c51a8f9361b6a1399018d3f0f1e9f"
+      "bytes": 36590,
+      "sha256": "c07c68b146f9a7653e04b834cd53bc5de014a37da20dd69b7f1ca9db3c83d9ee",
+      "git_blob_sha1": "b487f447e775e2d07bc4b85947b5b4d293dc2faf"
     },
     {
       "path": "enterprise-reconciliation-reporting/sample-report/applications.csv",
@@ -21078,9 +21127,9 @@
     {
       "path": "enterprise-reconciliation-reporting/verified-sample/report.html",
       "source": "enterprise-reconciliation-reporting/verified-sample/report.html",
-      "bytes": 11520,
-      "sha256": "6127d4b83dd15281916b617d483f2071478e96379cd3280bbd2edf811d7f6a8b",
-      "git_blob_sha1": "94a7442ff7fc885a4d6e490581a14b41cbea0396"
+      "bytes": 12953,
+      "sha256": "692ab1ce6eca484d07ef0e257947ba013d9d264d9eb9f8ba90158e4496439422",
+      "git_blob_sha1": "23b55bec492ae8f6cd89f5ab4304317493d78e51"
     },
     {
       "path": "enterprise-reconciliation-reporting/verified-sample/summary.json",
@@ -30955,9 +31004,9 @@
     {
       "path": "metro2-remediation-sandbox/cure.js",
       "source": "metro2-remediation-sandbox/cure.js",
-      "bytes": 3265,
-      "sha256": "c65cdca01600b0a0b69bc06ab6231b0ac533cc41b6bb84aaee259f84ba4cbb2d",
-      "git_blob_sha1": "25ebac429d8bf6857fea829cfe7144c961172b34"
+      "bytes": 3900,
+      "sha256": "fb5b54bbece2bb7662d3c9e69d37bf9f9bec20a4b06691d04fcc6c227a012b67",
+      "git_blob_sha1": "870970884ee3f496851913a001db21dc667b73fe"
     },
     {
       "path": "metro2-remediation-sandbox/data.js",
@@ -31037,11 +31086,25 @@
       "git_blob_sha1": "d7e66bf5374928e8a2331768266098060db08b2b"
     },
     {
+      "path": "metro2-remediation-sandbox/elevation.css",
+      "source": "metro2-remediation-sandbox/elevation.css",
+      "bytes": 8385,
+      "sha256": "14bf7ba71973fc835d8f7fc3ce9c484051f010855deb65e98a42f5d2028d8504",
+      "git_blob_sha1": "49ca6770179be1046ec38f22a99098fbbcb2cc7c"
+    },
+    {
+      "path": "metro2-remediation-sandbox/elevation.js",
+      "source": "metro2-remediation-sandbox/elevation.js",
+      "bytes": 2273,
+      "sha256": "635f272c31d4cdb436f0caac3ba6f1539d07c304cb85b8a4bc4dda8ec01be03a",
+      "git_blob_sha1": "a7e129ed09cbd4903860e06be0dbc3e4e01f41bf"
+    },
+    {
       "path": "metro2-remediation-sandbox/evidence-path.html",
       "source": "metro2-remediation-sandbox/evidence-path.html",
-      "bytes": 13594,
-      "sha256": "a3468dcad20271c3eededb3baa51d0e90c2b74923d1e5e42db7157cbcc4b08e7",
-      "git_blob_sha1": "283ca0746f6a4b435d3842d3951c763c68a6809e"
+      "bytes": 13009,
+      "sha256": "e870be17d25aa1c8f783df30779dceaf301c019741908a25cc368f84cfb1ad87",
+      "git_blob_sha1": "476616f6cb57bb77d26559c8581a056f2c481466"
     },
     {
       "path": "metro2-remediation-sandbox/evidence.css",
@@ -31074,9 +31137,9 @@
     {
       "path": "metro2-remediation-sandbox/explorer.js",
       "source": "metro2-remediation-sandbox/explorer.js",
-      "bytes": 35855,
-      "sha256": "d65d63907302466b7ae47a47ed44fa523aea16497551ede7e5ad9920074057f1",
-      "git_blob_sha1": "b5069ef5fccbaee915cd2ccf31543fdc7da7949c"
+      "bytes": 39211,
+      "sha256": "bfaed29ab21c385a737060337952b1deaad0fd09ba563f6987ee8f06339148e0",
+      "git_blob_sha1": "ebdcbc34e119cc7f90fbeb654aa522761c9411ca"
     },
     {
       "path": "metro2-remediation-sandbox/field25.js",
@@ -31095,37 +31158,37 @@
     {
       "path": "metro2-remediation-sandbox/history.js",
       "source": "metro2-remediation-sandbox/history.js",
-      "bytes": 1884,
-      "sha256": "2109ea692462599939dd980b96a76ed0dd3807519d861d8de590e100e7cbea14",
-      "git_blob_sha1": "2fd266403b42ae9108d6f2df65ef33f09ddca5cc"
+      "bytes": 3344,
+      "sha256": "9dee510d5dd024c762de6f5a27ec9babbbc982c3df51d66cd38df6167d91fe23",
+      "git_blob_sha1": "c10a9414fa2c33017c639fa035f90afe949262a7"
     },
     {
       "path": "metro2-remediation-sandbox/implementation.html",
       "source": "metro2-remediation-sandbox/implementation.html",
-      "bytes": 2726,
-      "sha256": "30c14ea9616f2ab3c7aded827a48d871c3a21b10f4629aba9a90f1e0fa262d18",
-      "git_blob_sha1": "abb0e7d85e449b0b926c09dfa197ce306498cdfa"
+      "bytes": 2812,
+      "sha256": "eb03a0569ee5a9f0460f043ac9e445a63885e77315f96dd4e183a680888c134f",
+      "git_blob_sha1": "804a6e36f80ef9504776613b8d734376f172d031"
     },
     {
       "path": "metro2-remediation-sandbox/index.html",
       "source": "metro2-remediation-sandbox/index.html",
-      "bytes": 70123,
-      "sha256": "3847329b46ec472ea5336f37768a02ac236cf06e0175a0f3043fead0bced94ce",
-      "git_blob_sha1": "c9ff598e9ac8089b9e250ed1d0d485b4e456a629"
+      "bytes": 70820,
+      "sha256": "ecf898c573853dc5754d1110e035294575c21cded07c2a37fc1d4e58456681de",
+      "git_blob_sha1": "812e20234fd31ffc395649c0fd7d56d680cbacac"
     },
     {
       "path": "metro2-remediation-sandbox/lead-case.js",
       "source": "metro2-remediation-sandbox/lead-case.js",
-      "bytes": 567,
-      "sha256": "76526157011fc491c55df7557c3949bd565474b94777c4e10d0b96d44bf75d9d",
-      "git_blob_sha1": "6173bac62f7aa90ad40f93f320a9b2ce37bb210d"
+      "bytes": 1401,
+      "sha256": "a106bf58971867ea4a3bf343c977721ecee3529fb955b44929549ef177e0a429",
+      "git_blob_sha1": "d736747b88705ab3ffa4b9eef96ccb2786f9f915"
     },
     {
       "path": "metro2-remediation-sandbox/manual-review/index.html",
       "source": "metro2-remediation-sandbox/manual-review/index.html",
-      "bytes": 7489,
-      "sha256": "4624d77cef0c3617a5c0033cb7b5b396f1fa674597895b0054d33d001d3aa0c7",
-      "git_blob_sha1": "94c3f86353e0f160cd23f9b4c3a0f768bcc96ab2"
+      "bytes": 6953,
+      "sha256": "bbe469a50815f6abbd9476779168148c8fd807336580e895abfa54a2128c89c8",
+      "git_blob_sha1": "50d49f07dd6337445787972eb3b6937b050d8a5f"
     },
     {
       "path": "metro2-remediation-sandbox/manual-review/queue.css",
@@ -31137,9 +31200,9 @@
     {
       "path": "metro2-remediation-sandbox/manual-review/queue.js",
       "source": "metro2-remediation-sandbox/manual-review/queue.js",
-      "bytes": 13343,
-      "sha256": "e45e51746246a705553970f80c03ed6776c03a0dbe1b4781cbaf07bf3c3576c9",
-      "git_blob_sha1": "4870978d17f6620f5204a105aaf27753e3972508"
+      "bytes": 13396,
+      "sha256": "1e0ad0e6a8cfb3101ce490cdc1e8231ff1809a6ce9099504143e887347779790",
+      "git_blob_sha1": "d274c6fcb53d7046e73402b8106c931d9f051801"
     },
     {
       "path": "metro2-remediation-sandbox/portfolio-shell.css",
@@ -31151,16 +31214,16 @@
     {
       "path": "metro2-remediation-sandbox/release.html",
       "source": "metro2-remediation-sandbox/release.html",
-      "bytes": 2751,
-      "sha256": "521c24056bd033692a3957ad2419faaf6ab91a843170482d8fb7426e95ab2ffa",
-      "git_blob_sha1": "3ddbe1d869532ae0c3f93d56f1d0bdcb2de5bb41"
+      "bytes": 3540,
+      "sha256": "56f226df864561512d649ab96bdc9e990db3ccabeb125fb479a8f6f7d7b5c2cb",
+      "git_blob_sha1": "31112da705c25b0b61975d49fcd04020d4d58fd6"
     },
     {
       "path": "metro2-remediation-sandbox/repository.html",
       "source": "metro2-remediation-sandbox/repository.html",
-      "bytes": 2593,
-      "sha256": "eab2ccc08a25d0bfd2ccbfd9f9c3889af28249b976bea2de55bd9f933df37659",
-      "git_blob_sha1": "dac388884326d1123aac596795284978f04a2bed"
+      "bytes": 2679,
+      "sha256": "637d7b52455cafeda2d245930eb70110bed415f1c5dbdf467e1f91918e0e511e",
+      "git_blob_sha1": "f0137a3de7d13a2eb77aa7f5379e431b0c8aa169"
     },
     {
       "path": "metro2-remediation-sandbox/requirements.html",
@@ -31193,9 +31256,9 @@
     {
       "path": "metro2-remediation-sandbox/run.html",
       "source": "metro2-remediation-sandbox/run.html",
-      "bytes": 8089,
-      "sha256": "01c8d6ad31eb3cf5efc2058730c52e04b45d78a5f920eeb0e06f77122c3c111a",
-      "git_blob_sha1": "50e9882c7ef80aa942934b57e7b383370f2067f3"
+      "bytes": 7696,
+      "sha256": "448e7c0feeb822f8ef3f0507aee7d55453c06660d229bdf0109214b1962de9ec",
+      "git_blob_sha1": "2d519576eb3beb4fc244f07d53be812e578d4595"
     },
     {
       "path": "metro2-remediation-sandbox/scale/data.js",
@@ -31207,9 +31270,9 @@
     {
       "path": "metro2-remediation-sandbox/scale/index.html",
       "source": "metro2-remediation-sandbox/scale/index.html",
-      "bytes": 3475,
-      "sha256": "28c752807d4bbcb4dfc9017eb5dd7720ac4081a23ff0fe0ee2c02ad8466bdaf1",
-      "git_blob_sha1": "f307f3ed81d7cdb1a34346391525d48574657db6"
+      "bytes": 2913,
+      "sha256": "8be4a206eca48bd1e56ac1ee4a2501bad88e747cfb8a481c12cc0221f55ee775",
+      "git_blob_sha1": "93b236e50e5e75dbd40ed88fa34c7b31d7c5f093"
     },
     {
       "path": "metro2-remediation-sandbox/scale/unpack.js",
@@ -31291,9 +31354,9 @@
     {
       "path": "portfolio/evidence-stories.html",
       "source": "portfolio/evidence-stories.html",
-      "bytes": 16329,
-      "sha256": "de3d88e0ee63fe2c11a931ff6f036ed311baee0aec9b8d7f8dd9c58923088fc0",
-      "git_blob_sha1": "ec815bfe0f8a1abc01cd7634ad5896c2318dde1d"
+      "bytes": 16369,
+      "sha256": "568690ebe0c5f95097e4703ec90815fa2ca4e9c10ddddb348a68ab6d06aa7cde",
+      "git_blob_sha1": "282a4f5a2524d77e33bec3188302181fe7611bf8"
     },
     {
       "path": "portfolio/index.html",
@@ -31354,9 +31417,9 @@
     {
       "path": "projects/cds/README.md",
       "source": "projects/cds/README.md",
-      "bytes": 8655,
-      "sha256": "c9d337d74ed06f92f3ca1011a11b6ff5a112ec0748a9c563fb3e5c6c2aa97f4f",
-      "git_blob_sha1": "1ff25c51f147e7803e50720dfdddec3009ec49d1"
+      "bytes": 10720,
+      "sha256": "1f76d3d626d8c896d6a3421543b55538d73bb71682c2fd7f3248ab641c8cfb15",
+      "git_blob_sha1": "454d156712419ed6239aa54bd8703b2ca4bc92c8"
     },
     {
       "path": "projects/enterprise/AI_COLLABORATION_HISTORY.md",
@@ -31375,9 +31438,9 @@
     {
       "path": "projects/enterprise/README.md",
       "source": "projects/enterprise/README.md",
-      "bytes": 2809,
-      "sha256": "6694b91796ea97f3c8744aee15ab6e614fd09e785d87168166f42082d4c2d57f",
-      "git_blob_sha1": "c493b4eeaa2e10f16dd9c2528b528ae201de7601"
+      "bytes": 3129,
+      "sha256": "fbf210dc3d8b57050870dbc34b4b4eede6e9a3f2f8e4410e51a649ad36f65546",
+      "git_blob_sha1": "6238101461785d61979f17e16b10c812780add7c"
     },
     {
       "path": "projects/enterprise/native/NATIVE_SAS_CANDIDATE.md",
@@ -31641,9 +31704,9 @@
     {
       "path": "projects/metro2/README.md",
       "source": "projects/metro2/README.md",
-      "bytes": 2735,
-      "sha256": "8d2d12a32308e357cc1edcea77639580769195fe65522964480ddba97602311c",
-      "git_blob_sha1": "9a76c22b9803c25a39ca1281bb9a6594fb9744cc"
+      "bytes": 2875,
+      "sha256": "9b8bafc4a3eab2c459fbb6a217a440635082bf6ed6ac36be237514df26c63020",
+      "git_blob_sha1": "23304d1cb3e668feeeffa87d30cca0d6efbc1f83"
     },
     {
       "path": "projects/msbf/LICENSE",

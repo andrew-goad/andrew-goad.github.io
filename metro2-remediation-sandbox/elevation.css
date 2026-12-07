@@ -1,0 +1,93 @@
+/* Four-project private elevation. Presentation only; recorded data remain unchanged. */
+:root{--ink:#153b3a;--dark:#153e38;--teal:#086756;--muted:#425b51;--line:#bdcabe;--wash:#edf1e8;--paper:#faf9f3;--sans:"Segoe UI",Arial,sans-serif}
+body.portfolio-experience{color:var(--ink);background:var(--paper);font:1rem/1.6 var(--sans)}
+html{scroll-behavior:auto;scroll-padding-top:1.25rem}
+[hidden]{display:none!important}
+main,section,article,figure,details,div{min-width:0}
+.wrap{width:min(1160px,calc(100% - 3rem))}
+.portfolio-shell .portfolio-shell-inner{max-width:1208px}
+.portfolio-shell .portfolio-title{min-width:0}
+.portfolio-shell .elevation-resource{font-size:.87rem;font-weight:650;min-height:44px;display:flex;align-items:center}
+.portfolio-shell .portfolio-tabs{gap:0 1.7rem}
+.portfolio-shell .portfolio-tabs a{font-size:.89rem!important}
+.hero{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(1.5rem,4vw,3.5rem);padding-block:clamp(2rem,4.3vw,3.8rem);align-items:center}
+.hero h1{font-size:clamp(2.7rem,4.8vw,4.35rem);max-width:15ch}
+.mast,.scale-head,.queue-mast,.run-hero{background:var(--wash)}
+.hero .hero-position{font-size:1rem;max-width:52ch;margin-block:1rem 1.4rem}
+.hero .deck{font-size:1.1rem;line-height:1.55}
+.actions{gap:.7rem 1.1rem;flex-wrap:wrap}
+.button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:1.4}
+.text-link{display:inline-block;font-weight:650;margin-block:.45rem;text-underline-offset:.2em}
+.lead-trace{background:#153e38;padding:clamp(1.1rem,2vw,1.65rem);margin:0;border-color:#9bbba4}
+.lead-trace h2{font-size:clamp(1.8rem,2.6vw,2.45rem)}
+.lead-trace .plot-kicker{color:#d9e9d1;font-size:.75rem;line-height:1.5}
+.trace-buttons button{background:#23564d;border-color:#7eaa98;min-height:48px}
+.trace-buttons button[aria-pressed="true"]{background:#f1d5a1;color:#173b36;border-color:#f1d5a1}
+.trace-phase{font-size:.81rem}
+.trace-detail{min-height:6.7rem;border-color:#688b78}
+.trace-context{border-top:1px solid #688b78;margin-top:1rem;padding-top:.85rem;font-size:.84rem;line-height:1.5;color:#e9f2e1}
+.trace-context p{margin:0 0 .55rem}.trace-context p:last-child{margin-bottom:0}
+.trace-context strong{color:#fff9e9}
+.status-open{display:inline-block;border:1px solid #d5bf8b;color:#f6dfa6;padding:.08rem .35rem;margin-right:.35rem;font-size:.78rem;font-weight:650}
+.evidence-waypoints{display:flex;gap:.6rem 1.8rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:1.05rem 0}
+.evidence-waypoints a{font-size:.89rem;font-weight:650;min-height:32px;display:flex;align-items:center}
+.paper>section{padding-block:clamp(2rem,4vw,3.25rem)}
+.paper>section h2{font-size:clamp(1.9rem,3.2vw,2.8rem);max-width:32ch}
+.decision-basis{background:#eef3e9;padding:1.1rem 1.25rem;margin:1.3rem 0;border-top:3px solid var(--teal)}
+.next-evidence{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2.5rem}
+.next-evidence-action{border-left:3px solid #aa7b39;padding-left:1.4rem}
+.next-evidence-action h3{font-size:1.6rem}
+.next-evidence-action .text-link{display:block;font-size:.9rem;margin-top:.8rem}
+.comparison-bridge{background:#edf1e8;margin-inline:-1.5rem;padding-inline:1.5rem!important}
+.comparison-pair{display:grid;grid-template-columns:1fr 1fr;max-width:640px;border-block:1px solid #b4c7b8;margin:1.2rem 0}
+.comparison-pair article{padding:1rem 1rem 1rem 0}.comparison-pair article+article{border-left:1px solid #b4c7b8;padding-left:1.5rem}
+.comparison-pair span{font-size:.9rem;font-weight:650}.comparison-pair strong{display:block;font:2.8rem/1.2 Georgia,serif;color:var(--teal);margin-top:.2rem}
+.comparison-pair p{font-size:.87rem;margin:0}
+.library-chapter{border:0!important;border-top:1px solid var(--line)!important;background:transparent!important;border-radius:0!important;margin:0!important;padding:0!important}
+.library-chapter>summary{display:list-item!important;background:transparent!important;padding:1.15rem .4rem!important;color:var(--teal);font-weight:650;font-size:1.08rem;line-height:1.4;cursor:pointer}
+.library-chapter>summary small{display:block;font-weight:400;color:var(--muted);font-size:.9rem;margin:.2rem 0 0 1rem;max-width:78ch}
+.library-chapter[open]>summary{border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+.chapter-content{padding:0 1rem 1rem}.chapter-content>section{padding-block:1.5rem;border-bottom:1px solid var(--line)}
+.chapter-content>section:last-child{border-bottom:0}.chapter-content h2{font-size:2rem!important}
+.study-library>p{max-width:85ch}
+.run-body>section{padding-block:2rem}.run-body .library-chapter{margin-block:1.5rem!important}
+.run-table{font-size:.95rem}.run-table th,.run-table td{padding:.7rem .8rem}
+.artifact-name{display:block;color:var(--muted);font: .76rem/1.5 ui-monospace,monospace;overflow-wrap:anywhere;margin:.1rem 0 .8rem}
+.table-scroll{max-width:100%;overflow:auto;overscroll-behavior-inline:contain;margin-block:.8rem}
+.table-scroll:focus-visible{outline:3px solid #99510c;outline-offset:3px}
+.table-scroll>table{margin:0;min-width:0}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #99510c;outline-offset:3px}
+.ex-study-context{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem 1.2rem;padding:.8rem 0;margin:.6rem 0 1.1rem;border-block:1px solid var(--line);font-size:.85rem}
+.ex-study-context strong{display:block;font-size:.76rem;color:var(--muted);font-weight:650}.ex-study-context p{margin:0}
+.ex-casehead h3{font-size:2rem}.ex-guides{gap:.45rem}.ex-guides button{font-size:.86rem;min-height:44px}
+.ex-month-table,.ex-fields table,.ex-dates{font-size:.91rem}
+.queue-intro h1{font-size:clamp(2.55rem,4.6vw,4rem)}
+.queue-detail,.queue-workspace>div{min-width:0}
+.end .wrap{flex-wrap:wrap;gap:.7rem 1.5rem}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 2rem)}.hero{grid-template-columns:1fr;gap:1.5rem}.hero h1{max-width:21ch;font-size:clamp(2.6rem,8vw,3.8rem)}
+ .hero .actions{margin-top:.4rem}.portfolio-shell .portfolio-shell-inner{padding-inline:1rem}
+ .portfolio-shell .portfolio-shell-row{gap:.3rem .8rem}.portfolio-shell .portfolio-title{flex-basis:auto;order:0;font-size:.8rem!important}
+ .portfolio-shell .elevation-resource{flex-basis:100%;font-size:.8rem;min-height:30px}
+ .portfolio-shell .portfolio-tabs{display:grid!important;grid-template-columns:1fr 1fr;gap:0 1rem}
+ .portfolio-shell .portfolio-tabs a{min-height:44px;font-size:.85rem!important;padding:.6rem 0!important}
+ .evidence-waypoints{display:grid;grid-template-columns:1fr 1fr;gap:.2rem .8rem;padding:.7rem 0}.evidence-waypoints a{font-size:.84rem}
+ .next-evidence{grid-template-columns:1fr;gap:1.1rem}.next-evidence-action{padding-left:1rem}
+ .comparison-bridge{margin-inline:-1rem;padding-inline:1rem!important}
+ .decision-basis dl{grid-template-columns:1fr}.chapter-content{padding-inline:0}
+ .ex-study-context{grid-template-columns:1fr 1fr}.ex-study-context p:last-child{grid-column:1/-1}
+ .ex-dates,.ex-fields table{min-width:520px}.run-table{min-width:340px}
+ .trace-grid{gap:5px}.trace-phase{font-size:.74rem}.trace-buttons span{font-size:.78rem}.trace-buttons strong{font-size:.84rem}
+ .lead-trace{padding:1rem}.trace-detail{min-height:0}.trace-context{font-size:.83rem}
+ .lead-case .case-steps{grid-template-columns:1fr}
+}
+@media print{
+ .portfolio-shell,.evidence-waypoints,.actions,.text-link,.library-chapter>summary,.ex-finder,.ex-guides,.ex-month-nav button,.end{display:none!important}
+ body.portfolio-experience{color:#000;background:#fff;font-size:10pt}.wrap{width:100%;max-width:none}
+ .hero{display:block;padding:0}.hero h1{font-size:28pt;max-width:none}.hero .opening{margin-bottom:1rem}
+ .lead-trace{color:#000;background:#fff;border:1px solid #777;break-inside:avoid}.lead-trace *{color:#000!important}
+ .trace-buttons button{background:#fff!important;color:#000!important;border-color:#666!important}.trace-context,.trace-detail{border-color:#777}
+ .next-evidence{display:block}.next-evidence-action{margin-top:1rem}.comparison-bridge{background:#fff;margin:0;padding:1rem 0!important}
+ .paper>section{padding:1rem 0}.paper>section h2{font-size:19pt}.table-scroll{overflow:visible}table{min-width:0!important;font-size:9pt!important}
+ .library-chapter{break-inside:auto}.library-chapter:not([open]){display:none}.decision-basis,.comparison-pair,.ex-study-context{break-inside:avoid}
+}

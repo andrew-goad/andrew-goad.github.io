@@ -36,6 +36,15 @@ Another experiment expanded entry into counteroffer testing and tightened offer 
 
 The full explorer contains **1,950,000 simulated decisions**. You can follow any application ID from 1 to 50,000 across all 39 runs. Selected teaching cases add a detailed risk-factor or counteroffer calculation. A full approval or feasible counteroffer counts as an offer. [See how blanks and zeroes affect the average offer in the Baseline sample](https://andrew-goad.github.io/forensic-data-integrity/#case-cds). Actual customer acceptance, booked balances, defaults, recoveries and profitability would require observed performance.
 
+## Connect a decision to its evidence
+
+The selected comparison view connects **205 application IDs across the existing 20 comparisons** to their saved reasons, source population, requested and offered economics, policy levels and retained workpapers. Each comparison uses its own matched population; the same numeric ID in another scenario is not interchangeable. This presentation uses the existing public campaign records and does not run a new lending decision.
+
+- **Why both policies declined.** [Follow CG02 / APP-00000002](https://andrew-goad.github.io/credit_decisioning_strategy/portfolio.html?comparison=CG02&app=2#detail): the 45% synthetic default-probability proxy exceeds the Baseline's 35% and Growth's 40% severe-risk decline thresholds. The $97,410.31 mortgage request is within the product range; the recorded stopping reason is severe modeled risk.
+- **Why review differs from an issued counteroffer.** [Follow CG18 / APP-00000029](https://andrew-goad.github.io/credit_decisioning_strategy/portfolio.html?comparison=CG18&app=29#detail): the $19,066.82 request lies $933.18 below the Baseline's $20,000 cap, within its inclusive ±$1,000 proximity window. The recorded Baseline review leaves terms unresolved. The Challenger's retained workpaper connects its $17,500 counteroffer to the product, payment and loss ceilings, rounding and feasibility. Proximity is supporting evidence for this recorded route, not a universal override of eligibility and rule priority.
+
+The opening distinguishes a route trigger from final sizing. A history summary can retain the actual counteroffer without retaining the complete calculation that produced it. Where a workpaper exists, open the original or inspect its sizing rows. Reconstructed receipt arithmetic is labeled separately from recorded native outputs, and absent intermediate fields are not presented as passed, failed or reached tests. The economics tables and editable post-decision earnings illustration remain available; changing that illustration cannot change the saved underwriting decisions.
+
 ## Saved results and validation
 
 - **Teaching explorer.** The [live explorer](https://andrew-goad.github.io/credit_decisioning_strategy/) and the [recorded-evidence release](https://github.com/andrew-goad/andrew-goad.github.io/releases/tag/source-protection-showcase-2026-12-05-S2) include the visual parameter map and searchable field key. The complete offline edition includes both guides and all 500 campaign data files.

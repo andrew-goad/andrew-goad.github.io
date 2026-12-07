@@ -232,5 +232,6 @@
     focusSelected();
   });
   window.addEventListener('hashchange', openLocation);
+  window.addEventListener('popstate', openLocation);
   openLocation();
 })();

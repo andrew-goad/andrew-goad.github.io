@@ -7,16 +7,28 @@
     ['July confirms the cure that began in May.', 'May, June and July each carry an original 0. The credit window closes at April. The proposed history replaces February’s 1, March’s 2 and April’s 1 with D. The account leaves the review queue.']
   ];
   const group = document.querySelector('#cure .month-row');
-  group.addEventListener('click', event => {
-    const button = event.target.closest('button[data-month]');
-    if (!button) return;
-    for (const option of group.querySelectorAll('button')) {
-      option.setAttribute('aria-pressed', String(option === button));
-    }
-    const [heading, description] = steps[Number(button.dataset.month)];
+  function showMonth(index, write=false) {
+    const button = group.querySelector('button[data-month="' + index + '"]');
+    if (!button || !steps[index]) return;
+    for (const option of group.querySelectorAll('button')) option.setAttribute('aria-pressed', String(option === button));
+    const [heading, description] = steps[index];
     document.getElementById('cure-label').textContent = heading;
     document.getElementById('cure-description').textContent = description;
+    if (write) {
+      const url = new URL(location.href); url.searchParams.set('cure-month', String(index));
+      if (url.href !== location.href) try { history.pushState(history.state, '', url); } catch {}
+    }
+  }
+  function restoreMonth() {
+    const value = new URLSearchParams(location.search).get('cure-month');
+    showMonth(value !== null && /^[0-4]$/.test(value) ? Number(value) : 4);
+  }
+  group.addEventListener('click', event => {
+    const button = event.target.closest('button[data-month]');
+    if (button) showMonth(Number(button.dataset.month), true);
   });
+  window.addEventListener('popstate', restoreMonth);
+  restoreMonth();
   const cohort = window.METRO2_DATA;
   const publishedSnapshot = document.getElementById('explorer')?.dataset.studySnapshot;
   if (publishedSnapshot && publishedSnapshot === cohort?.meta?.snapshotUTC && cohort.meta.sourceKind === 'replay' && cohort.meta.policyId === 'REVERSAL_AWARE_SEVERE_V2' && cohort.accounts.length === 1000) {

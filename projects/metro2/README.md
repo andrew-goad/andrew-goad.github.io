@@ -4,7 +4,7 @@
 
 [Open the exhibit](https://andrew-goad.github.io/metro2-remediation-sandbox/) · [Account 24064](https://andrew-goad.github.io/metro2-remediation-sandbox/#consumer-decision) · [Explore 25,000 accounts](https://andrew-goad.github.io/metro2-remediation-sandbox/scale/) · [Monthly review queue](https://andrew-goad.github.io/metro2-remediation-sandbox/manual-review/) · [Evidence downloads](https://andrew-goad.github.io/metro2-remediation-sandbox/release.html)
 
-Account 24064 receives five proposed monthly corrections after a two-month bank issue while its accurate pre-issue late mark remains. The bank still needs recovery evidence. The study demonstrates the difference between a supported correction and a case that can close.
+Account 24064 receives five proposed monthly corrections after a two-month bank issue while its accurate pre-issue late mark remains. At the May 1, 2024 snapshot, zero of the three required consecutive original current months have been observed. The next request is May performance from the June 1 snapshot. The study demonstrates the difference between a supported correction and a case that can close.
 
 ## Supported public experience
 
@@ -20,4 +20,4 @@ The public edition explains population design, remediation rules, cure threshold
 
 The 25,000-account reference contains 873,193 original account-months, 11,071 proposed monthly corrections and 3,048 ongoing cure reviews. Its source identity is distinct from later bounded retests. This is synthetic pre-production evidence, not current furnishing advice or a bureau submission.
 
-Included original material retains its existing MIT attribution. Referenced third-party guidance retains its own terms. This proposal does not alter historical grants or claim that every earlier copy can be erased.
+Included original material retains its existing MIT attribution. Referenced third-party guidance retains its own terms. This public edition does not alter historical grants or claim that every earlier copy can be erased.

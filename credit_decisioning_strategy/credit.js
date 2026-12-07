@@ -59,19 +59,32 @@ function explainCell(c,a,b){
 function drawAccount(record) {
   const id=record.id, key=state.key, target=$('detail');
   target.replaceChildren();
-  const pending=document.createElement('div');pending.className='case-receipt-request';
+  const kicker=document.createElement('p');kicker.className='kicker';kicker.textContent=key+' · '+groups[key].pair.map(i=>D.g.runInfo[i].id).join(' / ');
   const heading=document.createElement('h2');heading.textContent=applicant(id)+' · '+record.product;
-  const status=document.createElement('p');status.setAttribute('role','status');status.textContent='Loading the recorded underwriting receipt…';
-  pending.append(heading,status);target.append(pending);
-  window.R10PolicyReceipt(key,id).then(packet=>{
-    if(packet.id!==id || packet.key!==key || typeof packet.html!=='string') throw new Error('Wrong receipt');
-    if(!pending.isConnected) return;
-    const pricing=target.querySelector('#borrower-pricing');
-    target.innerHTML=packet.html;
-    if(pricing) (target.querySelector('.decision-lead')||target.querySelector('h2')).after(pricing);
-    window.CDSDecisionBasis.insert(key,record,target);
-  }).catch(()=>{
-    if(!pending.isConnected) return;
-    status.textContent='The underwriting receipt for '+applicant(id)+' is unavailable. Select the account again to retry.';
-  });
+  const workpaper=document.createElement('details');workpaper.id='recorded-workpaper';workpaper.className='recorded-workpaper';
+  const summary=document.createElement('summary');summary.textContent='Open the original detailed underwriting workpaper';
+  const pending=document.createElement('div');pending.className='case-receipt-request';
+  workpaper.append(summary,pending);target.append(kicker,heading,workpaper);
+  let attempt=0;
+  function loadReceipt(){
+    const token=++attempt;
+    const status=document.createElement('p');status.setAttribute('role','status');status.textContent='Loading the original recorded underwriting receipt…';
+    pending.replaceChildren(status);workpaper.dataset.receiptStatus='loading';
+    window.CDSDecisionBasis.markReceiptLoading?.(key,record,target);
+    window.R10PolicyReceipt(key,id).then(packet=>{
+      if(packet.id!==id || packet.key!==key || typeof packet.html!=='string') throw new Error('Wrong receipt');
+      if(!pending.isConnected || token!==attempt) return;
+      // Keep the original receipt body exact inside its own disclosure. The shared
+      // explanation is updated in place so a late receipt cannot reset controls.
+      pending.innerHTML=packet.html;workpaper.dataset.receiptStatus='ready';
+      window.CDSDecisionBasis.attachReceipt(key,record,target,packet);
+    }).catch(()=>{
+      if(!pending.isConnected || token!==attempt) return;
+      workpaper.dataset.receiptStatus='unavailable';
+      status.textContent='The original workpaper for '+applicant(id)+' could not be loaded. The recorded decision explanation remains above.';
+      const retry=document.createElement('button');retry.type='button';retry.dataset.retryReceipt='';retry.textContent='Retry this workpaper';retry.addEventListener('click',loadReceipt);
+      pending.replaceChildren(status,retry);window.CDSDecisionBasis.attachReceipt(key,record,target,null,true);
+    });
+  }
+  loadReceipt();
 }

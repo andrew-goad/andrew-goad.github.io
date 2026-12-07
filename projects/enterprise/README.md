@@ -2,9 +2,9 @@
 
 **Reconcile records. Explain what changed.** Match two datasets by business key, distinguish added/missing records, and trace decisions, amounts and reasons to their source versions. Run the generic comparison on your own data with the included Python tool or original SAS macro.
 
-**Same decision. $4,000 less.** A-003 keeps its Counteroffer label while its amount falls from $20,000 to $16,000. The evidence shows five matched keys, one key present only on each side, two decision changes and a third record with changed terms.
+**Same decision. $4,000 less.** A-003 keeps its Counteroffer label while its amount falls from $20,000 to $16,000. The evidence shows five matched keys, one key present only on each side, two decision changes and a third record with changed terms. Switch between decision-only and decision/amount/reason views on the same recorded sample, then follow population identity, source version and the CG18 portfolio investigation.
 
-[Open the tool](https://andrew-goad.github.io/enterprise-reconciliation-reporting/) · [Inspect A-003](https://andrew-goad.github.io/enterprise-reconciliation-reporting/verified-sample/report.html#pair-2) · [Run your own reconciliation](https://andrew-goad.github.io/enterprise-reconciliation-reporting/run-your-own.html) · [Recorded campaign findings](https://andrew-goad.github.io/enterprise-reconciliation-reporting/campaign-insights.html) · [All six projects](https://andrew-goad.github.io/)
+[Open the investigation](https://andrew-goad.github.io/enterprise-reconciliation-reporting/) · [Compare the recorded business fields](https://andrew-goad.github.io/enterprise-reconciliation-reporting/?comparison=fields&sample=A-003#comparison-contract) · [Run your own reconciliation](https://andrew-goad.github.io/enterprise-reconciliation-reporting/run-your-own.html) · [Recorded campaign findings](https://andrew-goad.github.io/enterprise-reconciliation-reporting/campaign-insights.html) · [All six projects](https://andrew-goad.github.io/)
 
 ## Supported public scope
 
@@ -18,4 +18,4 @@ The recorded CDS explorer traces 20 policy comparisons to groups and application
 
 [Operator source](operator/reconcile.py) · [Native reconciliation source](native/src/enterprise_reconciliation_diagnostic.sas) · [Curated collaboration account](AI_COLLABORATION_HISTORY.md) · [Implementation boundary](https://andrew-goad.github.io/enterprise-reconciliation-reporting/implementation.html)
 
-This is proposed SP2 delivery, not a new native lending or SAS qualification. Included material retains its original attribution and license; historical grants are not changed.
+The public edition provides recorded investigations and the documented generic reconciliation tools. The presentation revision adds no native lending or SAS qualification. Included material retains its original attribution and license; historical grants are not changed.
