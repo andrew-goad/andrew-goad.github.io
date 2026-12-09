@@ -1,5 +1,6 @@
 "use strict";
 (() => {
+  if (window.MSBFRC21Route?.active) return;
   const studyTitles = {
     local750: "Local DBeaver · 750 applications",
     take4: "Local GUI · 750 applications",

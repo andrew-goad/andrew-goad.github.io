@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "andrew-goad/andrew-goad.github.io",
-  "baseline_head": "a5ccc76561e7e5a97cd5c0bbec9180ad9b6f77d7",
-  "status": "PRIVATE_E7_RECORDED_FACT_LAYOUT_FINISHING; PUBLICATION_HOLD",
+  "baseline_head": "c67079f3273d654ed7dde417d0dc79af3d39d678",
+  "status": "EXACT_R3.2_PUBLICATION_ALLOWLIST_SEPARATE_AUTHORIZATION_REQUIRED",
   "baseline_source_files": [],
   "files": [
     {
@@ -34,6 +34,20 @@
       "git_blob_sha1": "7c0480a2be9557e0057ffcda2c3be9bfb4ceac4f"
     },
     {
+      "path": "assets/entryway-r1.css",
+      "source": "assets/entryway-r1.css",
+      "bytes": 9875,
+      "sha256": "1f80166d6e13b68d8d59d64cb605138c655c9d717b7ce6e497db38f02ce613e6",
+      "git_blob_sha1": "a01f6d7b0201d93a5c472f952fd71417d1293147"
+    },
+    {
+      "path": "assets/sps-r1.css",
+      "source": "assets/sps-r1.css",
+      "bytes": 5468,
+      "sha256": "2609d9be171cb6d28dfacc60fb3e8f3bb7849203f8dbba71dda7801441733e51",
+      "git_blob_sha1": "43192b2a35f97dcd2ec0da49a61107aefbcf80ed"
+    },
+    {
       "path": "credit_decisioning_strategy/Executive-Brief.pdf",
       "source": "credit_decisioning_strategy/Executive-Brief.pdf",
       "bytes": 60051,
@@ -50,9 +64,9 @@
     {
       "path": "credit_decisioning_strategy/architecture.html",
       "source": "credit_decisioning_strategy/architecture.html",
-      "bytes": 14512,
-      "sha256": "4b0b862a72cd81ee65c39fdc6f1297318157101a4fe2c82d0f2b65a344aded31",
-      "git_blob_sha1": "a74aa6c87e7f46e2958498073bf7a4f62099918b"
+      "bytes": 17102,
+      "sha256": "c86ef792876eea0580fde42df89ed37afbab0d4fdb2f799e80d7f2739c235ef0",
+      "git_blob_sha1": "28fdc5e96268da7b7423ddd1bae17d053f32c83b"
     },
     {
       "path": "credit_decisioning_strategy/assets/artifacts.css",
@@ -106,9 +120,9 @@
     {
       "path": "credit_decisioning_strategy/assets/decision-explanation.js",
       "source": "credit_decisioning_strategy/assets/decision-explanation.js",
-      "bytes": 30080,
-      "sha256": "36fdd0a71ed20ba67479aa8a9b4ccc01aec4ebf593ce759e3d5d90336ee99709",
-      "git_blob_sha1": "051d39febe70888998ca1b75ebc9fc257cec29b9"
+      "bytes": 34399,
+      "sha256": "35145c14bb339ff7814e2e16dd1e06877a45650f3e152ce38a062539ece4b69d",
+      "git_blob_sha1": "78373b3caa9a39417e6b2c541b48191ccd968523"
     },
     {
       "path": "credit_decisioning_strategy/assets/decision-policy-context.js",
@@ -134,9 +148,9 @@
     {
       "path": "credit_decisioning_strategy/assets/legacy-route.js",
       "source": "credit_decisioning_strategy/assets/legacy-route.js",
-      "bytes": 3945,
-      "sha256": "ff9e06907874d36246cc1b5e2e16aa26ab091da5becacd14ffa162f9dd14ae7e",
-      "git_blob_sha1": "caca28ae861c8853442bf0b4e7699f4d9f3194e5"
+      "bytes": 5737,
+      "sha256": "051d7a8f5ddd7ebc57cdcd90a2967b084d5b5c10d54b9759a688d2e254900ff6",
+      "git_blob_sha1": "dd21cfd2fbd2f3cfc754b6adaa2f22363169dc15"
     },
     {
       "path": "credit_decisioning_strategy/assets/overview-economics.js",
@@ -5996,6 +6010,20 @@
       "bytes": 11907,
       "sha256": "40b11381c7bfdfab15996f785d2dc1da29a7e43b0659ff8936a93895ec5197d3",
       "git_blob_sha1": "0b21369e2d2464dd1881f719a134c3fddd399750"
+    },
+    {
+      "path": "credit_decisioning_strategy/assets/presentation-r1.css",
+      "source": "credit_decisioning_strategy/assets/presentation-r1.css",
+      "bytes": 3930,
+      "sha256": "d8b55737f278813ef3ea37d0ded7eb9658a8e827ad7cc681a95632c96cf21fc0",
+      "git_blob_sha1": "70b7d5020ff4cbdc717c644f7ad2e0fd18cd05dc"
+    },
+    {
+      "path": "credit_decisioning_strategy/assets/presentation-r1.js",
+      "source": "credit_decisioning_strategy/assets/presentation-r1.js",
+      "bytes": 2311,
+      "sha256": "442c89a6ddba24221b92d612d9f5431a81dbca3ce32d8d57a2b77517f3a86815",
+      "git_blob_sha1": "badb3f843b03495d93edd1a76fe60d5bda4ce657"
     },
     {
       "path": "credit_decisioning_strategy/assets/requested-boundaries.js",
@@ -13091,9 +13119,9 @@
     {
       "path": "credit_decisioning_strategy/cross-study/APP-00037759.html",
       "source": "credit_decisioning_strategy/cross-study/APP-00037759.html",
-      "bytes": 2279,
-      "sha256": "42b5634b9dd356c38cd1221354a7b3192ccc574dcf10a2cd0da3d005ebd8c16d",
-      "git_blob_sha1": "850498d78b82608ef034409d5b2aad6bfbe077d4"
+      "bytes": 2422,
+      "sha256": "650f76ac840927b5d7079fd68cef9aab888d444555af5feda3b30c333d87cc9e",
+      "git_blob_sha1": "c1e3f6ab04d18624bf27b5e9ed1763f4b7becf85"
     },
     {
       "path": "credit_decisioning_strategy/data/full/manifest.json",
@@ -16605,9 +16633,9 @@
     {
       "path": "credit_decisioning_strategy/downloads.html",
       "source": "credit_decisioning_strategy/downloads.html",
-      "bytes": 2824,
-      "sha256": "b4d4de99fe749e0ed8d01d0c8c71866d2d78c87787c6fc2e742ad0a433114d03",
-      "git_blob_sha1": "d0953832c5c20b5c1f9aedea572ce4297c4fc1fd"
+      "bytes": 3021,
+      "sha256": "b51a97f049cece81c48bc3fafe6bcbf13ee4248c72278c5fddef4dedfba15be7",
+      "git_blob_sha1": "29093e9cff170462ef808ffd6974889ff79f0c4c"
     },
     {
       "path": "credit_decisioning_strategy/editorial.css",
@@ -16619,9 +16647,9 @@
     {
       "path": "credit_decisioning_strategy/engineering-reader.html",
       "source": "credit_decisioning_strategy/engineering-reader.html",
-      "bytes": 791454,
-      "sha256": "5f909c8005be1953a325e70e59f5292f9cdb1721dc8877cf57d0c9997ffd8a4b",
-      "git_blob_sha1": "e1a0d5d74afa24f6491b2e4ed78403166086f088"
+      "bytes": 791779,
+      "sha256": "167d406141e99a77f879de995ba26ece20105f19e1dd7598705b506686e60317",
+      "git_blob_sha1": "ffa4b7f25ab49c72d7ce0a2edbb2cbe06e5f4288"
     },
     {
       "path": "credit_decisioning_strategy/engineering-review.html",
@@ -16668,23 +16696,23 @@
     {
       "path": "credit_decisioning_strategy/evidence/module2-sql.html",
       "source": "credit_decisioning_strategy/evidence/module2-sql.html",
-      "bytes": 2027,
-      "sha256": "42d07fbd0d1a4baabd44f921124b0174671f2bde9fe9614b7682ecca139ccb82",
-      "git_blob_sha1": "1978eac5095e1f5de531de329d641a0b314cf37b"
+      "bytes": 2169,
+      "sha256": "49bd592d2a6784d8d34abe5692e9cbd1ca7a398c980d98d61570ade663154bc1",
+      "git_blob_sha1": "4f3f4dfdbdc6ed2e1e4dff9372428d8df00ba833"
     },
     {
       "path": "credit_decisioning_strategy/execution.html",
       "source": "credit_decisioning_strategy/execution.html",
-      "bytes": 2056,
-      "sha256": "4ad3b698d4f885153d4e14272dc82c551b83825c317e907642f623753d1dbf8e",
-      "git_blob_sha1": "3dc34954b79f72c0e7a656f779cb054c8a3952d5"
+      "bytes": 2206,
+      "sha256": "b4a2127852a4cd6b406313152867f8b9a926e1f2e3d6ac9cd598ebc97fdeaad6",
+      "git_blob_sha1": "9d8d664c38ecdd319ba9812741d4f3392ee629a4"
     },
     {
       "path": "credit_decisioning_strategy/executive-reader.html",
       "source": "credit_decisioning_strategy/executive-reader.html",
-      "bytes": 267996,
-      "sha256": "464ff087a433cd4c430e196c32aea3f70f3e77e25fa933757052e441b0f4aae4",
-      "git_blob_sha1": "047175790240e8ba27b6944cac2e4cab4f482789"
+      "bytes": 268317,
+      "sha256": "a5b477b40a86c23b9abf0859772eb9b026ab6bef25439132f19ae483dadbf0cf",
+      "git_blob_sha1": "3e3cd4f7d9d41f6d43bae7cdd48fababd1df3aac"
     },
     {
       "path": "credit_decisioning_strategy/explore.html",
@@ -16717,16 +16745,16 @@
     {
       "path": "credit_decisioning_strategy/index.html",
       "source": "credit_decisioning_strategy/index.html",
-      "bytes": 5439,
-      "sha256": "7d6b25290688c1914aedd4675649baebccdef2395db5b2a037b40016b4d9beb7",
-      "git_blob_sha1": "4e0924697d4a47f7b42b137a73ed0639f9592d31"
+      "bytes": 8275,
+      "sha256": "d3347782bacaf45e379feb5a140c57a951890bfd3ae9bb4a9dfc3170ad81bb28",
+      "git_blob_sha1": "4fa90d16efc31cf1ea10862f680052d474a8cad0"
     },
     {
       "path": "credit_decisioning_strategy/portfolio.html",
       "source": "credit_decisioning_strategy/portfolio.html",
-      "bytes": 9863,
-      "sha256": "c9b75abfd56b869853d128374c15f016f9cda92f82ec36fc6015aa91b53896f1",
-      "git_blob_sha1": "e62c207ae60a2b0d4c04d428d06f1081c83797d4"
+      "bytes": 10887,
+      "sha256": "a98e4801bc0fe8853c32301219e9c2ea04687263f50b0ec5a8c588bdc864d82f",
+      "git_blob_sha1": "98c714d4854019f449834843a7a0007086242e66"
     },
     {
       "path": "credit_decisioning_strategy/proof.css",
@@ -16745,9 +16773,9 @@
     {
       "path": "credit_decisioning_strategy/provenance.html",
       "source": "credit_decisioning_strategy/provenance.html",
-      "bytes": 7051,
-      "sha256": "b5225c674f59027ec56f30156ee908d3661ab75979419b37855e2571f503b3c7",
-      "git_blob_sha1": "60a188fff4532041b5fbd2421cc363f6a2846e7c"
+      "bytes": 7199,
+      "sha256": "3ffdfb6685525e23c48f257482fed792da4d5ea96f6eb05a34ff6c8d0b80e005",
+      "git_blob_sha1": "bd7011eb4e7198176033e066cfdc4c5e7d51e57a"
     },
     {
       "path": "credit_decisioning_strategy/public-evidence-SHA256SUMS.txt",
@@ -16773,9 +16801,9 @@
     {
       "path": "credit_decisioning_strategy/review.html",
       "source": "credit_decisioning_strategy/review.html",
-      "bytes": 15253,
-      "sha256": "5eaedaaa0de55024a37e1ee6ae34efb3618d268734fcd95519f038f8e04f3d5e",
-      "git_blob_sha1": "b4007fcf7199d05f08031db03a48fe85e87a0d3e"
+      "bytes": 17073,
+      "sha256": "15bfd013874f8f0a5d63ed8859c7872a5912f6c2bb13953aa93e6720b993c290",
+      "git_blob_sha1": "fb23576561b4046785b91b111b028f826d77ecfa"
     },
     {
       "path": "credit_decisioning_strategy/study-design.html",
@@ -16801,9 +16829,9 @@
     {
       "path": "credit_decisioning_strategy/workstreams.html",
       "source": "credit_decisioning_strategy/workstreams.html",
-      "bytes": 9674,
-      "sha256": "b54d97f7168feebda9498c404fb48be5eab8747422c017a891c2723cd6d3061e",
-      "git_blob_sha1": "e91cd19b52b7992e906a5a65cbbed76982ad06bf"
+      "bytes": 11612,
+      "sha256": "0084e4a851033bc0742678740f45b7d584568fe8c87b68838ab6f48e697367a8",
+      "git_blob_sha1": "3eca3e243c5bb0ac2dd16e45ad8b9b055f126632"
     },
     {
       "path": "enterprise-reconciliation-reporting/AUDIT_METHOD.md",
@@ -17011,30 +17039,30 @@
     {
       "path": "enterprise-reconciliation-reporting/campaign-insights.html",
       "source": "enterprise-reconciliation-reporting/campaign-insights.html",
-      "bytes": 33205,
-      "sha256": "a10953f8f2c9f1d090ec6df9fff90c06a6df82c0c6f942f227205277917f56a0",
-      "git_blob_sha1": "6d9316d43acf47ab56520aa7a82c112cacc9e243"
+      "bytes": 34481,
+      "sha256": "7d6ed05d5e1ea0528431a09e8d206ec76226937fb14dc0fef8e1b1b142671e2c",
+      "git_blob_sha1": "35e0490f7828f8c1747b8d51aaf926e1ecffbde4"
     },
     {
       "path": "enterprise-reconciliation-reporting/campaign.html",
       "source": "enterprise-reconciliation-reporting/campaign.html",
-      "bytes": 41778,
-      "sha256": "d95a4df9df8a0b0ffcc79cf142129a7a3f88e039742a9abd294f7a19e9669397",
-      "git_blob_sha1": "bb161bb00e1a557276a65e7b0a9b41ca6dba69ae"
+      "bytes": 44651,
+      "sha256": "c83be38e4acdc818d7de4d404b6d304e4d9ab48bc257c1ee9ca48a882dcbca0c",
+      "git_blob_sha1": "9dedac3d94900aeb95fb84e11ca2afc2b675075e"
     },
     {
       "path": "enterprise-reconciliation-reporting/comparison-preview.html",
       "source": "enterprise-reconciliation-reporting/comparison-preview.html",
-      "bytes": 12211,
-      "sha256": "41654d1341b959e5de378c682a736af093a17e93c8737fb26f477154fc7b7432",
-      "git_blob_sha1": "6b9a4892f84c6087e510af2299550420429ce84a"
+      "bytes": 13933,
+      "sha256": "3cd5b0643dde1db474c2f77b25f9a24a6919ddf6f2bde92a7f0312a9e976abca",
+      "git_blob_sha1": "126c6da9ecea91d6c2ae0737f31608397e4e3d1f"
     },
     {
       "path": "enterprise-reconciliation-reporting/documentation.html",
       "source": "enterprise-reconciliation-reporting/documentation.html",
-      "bytes": 11297,
-      "sha256": "e1d52f755a775862420e69d3dac643c2ac93b4e2989767df06223694fa851218",
-      "git_blob_sha1": "498ffb32d7782dbc26494960b33cb98467bfa7c8"
+      "bytes": 12098,
+      "sha256": "401714798ef3691710bed274b2b29ae8401b2f7aaa13a217197dc67ec78602e5",
+      "git_blob_sha1": "6979ea7897dcaa74ca507ba681b6ac9c4681c902"
     },
     {
       "path": "enterprise-reconciliation-reporting/drill-data/index-CG01.js",
@@ -20714,23 +20742,23 @@
     {
       "path": "enterprise-reconciliation-reporting/evidence-provenance.html",
       "source": "enterprise-reconciliation-reporting/evidence-provenance.html",
-      "bytes": 15382,
-      "sha256": "765a9802cb4c6eded4629a4927bf0ee4bc9ac47ee467aab7c4bc77f322510d1e",
-      "git_blob_sha1": "d162086c1743bca3c33c14bae544b0ae7443cbdb"
+      "bytes": 26728,
+      "sha256": "30c387c7af41651bf8b284c2bf689460b84a3dcd0965a62673601f2fa65cebe4",
+      "git_blob_sha1": "a9e0e58a8e79ba39cb42448ab5e64c6cec770347"
     },
     {
       "path": "enterprise-reconciliation-reporting/implementation.html",
       "source": "enterprise-reconciliation-reporting/implementation.html",
-      "bytes": 3709,
-      "sha256": "6f608027626996e4a7dad63f6715a9693c7bb23927256c1e80afb469cd1769c8",
-      "git_blob_sha1": "7724f43617e6641aebb78c82ba0e00568eb328f7"
+      "bytes": 4990,
+      "sha256": "f43cf39dde7e53b08ee6cb227f90e2922892ea74811645682974ebb7cd0bef1c",
+      "git_blob_sha1": "f8dcfbf644f924047ea3e270fa7ba1490c038ae5"
     },
     {
       "path": "enterprise-reconciliation-reporting/index.html",
       "source": "enterprise-reconciliation-reporting/index.html",
-      "bytes": 28301,
-      "sha256": "853d98b4d79f66a2cc072d5df44ad3dfd8392abd0c910d52d65acda989d7d6a3",
-      "git_blob_sha1": "ce1808e6c02f7a026b337d882681ddfe0ce82bab"
+      "bytes": 29946,
+      "sha256": "2d1c3822020454fef75617eb5141e2af31d588bac70db81a3acaa8d622350160",
+      "git_blob_sha1": "0280b4e0deda4da03e0c5d40bedd0af73cff3ddb"
     },
     {
       "path": "enterprise-reconciliation-reporting/operator/OPERATOR.md",
@@ -20782,6 +20810,20 @@
       "git_blob_sha1": "85ee3dda5694e17890416e6a3a6f8b9ad08bb90c"
     },
     {
+      "path": "enterprise-reconciliation-reporting/presentation-r1.css",
+      "source": "enterprise-reconciliation-reporting/presentation-r1.css",
+      "bytes": 4252,
+      "sha256": "d878905023f42642610c055a9a6ffc8992899becf5f6b7ed0fb3719f5704bff1",
+      "git_blob_sha1": "4726a175f6bc3d1ae69cb87c3bf9bf55efad14bd"
+    },
+    {
+      "path": "enterprise-reconciliation-reporting/presentation-r1.js",
+      "source": "enterprise-reconciliation-reporting/presentation-r1.js",
+      "bytes": 760,
+      "sha256": "688714d3b7edd411b883f76eb84d93d4a366aad13ab1c68b22fb8bfb1a28735f",
+      "git_blob_sha1": "d6c1c7e3639ed189046c895c66f3c7af09d742a7"
+    },
+    {
       "path": "enterprise-reconciliation-reporting/reconciliation-preview.png",
       "source": "enterprise-reconciliation-reporting/reconciliation-preview.png",
       "bytes": 45180,
@@ -20794,6 +20836,13 @@
       "bytes": 7326,
       "sha256": "bfeaa5fee9041d9d71f6f8906bc5dc7a71e3ce88bf01ce1db44966228002bb99",
       "git_blob_sha1": "e965a8e4ee0b78be01639e96f41cd10908cde56a"
+    },
+    {
+      "path": "enterprise-reconciliation-reporting/report-return-r1.js",
+      "source": "enterprise-reconciliation-reporting/report-return-r1.js",
+      "bytes": 1340,
+      "sha256": "b04d7ebdcce7fd52b9236bd34833a2c7699cbe2be611191ee287dba33c778318",
+      "git_blob_sha1": "bf4295669dff4ff700d031fa648cad3a53476433"
     },
     {
       "path": "enterprise-reconciliation-reporting/reproduction/CUTOFF_METHOD.md",
@@ -20987,9 +21036,9 @@
     {
       "path": "enterprise-reconciliation-reporting/run-your-own.html",
       "source": "enterprise-reconciliation-reporting/run-your-own.html",
-      "bytes": 36590,
-      "sha256": "c07c68b146f9a7653e04b834cd53bc5de014a37da20dd69b7f1ca9db3c83d9ee",
-      "git_blob_sha1": "b487f447e775e2d07bc4b85947b5b4d293dc2faf"
+      "bytes": 37192,
+      "sha256": "5ca17f68297e858f606ded0058d67769b0953ed6a52de48992e8616f146fef5f",
+      "git_blob_sha1": "97f82dcd23acbc9358b9f5ca14272db93276a186"
     },
     {
       "path": "enterprise-reconciliation-reporting/sample-report/applications.csv",
@@ -21127,9 +21176,9 @@
     {
       "path": "enterprise-reconciliation-reporting/verified-sample/report.html",
       "source": "enterprise-reconciliation-reporting/verified-sample/report.html",
-      "bytes": 12953,
-      "sha256": "692ab1ce6eca484d07ef0e257947ba013d9d264d9eb9f8ba90158e4496439422",
-      "git_blob_sha1": "23b55bec492ae8f6cd89f5ab4304317493d78e51"
+      "bytes": 12587,
+      "sha256": "efddcb1fe6e6904cac954cd8c8fa7811428efc47db6f5d465638e36e0d6c97cc",
+      "git_blob_sha1": "11d9c35c56fd6e1924763062e57ccfae31f1515c"
     },
     {
       "path": "enterprise-reconciliation-reporting/verified-sample/summary.json",
@@ -21141,9 +21190,9 @@
     {
       "path": "index.html",
       "source": "index.html",
-      "bytes": 175588,
-      "sha256": "2660347807b9d0f8f76bf04db9510914b3eb387a49d67d6c81c0ce06964f30b6",
-      "git_blob_sha1": "c6c6984689daf1b05347492d186a485457ce55c8"
+      "bytes": 179760,
+      "sha256": "485fef05f3b8a641611a9ad7bf570f008062b6518c28db03303e63f2049b336a",
+      "git_blob_sha1": "75c357f5c0e1eff4ecae5056d53c8980a81425d6"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/MSBF_RC21_A3_Windows_Quick_Start.md",
@@ -21155,9 +21204,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/PROJECT_GUIDE.html",
       "source": "merchant-sales-based-financing-strategy-simulator/PROJECT_GUIDE.html",
-      "bytes": 11501,
-      "sha256": "a78b030d988809d39980432dd77ac993393d80a7e4c75487a6fab8cac6b93502",
-      "git_blob_sha1": "a8eca60cdcf3f1d612ae7dd5c3901e49784a70d6"
+      "bytes": 12176,
+      "sha256": "344e930d6c72d0d9bcd7fa812644fe77ccd1ccea822c00d35885c8b5506a78e4",
+      "git_blob_sha1": "17a47002cebf4f76b83d5600b71850e1fd59ab7d"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/PROJECT_GUIDE.md",
@@ -21176,9 +21225,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/architecture.html",
       "source": "merchant-sales-based-financing-strategy-simulator/architecture.html",
-      "bytes": 38577,
-      "sha256": "580d5fbec129fa194c11e06143be6dc1346ef1d1ab5bc51639b04bb4da1f66cd",
-      "git_blob_sha1": "aff2f87f1fc187f155b1d4e0be4bbb1bb388a3fc"
+      "bytes": 39175,
+      "sha256": "148803a5d8fd4f983e345508c359a9ed53f9be6ae055b494ec8f8ae463de4139",
+      "git_blob_sha1": "15489e1f2d04d6d37038b90a58703bc43198ae8d"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/archive/PROJECT_GUIDE.html",
@@ -21869,9 +21918,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/explorer-selection.js",
       "source": "merchant-sales-based-financing-strategy-simulator/assets/explorer-selection.js",
-      "bytes": 6473,
-      "sha256": "0123e9b39b3efd6cde1644cce9a9ff5aa466420f009484a190cb815c43a67de4",
-      "git_blob_sha1": "5f9bc6bd5294853f2ba802658fd835412260815b"
+      "bytes": 6528,
+      "sha256": "2cdd3d382aaeaf14419af749466d2f934b1378f2c2384402712ed2efc426b037",
+      "git_blob_sha1": "9a5c61dfa439d2b2ac39542ef4bb469657a0e725"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/merchant-economics.js",
@@ -23626,9 +23675,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/overview.js",
       "source": "merchant-sales-based-financing-strategy-simulator/assets/overview.js",
-      "bytes": 34445,
-      "sha256": "dff86b1cd57541358af66fd154939fa2452aca221e20b5c62aa0eb4c0016b298",
-      "git_blob_sha1": "ec47e485721cc9a23f0d218bf32a5ace9ff716d3"
+      "bytes": 34489,
+      "sha256": "a29b714c2497796bcf5a23591d538238a2b16273b91b70ed09a1305ccd455b2c",
+      "git_blob_sha1": "fb35d91030c2dda45c28ad6479b547a5176e1d1f"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/p02_cohort_lifecycle_baseline.png",
@@ -23764,11 +23813,130 @@
       "git_blob_sha1": "dbfecf6be34e450394901eef53baa4657c112628"
     },
     {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-app.js",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-app.js",
+      "bytes": 48097,
+      "sha256": "18d01a43dd92e95cab8779e2b6f6e6beddcdea4b1a6279da042088c9df76fccd",
+      "git_blob_sha1": "c61985a021edd9a486753a27a85e6bd629dba500"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R02_PBI_P01_RECESSION_ENERGY.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R02_PBI_P01_RECESSION_ENERGY.png",
+      "bytes": 115182,
+      "sha256": "6e7359db8e493072771773580bbd283d3e3a98eacdcf8367aaef5e51121b75ad",
+      "git_blob_sha1": "2866b955500da261c18f9e1f58c2821547c6c7f1"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R02_TABLEAU_SCENARIO_REVIEW_ALL.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R02_TABLEAU_SCENARIO_REVIEW_ALL.png",
+      "bytes": 268151,
+      "sha256": "96fae2b258da3da12caf935385e035efc09fc62251d9f30083d0a558956b3ed6",
+      "git_blob_sha1": "13b466e0994f18b25d194a3fda26019c4d71e560"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R03_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R03_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "bytes": 144661,
+      "sha256": "cc7caf51f1ceced9830c83d62d2bf0f36290d9cf9ae0e53c1426e9f41499c246",
+      "git_blob_sha1": "f2b0f9587ef1137378f429cb2b3ba3cfc0ca43bf"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R03_PBI_P03_M738_BASELINE_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R03_PBI_P03_M738_BASELINE_REVISED.png",
+      "bytes": 142435,
+      "sha256": "1728f0ebbd53554d3c61726ccb7bd400ca2112b29a74ad1dea8288293410bddf",
+      "git_blob_sha1": "eb07338066a0e4a27238a5a5bce86d2ca1ed4949"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R03_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R03_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "bytes": 267569,
+      "sha256": "af7253dc8b12508b4fdb017a56240633cbd40ab72914792c0f8f23647acd3ac0",
+      "git_blob_sha1": "74f4a676d230570f9d27d711384030cb4b52d06f"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R04_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R04_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "bytes": 142176,
+      "sha256": "c248b6b87256f5cd144ace41bc31c3e3cabcb87f992e3902f668bba973e3403e",
+      "git_blob_sha1": "90784ae6965227da4c205ef6e0abce951d40c2e1"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R04_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R04_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "bytes": 267996,
+      "sha256": "1e9efe89bea09dca67646d96aa61b30f9b0f91907bfabcab8e3e83d4fb2a2c77",
+      "git_blob_sha1": "3453de51136625f7b7bde2a8c6f518a4ba8c7354"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R05_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R05_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "bytes": 144974,
+      "sha256": "b488e3263437714bf9a36878aeb7128ce4fb57147b085a778cc858e234e14b67",
+      "git_blob_sha1": "d2da3c08a8dc0c58ad9941f2db88f548fd559d00"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R05_PBI_P03_M200_RECESSION_ENERGY_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R05_PBI_P03_M200_RECESSION_ENERGY_REVISED.png",
+      "bytes": 130459,
+      "sha256": "14cc94d67ac422007147ed893faa03332f071c1b816e13c6056b026574725b4b",
+      "git_blob_sha1": "3892671f21efc0817c378f8bb4d6c6ab219ebcc2"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R05_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R05_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "bytes": 269345,
+      "sha256": "10935586a861cceb9b9a481e4741acf0e38a7dc7513cafe1d13ce54d65919fe0",
+      "git_blob_sha1": "494b1cd870fbd0bebbf584f9d7ad3017b287fdec"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R06_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R06_PBI_P01_RECESSION_ENERGY_REVISED.png",
+      "bytes": 142445,
+      "sha256": "8ac68d8e0824fe1a443f67711a4077762c9dd592e7d69a15cfd72874dd29099b",
+      "git_blob_sha1": "52aa42cb5e73dcdfb81cfaa8cdf79d8d6f91ff32"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R06_PBI_P03_M200_RECESSION_ENERGY_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R06_PBI_P03_M200_RECESSION_ENERGY_REVISED.png",
+      "bytes": 109709,
+      "sha256": "225da45debd8e98a17dc52813f60b6a68f3dce77b8779754ed2ca87316ba4e24",
+      "git_blob_sha1": "2360dc64004f03764f1dae8fa0ca7733d93442f3"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R06_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-captures/RC21_R06_TABLEAU_SCENARIO_REVIEW_ALL_REVISED.png",
+      "bytes": 267129,
+      "sha256": "c53ad7fd589ec7824801b56724db56f40999100dff6cf0f3a8cc440a708398a3",
+      "git_blob_sha1": "378fd4ff66104fc430b1ae4bbb21429945115619"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-presentation.css",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-presentation.css",
+      "bytes": 5694,
+      "sha256": "5297159ef56d6e552e94c666ca15fc6ab945ded01b4faf2f93603f42c19a1e4e",
+      "git_blob_sha1": "b604e29cde7595aa9f8c85c709c8682865e53caa"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-recorded-data.js",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-recorded-data.js",
+      "bytes": 2214167,
+      "sha256": "ccee37d62fa7c3f4d64602da2ab646e2d1fdf0428e321610edf8d9b900b9689e",
+      "git_blob_sha1": "6902a72c725a39d4a28ad51cc61016754aaa6a85"
+    },
+    {
+      "path": "merchant-sales-based-financing-strategy-simulator/assets/rc21-route.js",
+      "source": "merchant-sales-based-financing-strategy-simulator/assets/rc21-route.js",
+      "bytes": 3389,
+      "sha256": "2e916976a7961505e2e45936e54d3684b35bb15edb637eaa8f158c54a3904b0d",
+      "git_blob_sha1": "e1bc2760352129a7b29b203428283c00db70a6cd"
+    },
+    {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/recorded-route.js",
       "source": "merchant-sales-based-financing-strategy-simulator/assets/recorded-route.js",
-      "bytes": 4958,
-      "sha256": "2103f6961ac0ba298b7a3cc82680ea64e972c9bf07d43a7e256a57a9c2703723",
-      "git_blob_sha1": "92bc2eca0f588ce70d0558ba8f0e091d65c2c648"
+      "bytes": 5183,
+      "sha256": "c09ed5bd0475458acf5366f1bdeefd30079c45740861ae53b4358459e490925a",
+      "git_blob_sha1": "b3fbd269d0366738fca51359019c1fedc37ed89a"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/research-pair.css",
@@ -23864,9 +24032,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/study-nav.js",
       "source": "merchant-sales-based-financing-strategy-simulator/assets/study-nav.js",
-      "bytes": 8888,
-      "sha256": "f690e86b93d2f1ec4125b0b9b3296802f32733738effd5e252bea6bb073f1d46",
-      "git_blob_sha1": "5d46b9a74deeda93090a7f68af19cae6fb42941b"
+      "bytes": 9146,
+      "sha256": "a1014fc41f93e85d31dc5993113d48040fad6b8cdd66dacf2cf4b56e8f836605",
+      "git_blob_sha1": "1c63931889b33c7ef4d40804a7d97dec8d27109b"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/assets/study-review.css",
@@ -23941,9 +24109,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/calculator.html",
       "source": "merchant-sales-based-financing-strategy-simulator/calculator.html",
-      "bytes": 9446,
-      "sha256": "b83b43dda6a50b574589d6319d92a426fefe002a7e856a4c550da8e80b8f6e1c",
-      "git_blob_sha1": "a2ca06ba7d5759e9b2e36045cd0a81b53f8b6c27"
+      "bytes": 9574,
+      "sha256": "56f77e7da3cc56d256a6a5f8fead56b765427685f4f7deeb549052b92fbcd4a4",
+      "git_blob_sha1": "64de58d34fa89fd8f941f4e912834520ea87882c"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/cross-study/M005143.html",
@@ -25026,9 +25194,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/downloads.html",
       "source": "merchant-sales-based-financing-strategy-simulator/downloads.html",
-      "bytes": 2872,
-      "sha256": "241d3be68318bd44031e1d5d354562a2ce72fb479662484ca1742bd3a58a950c",
-      "git_blob_sha1": "f4a56ae9eaa27df45ac57f4b9f69298fadaffd98"
+      "bytes": 3238,
+      "sha256": "89bcab75d9415f1df0cc121d32c04d883513124ee1ddc3880885b0e65ab5c8cd",
+      "git_blob_sha1": "b653c65bbc606b9f4cb42ed27bd93662de90de3b"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/editorial.css",
@@ -25068,9 +25236,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/evidence.html",
       "source": "merchant-sales-based-financing-strategy-simulator/evidence.html",
-      "bytes": 8816,
-      "sha256": "7103f6ff7459aebf31819ef682672710b9b8de72069ff14c6632147d9b755e25",
-      "git_blob_sha1": "2ef7042eb100c6d9414c737b014d15285e35ed0a"
+      "bytes": 9164,
+      "sha256": "5524e4d7fdb42d1fe538aa88f3c05955293933c53a5770bd14d86f002a3e64d5",
+      "git_blob_sha1": "7aff789380e939f4af64a22e324722f5b6bc8dc7"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/evidence.js",
@@ -25187,9 +25355,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/evidence/index.html",
       "source": "merchant-sales-based-financing-strategy-simulator/evidence/index.html",
-      "bytes": 11741,
-      "sha256": "96b2d3c2780f7a1caedf72a6146990af58dc33807c9cd9a382ad17f2b5a7e131",
-      "git_blob_sha1": "7908f7146c86c1febec2dc91f4c3c0aff4201e24"
+      "bytes": 13736,
+      "sha256": "77742bb3501e0b1486850007f517c69492721a0719567ed7de99d24a11b21aa0",
+      "git_blob_sha1": "078148a8e0f7932074b365d2d325d5c6f60a9d26"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/evidence/jointly_funded_terms_and_payoff.csv",
@@ -25271,9 +25439,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/execution.html",
       "source": "merchant-sales-based-financing-strategy-simulator/execution.html",
-      "bytes": 2305,
-      "sha256": "ce38749a9eb246089b5b498079cccd498af3e57148a4c7016929b3261ed2bbf2",
-      "git_blob_sha1": "fdbd8dee1ad84f0d5646488dee0aa1ff83697155"
+      "bytes": 3465,
+      "sha256": "0e158d840f24d56ee13354d7a3cae13d62db494eafa4f1bba73e4cc351d0867c",
+      "git_blob_sha1": "071cbf2d820c865af308603ef49f2c50b2e07d06"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/executive-brief.pdf",
@@ -25383,9 +25551,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/index.html",
       "source": "merchant-sales-based-financing-strategy-simulator/index.html",
-      "bytes": 9612,
-      "sha256": "4dc1ca2e686327fc7a77970b7ed21262e7b7de7100c05041592d7ca5547b03c6",
-      "git_blob_sha1": "61b656b0598a878cdcab984260bd1d6c281fd652"
+      "bytes": 10099,
+      "sha256": "302020b9674a3942223bb77d2effc0ce3b8b49b40c439b225ade972daec36371",
+      "git_blob_sha1": "0b945f0d6d842b3ef83e7ce40fb3dcde558fe3bf"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/inline-experiment.js",
@@ -25824,9 +25992,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/monitoring/index.html",
       "source": "merchant-sales-based-financing-strategy-simulator/monitoring/index.html",
-      "bytes": 2400,
-      "sha256": "bf3a434ae15fff1b4f39e44d7c997375a6b613d225ad5c9e463759a03434b1bd",
-      "git_blob_sha1": "3223e92775a067f375cb6abdc42ef90311f4cf71"
+      "bytes": 2531,
+      "sha256": "d882a06008953d3dcbd66b6518b472a8e265c471f7364cbb002fe68e2c8c228b",
+      "git_blob_sha1": "82f81c461ae9f9c6e3c60b40bac6661fd7134c59"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/monitoring/monitoring-validation.json",
@@ -25845,9 +26013,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/operator-experiment.html",
       "source": "merchant-sales-based-financing-strategy-simulator/operator-experiment.html",
-      "bytes": 4142,
-      "sha256": "a7011c6c5d7f55677977d5486479540bf651835d3b54e329ed6250654a7d2604",
-      "git_blob_sha1": "f5521b68bffbf602627a58b4ab9a9611650a2d66"
+      "bytes": 20500,
+      "sha256": "b2325679f835974989da3967bf657bd5e8f37b76d1c7e74190e654aa2085594d",
+      "git_blob_sha1": "6cc8c99f080fb98e22bb975c24a74035bc9108bf"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/operator-release.js",
@@ -25915,9 +26083,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/portfolio.html",
       "source": "merchant-sales-based-financing-strategy-simulator/portfolio.html",
-      "bytes": 6806,
-      "sha256": "a954576056a59eece534b6515d189d99443f3640a9174814172a7e2473c32e7c",
-      "git_blob_sha1": "4ac00dd9ca185514811f2578e42fa5d0d7c06feb"
+      "bytes": 7171,
+      "sha256": "c14071a1df208edd716f2e458d91127df0abbf999bd34a3a64659db629fccf33",
+      "git_blob_sha1": "945550bb4ec39dbf1388fb7438a2f77b9f8c036f"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/proof.css",
@@ -25929,9 +26097,9 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/provenance.html",
       "source": "merchant-sales-based-financing-strategy-simulator/provenance.html",
-      "bytes": 8448,
-      "sha256": "105725553321ab35cbe56b2645265591c2d4ff1769325bf0e7995bc00d408131",
-      "git_blob_sha1": "848e1c4ff41a160a4acedf03b8a8e3fadd01d589"
+      "bytes": 9609,
+      "sha256": "4a5a26fa358f1464dc51da15f57caa1d747283943f3705b9a10d5a0fe4556f77",
+      "git_blob_sha1": "0f2d099c1717eed315efc1ae97a81fb7670b1f47"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/receipts/aws2500/1.js",
@@ -30969,16 +31137,16 @@
     {
       "path": "merchant-sales-based-financing-strategy-simulator/research.html",
       "source": "merchant-sales-based-financing-strategy-simulator/research.html",
-      "bytes": 7770,
-      "sha256": "e045084fe62bea66d66fee300f5491ece78d4439c288562f277d6bea63a25024",
-      "git_blob_sha1": "f676ab1ddb3ef78c8ab0932e5a17c84ba15d4fea"
+      "bytes": 8660,
+      "sha256": "a0515fabc121489b5ef8418286407638c2e626eb7d29a5d2792c3326924e5875",
+      "git_blob_sha1": "0b039038bef28b353615ff01cd81952b8b047579"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/review.html",
       "source": "merchant-sales-based-financing-strategy-simulator/review.html",
-      "bytes": 12098,
-      "sha256": "49fe1c967323eba8fd62313a4bbe934aae855e43e47792659d46dc19810294f7",
-      "git_blob_sha1": "0149011ef35023046f75532ed8a1657e3070e70b"
+      "bytes": 13410,
+      "sha256": "d42f74c9324c3dfc9bd3affdfe15269ad937d828b8ddd9da7ea6e56f76032a2f",
+      "git_blob_sha1": "53d72a8f0645d7da3d66d451541c6e1ef974b8fc"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/source-notices/MSBF_PROJECT_LICENSE.txt",
@@ -31102,9 +31270,9 @@
     {
       "path": "metro2-remediation-sandbox/evidence-path.html",
       "source": "metro2-remediation-sandbox/evidence-path.html",
-      "bytes": 13009,
-      "sha256": "e870be17d25aa1c8f783df30779dceaf301c019741908a25cc368f84cfb1ad87",
-      "git_blob_sha1": "476616f6cb57bb77d26559c8581a056f2c481466"
+      "bytes": 16436,
+      "sha256": "3103c91c054d121f130b5ac48da99feaea82f955946843fba555bccee9a6e949",
+      "git_blob_sha1": "ab5c7d218ed61b960f7de7709a81009fa267e1ed"
     },
     {
       "path": "metro2-remediation-sandbox/evidence.css",
@@ -31130,16 +31298,16 @@
     {
       "path": "metro2-remediation-sandbox/explorer.css",
       "source": "metro2-remediation-sandbox/explorer.css",
-      "bytes": 7947,
-      "sha256": "b38386c3cadfd61a739cd513a031e79c1b234927f00e17a66ff595d38c1ef90d",
-      "git_blob_sha1": "041611bb5e13fa894a6965b20cad651ae52ec2f8"
+      "bytes": 9154,
+      "sha256": "3213c1ac4e5a466d836513938363ec153e5edd81378c74590ce81f46a447fe22",
+      "git_blob_sha1": "d05d102f5cca8355aa570cb55c8bfadc5ade059c"
     },
     {
       "path": "metro2-remediation-sandbox/explorer.js",
       "source": "metro2-remediation-sandbox/explorer.js",
-      "bytes": 39211,
-      "sha256": "bfaed29ab21c385a737060337952b1deaad0fd09ba563f6987ee8f06339148e0",
-      "git_blob_sha1": "ebdcbc34e119cc7f90fbeb654aa522761c9411ca"
+      "bytes": 41362,
+      "sha256": "1c75e0fb59eed7f209740923ce370106fcf694e1e7fc65a1d91446eb37a4ac63",
+      "git_blob_sha1": "a0aefee838a9bdfe3bc433b4de0cec7c270d1f08"
     },
     {
       "path": "metro2-remediation-sandbox/field25.js",
@@ -31165,16 +31333,16 @@
     {
       "path": "metro2-remediation-sandbox/implementation.html",
       "source": "metro2-remediation-sandbox/implementation.html",
-      "bytes": 2812,
-      "sha256": "eb03a0569ee5a9f0460f043ac9e445a63885e77315f96dd4e183a680888c134f",
-      "git_blob_sha1": "804a6e36f80ef9504776613b8d734376f172d031"
+      "bytes": 4389,
+      "sha256": "f14f305147974ee19e88f696a69562187599aab3fedaad384faddb97527e66ff",
+      "git_blob_sha1": "d526cd2826b1a37777332933c0c148c0c60e1975"
     },
     {
       "path": "metro2-remediation-sandbox/index.html",
       "source": "metro2-remediation-sandbox/index.html",
-      "bytes": 70820,
-      "sha256": "ecf898c573853dc5754d1110e035294575c21cded07c2a37fc1d4e58456681de",
-      "git_blob_sha1": "812e20234fd31ffc395649c0fd7d56d680cbacac"
+      "bytes": 71826,
+      "sha256": "5ead9485d5a3aae80651315ac5e6cc57422056f57543231db81ca71237a06355",
+      "git_blob_sha1": "2f26f537d584e0aa8e2d6ed70691894e77deac5f"
     },
     {
       "path": "metro2-remediation-sandbox/lead-case.js",
@@ -31186,9 +31354,9 @@
     {
       "path": "metro2-remediation-sandbox/manual-review/index.html",
       "source": "metro2-remediation-sandbox/manual-review/index.html",
-      "bytes": 6953,
-      "sha256": "bbe469a50815f6abbd9476779168148c8fd807336580e895abfa54a2128c89c8",
-      "git_blob_sha1": "50d49f07dd6337445787972eb3b6937b050d8a5f"
+      "bytes": 7924,
+      "sha256": "d8459ca559825afab3dd9451acc7aa9695f3270c16121cc36c8054dccbb9cf57",
+      "git_blob_sha1": "c05ef098246b4cf0fbd17e66d5d5d7f73db9e99d"
     },
     {
       "path": "metro2-remediation-sandbox/manual-review/queue.css",
@@ -31212,39 +31380,53 @@
       "git_blob_sha1": "85ee3dda5694e17890416e6a3a6f8b9ad08bb90c"
     },
     {
+      "path": "metro2-remediation-sandbox/presentation-r1.css",
+      "source": "metro2-remediation-sandbox/presentation-r1.css",
+      "bytes": 7094,
+      "sha256": "2b4d6e709e1083ee4b8671cbcc5ee06f8847c00394d42189a3a535c2d40f743f",
+      "git_blob_sha1": "fc06fd01ac6cd16caf6d33f25bc13662745591d8"
+    },
+    {
+      "path": "metro2-remediation-sandbox/presentation-r1.js",
+      "source": "metro2-remediation-sandbox/presentation-r1.js",
+      "bytes": 7189,
+      "sha256": "fcda4896b4de6bd12b427c743429b1a79a5c0a9114b7ffb6d47bd2b683b651f5",
+      "git_blob_sha1": "4e56846c10921661d33c3827b3ad5b73ba03614c"
+    },
+    {
       "path": "metro2-remediation-sandbox/release.html",
       "source": "metro2-remediation-sandbox/release.html",
-      "bytes": 3540,
-      "sha256": "56f226df864561512d649ab96bdc9e990db3ccabeb125fb479a8f6f7d7b5c2cb",
-      "git_blob_sha1": "31112da705c25b0b61975d49fcd04020d4d58fd6"
+      "bytes": 7387,
+      "sha256": "c5ac0f843056e4d602ac7eec174019bde9587ba02f60f824dda477f3c4945fd9",
+      "git_blob_sha1": "b035e4d52091635ede2c6e1a91ac90eea501ad71"
     },
     {
       "path": "metro2-remediation-sandbox/repository.html",
       "source": "metro2-remediation-sandbox/repository.html",
-      "bytes": 2679,
-      "sha256": "637d7b52455cafeda2d245930eb70110bed415f1c5dbdf467e1f91918e0e511e",
-      "git_blob_sha1": "f0137a3de7d13a2eb77aa7f5379e431b0c8aa169"
+      "bytes": 5563,
+      "sha256": "00144ceebf0059ade79b0df97864e4aa8860a56af767df71769f811e0b221ffd",
+      "git_blob_sha1": "b461a9aa5a7623ee550c40f632b578e1198a99ab"
     },
     {
       "path": "metro2-remediation-sandbox/requirements.html",
       "source": "metro2-remediation-sandbox/requirements.html",
-      "bytes": 24173,
-      "sha256": "68af8bdd782f9d1aab5c6066cf74631d214ea937464aeca9bfe84b9805b1e67c",
-      "git_blob_sha1": "a81e0267e1006fb069fb6686d7eafd4ca18a67be"
+      "bytes": 23892,
+      "sha256": "03b6effce657480025b4420c227eb577b8de160032920e34e8fdc82f81a45c94",
+      "git_blob_sha1": "05c919531326a4d1623b780bedf34c770fce811f"
     },
     {
       "path": "metro2-remediation-sandbox/retest.html",
       "source": "metro2-remediation-sandbox/retest.html",
-      "bytes": 11147,
-      "sha256": "6128c2d12ba9d558a8ca3a72815bb0a9cf23cbe58d07ebed7b20919fbeb64fbb",
-      "git_blob_sha1": "270d3d4fc66e965ddb118c3a05bd718e4cade89a"
+      "bytes": 11866,
+      "sha256": "830d7b91d426a107c712e303ed0f311fa4df31a83aef2c896e2731221f37386f",
+      "git_blob_sha1": "244b74cb9f612b2dcfb50cbce68b32836db9a7b6"
     },
     {
       "path": "metro2-remediation-sandbox/review.html",
       "source": "metro2-remediation-sandbox/review.html",
-      "bytes": 78867,
-      "sha256": "d4d27842c9877558b84ea633cb950c1b3beb9e50810eab621b308d1aaf2cffe4",
-      "git_blob_sha1": "9e9e86244a50e754002c211aa84d5a8366d3b7a2"
+      "bytes": 80870,
+      "sha256": "3a99ff48321c1fc486a255bbf25c9bb4ed182445c12d6996f4cc5a69e0369fd2",
+      "git_blob_sha1": "dc582df39e9d0deec71f80b39cdfbf0b977ea441"
     },
     {
       "path": "metro2-remediation-sandbox/run.css",
@@ -31256,9 +31438,9 @@
     {
       "path": "metro2-remediation-sandbox/run.html",
       "source": "metro2-remediation-sandbox/run.html",
-      "bytes": 7696,
-      "sha256": "448e7c0feeb822f8ef3f0507aee7d55453c06660d229bdf0109214b1962de9ec",
-      "git_blob_sha1": "2d519576eb3beb4fc244f07d53be812e578d4595"
+      "bytes": 10875,
+      "sha256": "efa5780126c4f8167290ccbe917841f51b73a6ab379b70611ea8ffa366ab3a9e",
+      "git_blob_sha1": "68bafade3d33d8ad726dee64fd4d20f770dc1e1a"
     },
     {
       "path": "metro2-remediation-sandbox/scale/data.js",
@@ -31270,9 +31452,9 @@
     {
       "path": "metro2-remediation-sandbox/scale/index.html",
       "source": "metro2-remediation-sandbox/scale/index.html",
-      "bytes": 2913,
-      "sha256": "8be4a206eca48bd1e56ac1ee4a2501bad88e747cfb8a481c12cc0221f55ee775",
-      "git_blob_sha1": "93b236e50e5e75dbd40ed88fa34c7b31d7c5f093"
+      "bytes": 3338,
+      "sha256": "2944aaea64dac943f1409593b98f49c1936ed66bebb2fd1eb570dd621b34fcc1",
+      "git_blob_sha1": "235be18e880bb211ad579a8fbb284dfd8d1dc262"
     },
     {
       "path": "metro2-remediation-sandbox/scale/unpack.js",
@@ -31298,9 +31480,9 @@
     {
       "path": "metro2-remediation-sandbox/validation.html",
       "source": "metro2-remediation-sandbox/validation.html",
-      "bytes": 36491,
-      "sha256": "950f50a694f2c374798d64f65d0dd40a1aa3351b97cc727934ce533b1e751be5",
-      "git_blob_sha1": "50f045b62fd42dd70fca6f8b9551389aacb32660"
+      "bytes": 36096,
+      "sha256": "4df1fe8c696327a78396b89602d641719d7b268ba2bf353850b104b28d3209c1",
+      "git_blob_sha1": "bdc6b752510faafeb7d0de4ec4848c96938e043e"
     },
     {
       "path": "portfolio-preview.png",
@@ -31704,9 +31886,9 @@
     {
       "path": "projects/metro2/README.md",
       "source": "projects/metro2/README.md",
-      "bytes": 2875,
-      "sha256": "9b8bafc4a3eab2c459fbb6a217a440635082bf6ed6ac36be237514df26c63020",
-      "git_blob_sha1": "23304d1cb3e668feeeffa87d30cca0d6efbc1f83"
+      "bytes": 3574,
+      "sha256": "d0354b42eba5009e2a8a6532ad05e42dc144d01f867ae84c7b3cae9265a783ca",
+      "git_blob_sha1": "e70ecabf2a17952bf9a447bc6b90c4dc7bddf4a3"
     },
     {
       "path": "projects/msbf/LICENSE",

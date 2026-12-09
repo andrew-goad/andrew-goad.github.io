@@ -15,9 +15,11 @@
   function canonical(input) {
     const output = new URLSearchParams();
     for (const [key,value] of input) output.append(key === 'merchant' ? 'app' : key,value);
+    if (output.get('mode') === 'study' && (!output.has('study') || ['all','local750','take4','aws750','aws2500','aws25000'].includes(output.get('study')))) output.delete('mode');
     return output;
   }
   function followRecordedRoute() {
+    if (window.MSBFRC21Route?.active) return;
     const query = canonical(new URLSearchParams(location.search));
     const hash = location.hash.slice(1);
     const saved = hash.startsWith('view?');

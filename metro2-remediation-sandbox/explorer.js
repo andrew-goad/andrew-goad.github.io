@@ -396,6 +396,19 @@
       el('live').textContent = plural(matches.length, 'matching account') + '. Showing account ' + formatId(a) + ', ' + titleFor(a) + '.';
     }
 
+    function monthTable(rows) {
+      const deleted = selected.remediation_treatment === 'TRADELINE_DELETION';
+      const markedCode = s => '<span class="ex-code ex-' + classification(s) + '"><b>' + escapeText(s) + '</b><span>' + (codeMeaning[s] || 'Other history') + '</span></span>';
+      return `<table class="ex-month-table"><caption class="ex-sr">Monthly detail for account ${escapeText(selected.account)}</caption>
+        <thead><tr><th scope="col">Month</th><th scope="col">${deleted ? 'Original evidence' : 'Original'}</th>${deleted ? '' : '<th scope="col">After treatment</th>'}<th scope="col">Timing</th></tr></thead>
+        <tbody>${rows.map(row => {
+          const after = deleted ? '' : '<td>' + markedCode(row[2]) + (isChanged(row) ? '<small class="ex-change-label">Changed</small>' : '') + '</td>';
+          const event = current && row === lastSevere ? '<br><small>Latest severe event in the window</small>' :
+            current && row === reversal ? '<br><small>First original payment code after the severe event</small>' : '';
+          return '<tr' + (isChanged(row) ? ' class="ex-changed"' : '') + '><th scope="row">' + month(row[0]) + '</th><td>' + markedCode(row[1]) + '</td>' + after + '<td>' + periodContext(selected, row, cure) + event + '</td></tr>';
+        }).join('')}</tbody></table>`;
+    }
+
     function renderMonths() {
       const deleted = selected.remediation_treatment === 'TRADELINE_DELETION';
       const rows = chronological.filter(row => {
@@ -411,19 +424,38 @@
       monthPage = Math.max(0, Math.min(monthPage, Math.ceil(rows.length / pageSize) - 1));
       const start = monthPage * pageSize;
       const end = Math.min(start + pageSize, rows.length);
-      const markedCode = s => '<span class="ex-code ex-' + classification(s) + '"><b>' + escapeText(s) + '</b><span>' + (codeMeaning[s] || 'Other history') + '</span></span>';
       el('months').innerHTML = `<div class="ex-month-nav"><span>Months ${num(start + 1)}–${num(end)} of ${num(rows.length)}</span><div>
         <button type="button" class="ex-step" data-period="-1" ${start ? '' : 'disabled'}>Earlier</button>
         <button type="button" class="ex-step" data-period="1" ${end < rows.length ? '' : 'disabled'}>Later</button></div></div>
-        <table class="ex-month-table"><caption class="ex-sr">Monthly detail for account ${escapeText(selected.account)}</caption>
-        <thead><tr><th scope="col">Month</th><th scope="col">${deleted ? 'Original evidence' : 'Original'}</th>${deleted ? '' : '<th scope="col">After treatment</th>'}<th scope="col">Timing</th></tr></thead>
-        <tbody>${rows.slice(start, end).map(row => {
-          const after = deleted ? '' : '<td>' + markedCode(row[2]) + (isChanged(row) ? '<small class="ex-change-label">Changed</small>' : '') + '</td>';
-          const event = current && row === lastSevere ? '<br><small>Latest severe event in the window</small>' :
-            current && row === reversal ? '<br><small>First original payment code after the severe event</small>' : '';
-          return '<tr' + (isChanged(row) ? ' class="ex-changed"' : '') + '><th scope="row">' + month(row[0]) + '</th><td>' + markedCode(row[1]) + '</td>' + after + '<td>' + periodContext(selected, row, cure) + event + '</td></tr>';
-        }).join('')}</tbody></table>`;
+        ${monthTable(rows.slice(start, end))}`;
     }
+
+
+    // The print copy includes complete retained monthly evidence without changing screen state.
+    function clearPrintRecord() { root.querySelector('.ex-print-record')?.remove(); }
+    function preparePrintRecord() {
+      clearPrintRecord();
+      const record = el('record');
+      if (!selected || record.hidden || root.closest('details:not([open])') || !record.querySelector('.ex-casehead')) return;
+      const copy = record.cloneNode(true);
+      copy.removeAttribute('id');
+      copy.className = 'ex-print-record';
+      const provenance = root.querySelector('.ex-provenance')?.textContent || '';
+      copy.insertAdjacentHTML('afterbegin', '<p class="ex-print-provenance">Metro 2 Remediation Sandbox · ' + escapeText(provenance) + '</p>');
+      const picker = el('month-filter');
+      const selectedView = picker?.selectedOptions[0]?.textContent || monthView;
+      const selectedPage = record.querySelector('.ex-month-nav > span')?.textContent || 'No months meet the screen selection';
+      const months = copy.querySelector('#ex-months');
+      months.innerHTML = '<p class="ex-print-scope"><strong>Complete selected-account evidence.</strong> All ' + num(chronological.length) + ' retained original months, oldest first. Screen selection before printing: ' + escapeText(selectedView) + '; ' + escapeText(selectedPage) + '. The screen selection is preserved.</p>' + monthTable(chronological);
+      for (const details of copy.querySelectorAll('details')) details.open = true;
+      for (const control of copy.querySelectorAll('button,input,select,.ex-case-link,.ex-historyhead label')) control.remove();
+      for (const node of [copy, ...copy.querySelectorAll('*')]) {
+        for (const attribute of ['id','for','aria-labelledby','aria-describedby','aria-controls','tabindex']) node.removeAttribute(attribute);
+      }
+      record.after(copy);
+    }
+    window.addEventListener('beforeprint', preparePrintRecord);
+    window.addEventListener('afterprint', clearPrintRecord);
 
     function useGuide(a) {
       resetFilters();

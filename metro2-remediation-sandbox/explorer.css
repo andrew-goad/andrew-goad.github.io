@@ -94,3 +94,20 @@
   #explorer table { font-size: .87rem; }
   #explorer th, #explorer td { padding: .38rem .25rem; }
 }
+
+/* Selected-record print evidence is separate from the unchanged interactive view. */
+#explorer .ex-print-record { display: none; }
+@media print {
+  body:has(#explorer > .ex-print-record) *:not(.ex-print-record):not(.ex-print-record *):not(:has(.ex-print-record)) { display: none !important; }
+  body:has(#explorer > .ex-print-record) :is(.paper,.wrap,.library-chapter,.chapter-content,#explorer):has(.ex-print-record) { margin: 0 !important; padding: 0 !important; border: 0 !important; max-width: none !important; }
+  #explorer #ex-record:has(+ .ex-print-record),
+  #explorer .ex-guides, #explorer .ex-finder, #explorer .ex-month-nav,
+  #explorer .ex-case-link { display: none !important; }
+  #explorer .ex-print-record { display: block; margin-top: 1rem; }
+  #explorer .ex-print-record .ex-casehead h3 { font: normal 20pt/1.1 Georgia,serif; margin: 0; }
+  #explorer .ex-print-record table { font-size: 9pt; }
+  #explorer .ex-print-record thead { display: table-header-group; }
+  #explorer .ex-print-record tr { break-inside: avoid; }
+  #explorer .ex-print-record .ex-fields { display: block; }
+  #explorer .ex-print-record :is(.ex-print-scope,.ex-print-provenance) { font-size: 9pt; color: #172f3c; }
+}

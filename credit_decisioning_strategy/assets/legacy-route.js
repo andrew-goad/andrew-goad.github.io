@@ -32,10 +32,30 @@
     // values and validation. Normalize aliases only for an explicit legacy
     // Explorer request, so revisiting an edited Overview stays on the Overview.
     const legacyIntent = bookmark || requested.has('comparison') || requested.has('app') ||
-      ['portfolio','paired-case','decision-studio'].includes(anchor);
+      ['portfolio','paired-case','decision-studio','monitor','find-parameter'].includes(anchor);
     if (overview && !legacyIntent) return false;
     let input = canonical(requested);
     input.delete('anchor');
+    if (overview && anchor === 'find-parameter') {
+      let issue='';
+      for(const key of input.keys()) {
+        if(isTracker(key))continue;
+        if(!fields.includes(key)){issue='Unrecognized selection field “'+key+'”.';break;}
+        if(new Set(input.getAll(key)).size>1){issue='Conflicting values for selection field “'+key+'”.';break;}
+      }
+      if(!issue && input.has('comparison') && !/^CG(?:0[1-9]|1[0-9]|20)$/.test(input.get('comparison')))issue='The comparison “'+input.get('comparison')+'” is unavailable in this Explorer.';
+      if(!issue && input.has('app') && !input.get('comparison'))issue='This case link needs an explicit comparison.';
+      if(!issue && input.has('app') && (!/^(?:APP-)?\d+$/.test(input.get('app')) || +input.get('app').replace(/^APP-/,'')<1 || +input.get('app').replace(/^APP-/,'')>50000))issue='This application ID is unavailable in the recorded population.';
+      if(issue){
+        const show=()=>{let out=document.getElementById('selection-error');if(!out){out=document.createElement('p');out.id='selection-error';out.setAttribute('role','alert');document.querySelector('main')?.prepend(out);}out.textContent=issue+' Choose a valid selection or open the unscoped field guide.';};
+        if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+        return false;
+      }
+      const view=new URLSearchParams();for(const key of fields)if(input.has(key))view.set(key,input.get(key));
+      const destination=new URL('architecture.html',location.href);
+      if(view.size)destination.search=new URLSearchParams({policyView:view.toString()}).toString();
+      destination.hash='capability-map';location.replace(destination.href);return true;
+    }
     if (bookmark && !input.has('comparison')) input.set('comparison',hash);
     if (bookmark) anchor = 'comparison-results';
     const semanticKeys = [...new Set([...input.keys()].filter(key=>!isTracker(key)))];
@@ -47,7 +67,7 @@
       location.replace(new URL('cross-study/APP-00037759.html',location.href).href);
       return true;
     }
-    const account = input.has('app') || ['paired-case','decision-studio'].includes(anchor);
+    const account = input.has('app') || ['paired-case','decision-studio','monitor'].includes(anchor);
     const comparison = input.has('comparison') || anchor === 'portfolio';
     let destination;
     if (page === 'explore.html' || (overview && (comparison || account)) || (page === 'portfolio.html' && bookmark)) {

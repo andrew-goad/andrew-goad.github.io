@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Code changelog and audit · Metro 2</title><link rel="stylesheet" href="style.css"><style>main {padding:32px 0 68px} .review-head {display:flex;flex-wrap:wrap;gap:16px} .code-review h1 {max-width:36ch;font-size:clamp(2.1rem,5vw,3.4rem)} .code-review h2 {font-size:1.8rem;margin-top:28px} .code-review h3 {margin-top:18px} .code-review section {padding:22px 0; min-width:0} .code-review p,.code-review ul,.code-review ol {max-width:82ch} .code-review table {border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin:18px 0} .code-review th,.code-review td {border-bottom:1px solid var(--line);text-align:left;padding:8px;vertical-align:top} .code-review section {overflow-x:auto} </style><link rel="stylesheet" href="portfolio-shell.css"></head><body class="portfolio-experience"><header class="portfolio-shell"><div class="portfolio-shell-inner"><div class="portfolio-shell-row"><a class="portfolio-home" href="https://andrew-goad.github.io/">Andrew R. Goad</a><a class="portfolio-title" href="index.html">Metro 2 Remediation Sandbox</a></div><nav class="portfolio-tabs" aria-label="Project"><a href="index.html" aria-label="Overview">Overview</a><a href="scale/index.html" aria-label="Evidence explorer"><span class="portfolio-tab-full">Evidence explorer</span><span class="portfolio-tab-short" aria-hidden="true">Evidence</span></a><a href="evidence-path.html#controls" aria-label="Methods &amp; parameters"><span class="portfolio-tab-full">Methods &amp; parameters</span><span class="portfolio-tab-short" aria-hidden="true">Methods</span></a><a href="run.html" aria-label="Recorded studies">Recorded studies</a><a href="evidence-path.html#limits" aria-label="Assumptions &amp; next steps" aria-current="page"><span class="portfolio-tab-full">Assumptions &amp; next steps</span><span class="portfolio-tab-short" aria-hidden="true">Assumptions</span></a></nav></div></header><main class="wrap code-review"><p class="notice"><strong>Historical validation and requirements.</strong> This document preserves the recorded native runs, controls and operator procedures. Source paths, commands and original package names identify private reference material. The current public experience supports recorded evidence exploration and result downloads; new study execution and native code downloads are not offered. <a href="run.html#recorded-scope">Current public scope</a>.</p><nav class="review-head" aria-label="Code review"><a href="index.html">Return to the study</a><a href="#changelog">Changelog</a><a href="#audit">Audit</a><a href="manual-review/index.html">Manual review handoff</a><a href="implementation.html#source-provenance">Implementation provenance</a><a href="review.html#changelog">Recorded change history</a></nav><section id="changelog"><h1 id="code-changelog">Code changelog</h1>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Code changelog and audit · Metro 2</title><link rel="stylesheet" href="style.css"><style>main {padding:32px 0 68px} .review-head {display:flex;flex-wrap:wrap;gap:16px} .code-review h1 {max-width:36ch;font-size:clamp(2.1rem,5vw,3.4rem)} .code-review h2 {font-size:1.8rem;margin-top:28px} .code-review h3 {margin-top:18px} .code-review section {padding:22px 0; min-width:0} .code-review p,.code-review ul,.code-review ol {max-width:82ch} .code-review table {border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin:18px 0} .code-review th,.code-review td {border-bottom:1px solid var(--line);text-align:left;padding:8px;vertical-align:top} .code-review section {overflow-x:auto} </style><link rel="stylesheet" href="portfolio-shell.css"><link rel="stylesheet" href="../assets/sps-r1.css"><link rel="stylesheet" href="presentation-r1.css"></head><body class="portfolio-experience sps-present"><header class="portfolio-shell sps-shell"><div class="portfolio-shell-inner"><div class="portfolio-shell-row sps-identity"><a class="portfolio-home" href="https://andrew-goad.github.io/">Andrew R. Goad</a><a class="portfolio-title" href="index.html">Metro 2 Remediation Sandbox</a><a class="elevation-resource" href="release.html">Evidence downloads</a></div><nav class="portfolio-tabs sps-nav" aria-label="Project"><a href="index.html">Overview</a><a href="scale/index.html">Accounts &amp; review</a><a href="run.html">Cure comparison</a><a href="evidence-path.html" class="is-parent" aria-label="Methods &amp; evidence — current section">Methods &amp; evidence<small>Current section</small></a></nav></div></header><nav class="plan-local-nav" aria-label="Methods documents"><a href="evidence-path.html">Evidence path</a><a href="requirements.html">Requirements</a><a href="validation.html">Validation</a><a href="review.html" aria-current="page">Audit history</a><a href="retest.html">Retest evidence</a><a href="implementation.html">Implementation provenance</a><a href="repository.html">Project documentation</a></nav><main class="wrap code-review"><p class="notice"><strong>Historical validation and requirements.</strong> This document preserves the recorded native runs, controls and operator procedures. Source paths, commands and original package names identify private reference material. The current public experience supports recorded evidence exploration and result downloads; new study execution and native code downloads are not offered. <a href="run.html#recorded-scope">Current public scope</a>.</p><nav class="review-head" aria-label="Code review"><a href="index.html">Return to the study</a><a href="#changelog">Changelog</a><a href="#audit">Audit</a><a href="manual-review/index.html">Manual review handoff</a><a href="implementation.html#source-provenance">Implementation provenance</a><a href="review.html#changelog">Recorded change history</a></nav><section id="changelog"><h1>How the remediation framework changed under review.</h1><p class="sps-lead">Trace the original decisions, the independent findings, bounded corrections and limits by source revision; prior failed paths remain in the record.</p><table class="evidence-table history-index"><caption>Navigate the retained review history; each disposition belongs to its original candidate</caption><thead><tr><th scope="col">Historical stage</th><th scope="col">Finding and corrected requirement</th><th scope="col">Retained evidence</th></tr></thead><tbody><tr><th scope="row">First held candidate</th><td>Unrelated fields and cutoff handling required correction; original failures remain recorded.</td><td><a href="#first-independent-audit-and-first-successor">First audit and successor</a></td></tr><tr><th scope="row">Continuing incident and field policy</th><td>Preserve incident dates and decision chronology; establish the delinquency episode before changing a source date.</td><td><a href="#second-independent-audit-and-current-field-policy">Second audit</a> · <a href="retest.html#episode">Controlled episode retest</a></td></tr><tr><th scope="row">Saved comparison and threshold reuse</th><td>Verify complete export identity and keep the stored cure threshold fixed before replacing previous output.</td><td><a href="#final-independent-audit-and-bounded-corrections">Final bounded corrections</a> · <a href="retest.html#final-audit">Two final findings</a></td></tr><tr><th scope="row">Measured study and remaining scope</th><td>The original population outcomes, later retests and production responsibilities have distinct scopes.</td><td><a href="#executed-populations">Executed populations</a> · <a href="#boundaries-that-remain">Retained limits</a></td></tr></tbody></table><h2 id="code-changelog">Code changelog</h2>
 <h2 id="27-november-2026--keep-the-selected-cure-policy-fixed">27
 November 2026 · Keep the selected cure policy fixed</h2>
 <p>The independent auditor rated private package
@@ -6,9 +7,7 @@ November 2026 · Keep the selected cure policy fixed</h2>
 Its ordinary 1,000-account comparison correctly reported 133 open
 reviews under three months and 147 under four. Two altered-input paths
 could still give a reader a false policy result. This update addresses
-the comparison file and the continuing database study. <a
-href="retest.html">Developer retest</a> · <a
-href="requirements.html#br-11">Business requirements</a></p>
+the comparison file and the continuing database study. <a href="retest.html">Developer retest</a> · <a href="requirements.html#br-11">Business requirements</a></p>
 <table>
 <thead>
 <tr class="header">
@@ -28,8 +27,7 @@ of 999 against a declared 1,000.</td>
 comparison, check both viewers’ integrity, declared population and
 history size, policy threshold and configured SQL identity, then compare
 the original evidence. Reject altered inputs and preserve the previous
-comparison. <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+comparison. <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 <tr class="even">
 <td>Continuing incident</td>
@@ -40,8 +38,7 @@ had changed.</td>
 <td>Check the incoming threshold against all saved window and final
 thresholds before rebuilding. Accept same-threshold reprocessing and
 newly observed performance. Test an alternative threshold in its own
-fresh study. <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+fresh study. <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 <tr class="odd">
 <td>Rating interpretation</td>
@@ -52,8 +49,7 @@ indeterminate.</td>
 <td>Associate <code>1 → 0</code> with the supported February 1 election.
 Keep <code>1</code> and the May onset in the disconnected-episode
 variation. Document the import check for nonblank unsupported ratings.
-<a href="requirements.html#br-08">BR-08</a> · <a
-href="requirements.html#br-10">BR-10</a></td>
+<a href="requirements.html#br-08">BR-08</a> · <a href="requirements.html#br-10">BR-10</a></td>
 </tr>
 </tbody>
 </table>
@@ -62,11 +58,9 @@ observations in separate studies. Four months adds 14 monthly reviews.
 Account 975 explains the additional deletion. Under three months,
 December 2024–February 2025 establishes cure. Under four, March
 delinquency interrupts the streak, and September’s unresolved charge-off
-remains inside the modeled impact window. <a
-href="downloads/Metro2_Threshold_Comparison_1000.json">Threshold
+remains inside the modeled impact window. <a href="downloads/Metro2_Threshold_Comparison_1000.json">Threshold
 comparison</a> · <a href="validation.html">Validation report</a></p>
-<h2
-id="27-november-2026--protect-the-saved-incident-and-the-delinquency-episode">27
+<h2 id="27-november-2026--protect-the-saved-incident-and-the-delinquency-episode">27
 November 2026 · Protect the saved incident and the delinquency
 episode</h2>
 <p>The independent re-audit found that even a correctly dated monthly
@@ -79,9 +73,7 @@ and advances account-field decisions from
 <code>EVIDENCE_SCOPED_FIELDS_V2</code>. The re-audited package is
 <code>57390959d867…</code>. The earlier independent audit reviewed
 <code>c946f81efe7a…</code>. The public Git baseline is
-<code>1201adcc0b3a74a0f81e8f456a9e3d901f0aaca7</code>. <a
-href="validation.html">Validation, hashes and limits</a> · <a
-href="#audit">Code audit</a></p>
+<code>1201adcc0b3a74a0f81e8f456a9e3d901f0aaca7</code>. <a href="validation.html">Validation, hashes and limits</a> · <a href="#audit">Code audit</a></p>
 <table>
 <thead>
 <tr class="header">
@@ -130,8 +122,7 @@ last valid file. Preserve retained historical studies with their policy
 identity.</td>
 </tr>
 <tr class="odd">
-<td><a href="implementation.html#source-provenance">Implementation provenance</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+<td><a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 <td>Check original onset-to-basis continuity with an independent
 reconstruction, reject invalid incident month keys even when downstream
 copies agree, and require appropriate missing-rating research. The new
@@ -156,17 +147,13 @@ candidates had documented onset and continuous adverse evidence. The
 current field-research worklist adds 26 missing-rating referrals at
 statuses 65 (3), 94 (9) and 95 (14). The three at status 65 also appear
 in the 130 confirmed status/rating-based missing-date exceptions.
-Neither source worklist overlaps the 3,048 monthly cure reviews. <a
-href="validation.html#population-reconciliation">Three worklists and
-reconciliation</a> · <a
-href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a> (open <code>READ_RESULTS.md</code> after extraction)</p>
+Neither source worklist overlaps the 3,048 monthly cure reviews. <a href="validation.html#population-reconciliation">Three worklists and
+reconciliation</a> · <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a> (open <code>READ_RESULTS.md</code> after extraction)</p>
 <p><strong>Retest.</strong> On the new 55 paired assertions the
 re-audited release failed 42 and the corrected release failed zero. Both
 passed the first audit’s 48 controls. The separate SQL verifier passed
 22 independently specified accounts and rejected 13 deliberate
-mutations. Developer retest is complete for these controls. The later 81-entry candidate cleared independent review and was published as v1.0.0. <a
-href="validation.html#audit-findings">Acceptance results</a> · <a
-href="validation.html">Recorded validation scope</a></p>
+mutations. Developer retest is complete for these controls. The later 81-entry candidate cleared independent review and was published as v1.0.0. <a href="validation.html#audit-findings">Acceptance results</a> · <a href="validation.html">Recorded validation scope</a></p>
 <h2 id="27-november-2026--business-requirements-and-validation">27
 November 2026 · Business requirements and validation</h2>
 <p>The companion documents trace the owner’s remediation policy from
@@ -230,8 +217,7 @@ absent from the model.</td>
 referrals, 130 source-date exceptions and zero referrals in its separate
 <code>account_field_review.csv</code>. Two focused verifier cases
 exercised that last route with conflicting as-of and onset evidence. The
-three worklists answer different questions. <a
-href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
+three worklists answer different questions. <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
 <p>The old 17899 follow-up expected the July date after May delinquency,
 June unknown history and July delinquency. The fixture rewarded moving
 an onset without evidence that the May episode had ended. The previous
@@ -240,9 +226,7 @@ earlier cure as a valid replacement. Their previous pass results
 document the defect. Against 48 paired audit controls the held input
 failed 34 expectations and the successor passed all 48. The full
 25,000-account comparison found zero differences in preexisting field
-outcomes and 873,193 matching original/proposed month records. <a
-href="#audit">Reporting-field findings</a> · <a
-href="https://autodealerplus.com/dealerzone/metro2.pdf#page=64">Field
+outcomes and 873,193 matching original/proposed month records. <a href="#audit">Reporting-field findings</a> · <a href="https://autodealerplus.com/dealerzone/metro2.pdf#page=64">Field
 17B, 2020 guide</a></p>
 <h2 id="27-november-2026--teaching-cases-in-decision-order">27 November
 2026 · Teaching cases in decision order</h2>
@@ -255,12 +239,8 @@ three observed current months establish and confirm cure. Account 327
 shows why a severe-event reversal can lead to continued cleanup and
 review. Account 17899 closes the sequence with the exact reporting
 dates, fields and no-date instruction. All four cases use recorded study
-output. <a href="scale/index.html#account=24064">24064</a> · <a
-href="index.html#account=175">175</a> · <a
-href="index.html#account=327">327</a> · <a
-href="scale/index.html#account=17899">17899</a></p>
-<h2
-id="27-november-2026--account-17899-the-origin-of-d-and-the-field-25-sample">27
+output. <a href="scale/index.html#account=24064">24064</a> · <a href="index.html#account=175">175</a> · <a href="index.html#account=327">327</a> · <a href="scale/index.html#account=17899">17899</a></p>
+<h2 id="27-november-2026--account-17899-the-origin-of-d-and-the-field-25-sample">27
 November 2026 · Account 17899, the origin of D and the Field 25
 sample</h2>
 <ul>
@@ -278,8 +258,7 @@ removing the active date. Its internal modeled payment rating becomes
 <code>71</code> and <code>11</code> under the 2020 guide. The December 1
 DOFD remains in the source evidence. There are zero original post-issue
 months. February is the next original observation for cure review,
-available in the March 1 snapshot. <a
-href="scale/index.html#account=17899">Account 17899</a></li>
+available in the March 1 snapshot. <a href="scale/index.html#account=17899">Account 17899</a></li>
 <li><strong>Preserved unknown source history.</strong> Module 2
 distinguishes an adverse byte changed to <code>D</code> by the bank’s
 correction from an original <code>D</code> that stays <code>D</code>.
@@ -288,9 +267,7 @@ latest unchanged <code>D</code> preserves supplied 17A, 17B and DOFD.
 Closed-account rules and a whole-tradeline deletion have their own
 precedence. The independent verifier and controlled fixtures exercise
 the distinction. A fresh 25,000-account comparison found identical rows
-in all four Module 2 outputs. <a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a></li>
+in all four Module 2 outputs. <a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></li>
 <li><strong>Corrected the analyst’s QA sample.</strong> Module 2 QA 15
 previously selected only non-null replacement dates and displayed zero
 of 2,340 explicit date clears in the 25,000-account study. The updated
@@ -303,12 +280,10 @@ page and handoff distinguish the SQL’s proposed effective date from the
 character-format Field 25 value. Historical Field 25 guidance specifies
 zero fill where no date applies, with exceptions based on account
 condition and consumer indicators. The current CDIA guide governs the
-standard. <a href="index.html#field-25">Field 25 guide</a> · <a
-href="https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/">Current
+standard. <a href="index.html#field-25">Field 25 guide</a> · <a href="https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/">Current
 CDIA access</a></li>
 </ul>
-<h2
-id="27-november-2026--reversed-charge-offs-return-to-cleanup-and-review">27
+<h2 id="27-november-2026--reversed-charge-offs-return-to-cleanup-and-review">27
 November 2026 · Reversed charge-offs return to cleanup and review</h2>
 <p><strong>Policy correction.</strong> The previous private candidate
 incorrectly required confirmed cure to retain a tradeline after any
@@ -413,8 +388,7 @@ and the reviewer handoff.</p>
 <p>All 63 accounts that changed treatment from the preceding private
 candidate return to cleanup and monthly review. Their affected histories
 account for 640 proposed monthly corrections. The matched comparison
-holds the original monthly evidence and the bank-issue dates fixed. <a
-href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
+holds the original monthly evidence and the bank-issue dates fixed. <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
 <h3 id="code-and-handoff-changes">Code and handoff changes</h3>
 <ul>
 <li><strong>Module 2.</strong> Identify the most recent severe event
@@ -443,13 +417,10 @@ fields, transactions and reset protections, source validation, a Field
 25 research export and reproducible study outputs. These address data
 quality and auditability independently of the withdrawn policy.</li>
 </ul>
-<p><a href="#audit">Code audit</a> · <a
-href="review.html#changelog">Recorded change history</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a></p>
-</section><section id="audit"><h1 id="code-audit">Code audit</h1>
+<p><a href="#audit">Code audit</a> · <a href="review.html#changelog">Recorded change history</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></p>
+</section><section id="audit"><h2 id="code-audit">Code audit</h2>
 <p><strong>Publication audit · v1.0.0.</strong> The 79-entry candidate <code>a1c3b077f0e3…</code> was rated “Ready after listed changes.” The subsequent audit of <code>a484f296f04b…</code> verified 81 manifest entries and closed the saved-comparison and cure-threshold findings. Andrew Goad approved <a href="https://github.com/andrew-goad/andrew-goad.github.io/releases/tag/source-protection-showcase-2026-12-05-S2">Public evidence release</a>. The public SQL baseline is commit
-<code>1201adcc0b3a74a0f81e8f456a9e3d901f0aaca7</code>. <a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a href="review.html#changelog">Recorded change history</a></p>
+<code>1201adcc0b3a74a0f81e8f456a9e3d901f0aaca7</code>. <a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="review.html#changelog">Recorded change history</a></p>
 <p><a href="requirements.html">Business rules and acceptance
 cases</a> · <a href="validation.html">Consolidated validation
 report</a></p>
@@ -526,8 +497,7 @@ earlier 42 failures on the V1 release. They reproduced both reference
 studies, checked all 300 QA sample rows, followed the guide to a
 187-account local explorer and closed the original seven findings within
 their stated scope. <a href="validation.html">Validation and test
-lineage</a> · <a
-href="downloads/Metro2_Retest_Results_SP2.zip">Selected retest results</a></p>
+lineage</a> · <a href="downloads/Metro2_Retest_Results_SP2.zip">Selected retest results</a></p>
 <p><strong>Comparing saved runs.</strong> The reviewed comparator
 checked original histories while accepting mutable saved decisions. One
 altered review flag changed the reported four-month count from 147 to
@@ -543,9 +513,7 @@ supplied Module 2 template. The auditor’s three altered pairs all
 failed, with the previous comparison unchanged byte for byte. Two intact
 1,000-account studies still returned 133 and 147 reviews. The digest
 detects changes against the stored check value. Origin authentication
-requires separately trusted source or receipt evidence. <a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a></p>
+requires separately trusted source or receipt evidence. <a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></p>
 <p><strong>Continuing a single incident.</strong> Under the stock
 three-month SQL, account 57 could close in a four-month study without a
 new observation or a change to its bank dates. The revised preflight
@@ -559,8 +527,7 @@ contents after each refusal. At the October 1 cutoff a valid four-month
 replay kept 57 open. A controlled October zero first appeared November 1
 and established July cure at the four-month threshold. The severe and
 field policy IDs remain <code>REVERSAL_AWARE_SEVERE_V2</code> and
-<code>EVIDENCE_SCOPED_FIELDS_V2</code>. <a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a href="run.html">Study workflow</a></p>
+<code>EVIDENCE_SCOPED_FIELDS_V2</code>. <a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="run.html">Study workflow</a></p>
 <p><strong>Threshold evidence on 975.</strong> Its bank issue ran
 September 2023–November 2024. All 15 original in-issue months were
 current. December 2024, January and February 2025 were current, March
@@ -574,9 +541,7 @@ start or confirmation. September’s unresolved charge-off produces
 <code>DA</code>. There is no monthly byte edit, date clear or cure-queue
 item in either final output. This one account explains why 22 proposed
 deletions become 23. Servicing and bureau evidence would be needed to
-establish cause and actual deletion in a real case. <a
-href="index.html#account=975">Three-month account 975</a> · <a
-href="validation.html#population-reconciliation">Paired
+establish cause and actual deletion in a real case. <a href="index.html#account=975">Three-month account 975</a> · <a href="validation.html#population-reconciliation">Paired
 measurements</a></p>
 <p><strong>Provenance of the larger study.</strong> The 25,000-account
 figures are preserved measured outputs from Module 2
@@ -588,8 +553,7 @@ workbook, decision CSVs, scale data and receipt keep their measured
 identities. The original private archive’s <code>audited_25000/</code> contains the
 executed source; the public results archive below contains the designated recorded outputs and provenance receipt. The five retained items compared directly with the
 audited package include the handoff workbook and three CSVs plus the
-scale dataset. <a
-href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
+scale dataset. <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
 <p><strong>Input-quality limit.</strong> A supplied nonblank invalid
 Field 17B can pass the historical missing-rating screen. The auditor
 observed this at retained status 13 with <code>X</code> or
@@ -602,14 +566,10 @@ Field 25 treatment. In the historical standard <code>D</code> belongs to
 the payment history profile. The sandbox’s cure threshold, modeled
 reversal test and election to delete after an unresolved significant
 event are choices of the bank in this study. The field specification
-describes how evidence is reported. <a
-href="https://autodealerplus.com/dealerzone/metro2.pdf#page=64">Historical
-17B</a> · <a
-href="https://autodealerplus.com/dealerzone/metro2.pdf#page=65">Historical
-PHP</a> · <a
-href="https://autodealerplus.com/dealerzone/metro2.pdf#page=70">Historical
-Field 25</a> · <a
-href="https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/">CDIA
+describes how evidence is reported. <a href="https://autodealerplus.com/dealerzone/metro2.pdf#page=64">Historical
+17B</a> · <a href="https://autodealerplus.com/dealerzone/metro2.pdf#page=65">Historical
+PHP</a> · <a href="https://autodealerplus.com/dealerzone/metro2.pdf#page=70">Historical
+Field 25</a> · <a href="https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/">CDIA
 access</a></p>
 <h2 id="second-independent-audit-and-current-field-policy">Second
 independent audit and current field policy</h2>
@@ -621,8 +581,7 @@ and checked its 71 manifest entries. Its engine used
 <code>REVERSAL_AWARE_SEVERE_V2</code> for treatment. This new
 account-field policy applies to the corrected candidate. Older evidence
 keeps its recorded policy. <a href="requirements.html">Business
-acceptance criteria</a> · <a
-href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
+acceptance criteria</a> · <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a></p>
 <table>
 <thead>
 <tr class="header">
@@ -640,8 +599,7 @@ reopened a cured account.</td>
 <td>Require the complete original cohort and matching input/window/final
 bank dates. Reconcile both prior cutoffs and reject an earlier incoming
 DOAI for any account. Same-cutoff corrections, ordinary advances and
-accounts unchanged in a mixed refresh remain valid. <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+accounts unchanged in a mixed refresh remain valid. <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 <tr class="even">
 <td>Account-field evidence across episodes</td>
@@ -654,8 +612,7 @@ internal rating and onset and refer the episode to servicing. A supplied
 onset month must contain original <code>1</code>–<code>6</code>, with
 uninterrupted original adverse evidence through the basis removed. A
 populated date outside represented history fails this check. Positive
-continuous episodes can start before the bank error. <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+continuous episodes can start before the bank error. <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 <tr class="odd">
 <td>Closure timing</td>
@@ -665,8 +622,7 @@ month, even though the monthly cleanup also suppressed that byte.</td>
 <td>Preserve the account fields and request the closure circumstances
 before a favorable field election. A recorded closure may limit new
 activity on a still-outstanding balance. Servicing must establish what
-the closure date means for that account. <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+the closure date means for that account. <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 <tr class="even">
 <td>Missing required rating</td>
@@ -676,8 +632,7 @@ owner. Its historical date test depends on the rating.</td>
 clean-history cases. Recheck conditional Field 25 eligibility after
 obtaining the rating. A status such as 65 independently requires a date
 and can appear on both lists. A justified closed-status election that
-already supplies an effective rating has no unresolved rating item. <a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></td>
+already supplies an effective rating has no unresolved rating item. <a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 <tr class="odd">
 <td>Explorer accepted unsupported account actions</td>
@@ -688,9 +643,7 @@ genuine clear and an unsupported clear after latest original
 <td>Evaluate account fields, the sole <code>DA</code> deletion action,
 actual change summary and servicing reason before either entry point
 replaces the existing data file. Apply the recorded historical policy
-where available and disclose legacy ambiguity. <a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a></td>
+where available and disclose legacy ambiguity. <a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></td>
 </tr>
 </tbody>
 </table>
@@ -703,8 +656,7 @@ elections, the original January 17899 election and the case with a
 continuous pre-issue onset. The original public SQL’s saved 27-account
 schema also supported fixed-incident migration. A mixed follow-up
 accepted one advancing account, one same-cutoff source correction and 25
-unchanged accounts while preserving all 27 bank intervals. <a
-href="implementation.html#source-provenance">Implementation provenance</a>
+unchanged accounts while preserving all 27 bank intervals. <a href="implementation.html#source-provenance">Implementation provenance</a>
 · <a href="implementation.html#source-provenance">Implementation provenance</a></p>
 <p>The large V2 run has 26 servicing referrals, 130 known required-date
 exceptions and 3,048 monthly cure reviews. Only three accounts appear in
@@ -713,12 +665,9 @@ worklists is outside the monthly cure queue in this population. The
 remaining 23 rating cases already have source dates. The 1,000-account
 run has zero servicing referrals, three date exceptions and 133 monthly
 reviews. The 500-account run has one missing-rating referral at status
-95. All 2,340 large-study date clears remain supported. <a
-href="downloads/Metro2_Account_Field_Review_25000.csv">Account-field
-CSV</a> · <a
-href="downloads/Metro2_Field25_Source_Exceptions_25000.csv">Field
-25 CSV</a> · <a
-href="downloads/Metro2_Manual_Review_25000.csv">Archived monthly
+95. All 2,340 large-study date clears remain supported. <a href="downloads/Metro2_Account_Field_Review_25000.csv">Account-field
+CSV</a> · <a href="downloads/Metro2_Field25_Source_Exceptions_25000.csv">Field
+25 CSV</a> · <a href="downloads/Metro2_Manual_Review_25000.csv">Archived monthly
 handoff (internal ratings)</a> · <a href="downloads/Metro2_Handoff_Field_Dictionary.md">Field dictionary</a></p>
 <h2 id="first-independent-audit-and-first-successor">First independent
 audit and first successor</h2>
@@ -728,9 +677,7 @@ manifest. Its SHA-256 was
 The input ZIP SHA-256 was
 <code>c946f81efe7aa54d72d5bba137fc59974d69e7ffb9e0cbf9c74646f6cedebca8</code>.
 Those identities describe the held input. The successor test receipt
-identifies the source used for its PostgreSQL challenges. <a
-href="retest.html">Developer retest</a> · <a
-href="validation.html">Recorded validation scope</a></p>
+identifies the source used for its PostgreSQL challenges. <a href="retest.html">Developer retest</a> · <a href="validation.html">Recorded validation scope</a></p>
 <table>
 <thead>
 <tr class="header">
@@ -831,8 +778,7 @@ includes source status, internal rating and DOFD alongside their
 effective proposals. It can be read independently of the monthly cure
 queue and the missing-date list. The study kit writes
 <code>account_field_review.csv</code> using
-<code>tools/export_account_field_review.sql</code>. <a
-href="implementation.html#source-provenance">Implementation provenance</a></p>
+<code>tools/export_account_field_review.sql</code>. <a href="implementation.html#source-provenance">Implementation provenance</a></p>
 <p><strong>Date outputs.</strong> The successor can preserve a supplied
 date or explicitly clear it under a supported election. It does not
 derive a new calendar onset from PHP alone. The sparse date output still
@@ -858,8 +804,7 @@ successor passed all 48, including the valid and premature reporting
 clocks, populated and missing-date closed accounts, the later onset
 after an unknown month, positive field actions, atomic rejection and
 bounded follow-up. These are counts of test expectations. The original
-27 policy fixtures and 17 rolling snapshots also passed. <a
-href="implementation.html#source-provenance">Implementation provenance</a></p></li>
+27 policy fixtures and 17 rolling snapshots also passed. <a href="implementation.html#source-provenance">Implementation provenance</a></p></li>
 <li><p><strong>31 bounded native cases.</strong> Twenty-six valid cases
 ran through PostgreSQL and passed the independent verifier. Five
 malformed inputs were rejected with the previous results preserved. In
@@ -1029,9 +974,7 @@ uses prior-month PHP in its case-specific status calculation.
 Determining the factual current-cycle servicing status requires
 independent evidence. A source <code>D</code> already present in the
 latest month has a different origin. It carries no evidence of payment
-and triggers no favorable election by itself. <a
-href="scale/index.html#account=17899">Account 17899</a> · <a
-href="index.html#field-25">Original and proposed fields</a></p>
+and triggers no favorable election by itself. <a href="scale/index.html#account=17899">Account 17899</a> · <a href="index.html#field-25">Original and proposed fields</a></p>
 <h2 id="manual-review-and-delinquency-date-audit">Manual review and
 delinquency-date audit</h2>
 <p>The <a href="manual-review/index.html">manual review handoff</a>
@@ -1109,16 +1052,11 @@ receivership indicators can require a date even at current standing. The
 every other status. CDIA retired <code>05</code> in April 2022. Its
 inclusion here identifies the historical rule. The stored rating
 <code>0</code> in the two favorable elections is an internal modeled
-value. The current licensed instructions govern actual formatting. <a
-href="https://www.cdiaonline.org/publications/">CDIA publications</a> ·
-<a
-href="https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/">Current
-guide access</a> · <a
-href="https://autodealerplus.com/dealerzone/metro2.pdf#page=70">2020
-Field 25</a> · <a
-href="https://autodealerplus.com/dealerzone/metro2.pdf#page=64">2020
-Field 17B</a> · <a
-href="https://www.cdiaonline.org/ondemand-retirement-of-account-status-05-transferred/">CDIA
+value. The current licensed instructions govern actual formatting. <a href="https://www.cdiaonline.org/publications/">CDIA publications</a> ·
+<a href="https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/">Current
+guide access</a> · <a href="https://autodealerplus.com/dealerzone/metro2.pdf#page=70">2020
+Field 25</a> · <a href="https://autodealerplus.com/dealerzone/metro2.pdf#page=64">2020
+Field 17B</a> · <a href="https://www.cdiaonline.org/ondemand-retirement-of-account-status-05-transferred/">CDIA
 retirement of 05</a></p>
 <p><strong>Federal sources.</strong> FCRA §623(a)(5) applies to
 delinquent accounts placed for collection, charged to profit or loss, or
@@ -1127,10 +1065,8 @@ delinquency immediately preceding that action. In the Hyundai Capital
 consent order, the CFPB describes zero fill on return to current
 standing and documents errors from carrying, resetting and omitting
 delinquency dates in different circumstances. Neither source establishes
-the bank’s election for January or the three-month cure threshold. <a
-href="https://uscode.house.gov/us/usc/119-118/t15/s1681s-2/">15 U.S.C.
-§1681s–2(a)(5)</a> · <a
-href="https://files.consumerfinance.gov/f/documents/cfpb_hyundai-capital-america_consent-order_2022-07.pdf#page=16">CFPB
+the bank’s election for January or the three-month cure threshold. <a href="https://uscode.house.gov/us/usc/119-118/t15/s1681s-2/">15 U.S.C.
+§1681s–2(a)(5)</a> · <a href="https://files.consumerfinance.gov/f/documents/cfpb_hyundai-capital-america_consent-order_2022-07.pdf#page=16">CFPB
 Hyundai Capital order, ¶¶36–38 and 59</a></p>
 <p><strong>QA query correction.</strong> Module 2’s “DOFD changed”
 sample previously selected populated replacement dates only. This missed
@@ -1162,10 +1098,8 @@ qualifying adverse payment rating. The screen covers represented status
 and rating conditions, while servicing records and consumer-information
 indicators supply facts missing from the generator. Account 24277’s 2023
 incident cured. Its subsequent unrelated charge-off had no source DOFD.
-<a
-href="downloads/Metro2_Field25_Source_Exceptions_25000.csv">Source
-exceptions CSV</a> · <a
-href="scale/index.html#account=24277">Account 24277</a></p>
+<a href="downloads/Metro2_Field25_Source_Exceptions_25000.csv">Source
+exceptions CSV</a> · <a href="scale/index.html#account=24277">Account 24277</a></p>
 <p><strong>Handoff checks.</strong> Native fixtures exercised both cure
 referral reasons, zero to two trailing current months, a changed cure
 threshold, an account closing, a deletion, and an empty queue. The held
@@ -1317,9 +1251,7 @@ databases are generated specifically for each run. The PowerShell study
 keeps its database for inspection. For direct SQL execution, open a
 dedicated DBeaver session with no unrelated pending transaction. The
 module scripts manage their own transactions.</p>
-<p><a href="implementation.html#source-provenance">Implementation provenance</a> · <a
-href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a></p>
+<p><a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a> · <a href="implementation.html#source-provenance">Implementation provenance</a></p>
 <h2 id="boundaries-that-remain">Boundaries that remain</h2>
 <ul>
 <li><strong>Monthly operations.</strong> A fresh study generates account
@@ -1331,8 +1263,7 @@ external archive of prior evidence and reviewer decisions supports
 historical reconstruction. Agreement of local copies cannot authenticate
 coordinated alteration of every copy. A deletion proposal clears this
 model’s cure-review flag. Bureau delivery, acknowledgments and any
-subsequent refurnishing decision are separate operational steps. <a
-href="implementation.html#source-provenance">Implementation provenance</a></li>
+subsequent refurnishing decision are separate operational steps. <a href="implementation.html#source-provenance">Implementation provenance</a></li>
 <li><strong>Reversal evidence.</strong> A numeric original history mark
 after the latest severe event serves as a proxy for reversal in
 synthetic data. The SQL records the first such observation. Confirm a
@@ -1373,16 +1304,12 @@ the four Module 2 outputs on the 25,000-account population. The
 favorable latest-month election accounted for all 2,340 proposed date
 clears in that cohort.</p>
 <h2 id="source-trail">Source trail</h2>
-<p><a
-href="implementation.html#source-provenance">Implementation provenance</a> · <a
-href="implementation.html#source-provenance">Implementation provenance</a> ·
-<a href="#changelog">Code changelog</a> · <a
-href="review.html#changelog">Recorded change history</a></p>
+<p><a href="implementation.html#source-provenance">Implementation provenance</a> · <a href="implementation.html#source-provenance">Implementation provenance</a> ·
+<a href="#changelog">Code changelog</a> · <a href="review.html#changelog">Recorded change history</a></p>
 <p>The engine comments identify incident-date reuse, the severe-event
 and reversal dates and the distinction between an original and imposed
 <code>D</code>. The executed manifest records the source hashes. The
-account explorer preserves the recorded policy on older exports. <a
-href="implementation.html#source-provenance">Implementation provenance</a></p>
+account explorer preserves the recorded policy on older exports. <a href="implementation.html#source-provenance">Implementation provenance</a></p>
 <h2 id="handoff-for-independent-review">Handoff for independent
 review</h2>
 <p>Start with the four case links above and match the dated evidence to
@@ -1391,12 +1318,10 @@ Compare them with the established cure for account 175, then inspect
 account 987 in the 1,000-account replay for an unresolved charge-off
 selected for deletion. <a href="manual-review/index.html">Review
 handoff</a> · <a href="index.html#account=987">Account 987</a></p>
-<p>Use the <a
-href="implementation.html#source-provenance">Implementation provenance</a> to reproduce the population and the <a
-href="implementation.html#source-provenance">Implementation provenance</a> for both positive and
+<p>Use the <a href="implementation.html#source-provenance">Implementation provenance</a> to reproduce the population and the <a href="implementation.html#source-provenance">Implementation provenance</a> for both positive and
 negative cases. Compare the workbook and CSV membership with the
 database review flag, and inspect the separate Field 25 source
 exceptions. The <a href="downloads/Metro2_Recorded_Results_S1.zip">Recorded outcomes and reviewer evidence</a> contain the run receipt for comparison. Record any
 difference in a source month, cure determination, treatment, proposed
 field action or queue assignment by population and account.</p>
-</section></main></body></html>
+</section></main><script src="presentation-r1.js" defer></script><script src="elevation.js" defer></script></body></html>

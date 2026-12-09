@@ -18,6 +18,7 @@ window.MSBFStudyNav=(()=>{
    }
    const anchor=fragmented?(inline.get('anchor')||''):location.hash.slice(1);
    params.delete('anchor');
+   if(params.get('mode')==='study' && (!params.has('study') || Object.hasOwn(labels,params.get('study'))))params.delete('mode');
    return {params,anchor,fragmented};
  }
  function signature(params){
@@ -100,6 +101,7 @@ window.MSBFStudyNav=(()=>{
    }
  }
  function restore(){
+   if(window.MSBFRC21Route?.active)return;
    const route=read();
    if(page==='portfolio.html'){if(route.fragmented&&route.anchor)jump(route.anchor);return;}
    if(signature(route.params)!==rendered){location.reload();return;}
@@ -108,6 +110,7 @@ window.MSBFStudyNav=(()=>{
  window.addEventListener('hashchange',restore);
  window.addEventListener('popstate',restore);
  function set(query){
+   if(window.MSBFRC21Route?.active)return;
    const input=new URLSearchParams(query);
    bindJumps(input);
    if(!input.has('study')){
@@ -161,6 +164,7 @@ window.MSBFStudyNav=(()=>{
    if(valid)scope.textContent='Selected results · '+[labels[study],filters.get('industry'),filters.get('source')].filter(Boolean).join(' · ');
  }
  function initial(){
+   if(window.MSBFRC21Route?.active)return;
    const route=read();
    set(route.params);
    if(page!=='portfolio.html'&&route.fragmented&&route.anchor)requestAnimationFrame(()=>jump(route.anchor));

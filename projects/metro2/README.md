@@ -1,5 +1,9 @@
 # Metro 2 Remediation Sandbox
 
+Correct credit histories after a bank error: a recorded 25,000-account study separates proposed corrections from closure evidence. 20,506 retained their payment history; 4,028 received 11,071 proposed monthly corrections; 466 received proposed deletion. 3,048 of the correction accounts remain in monthly review.
+
+These are synthetic proposed outcomes under a three-consecutive-original-current-month cure assumption, not completed consumer corrections, actual payments or compliance evidence. [Inspect the recorded exhibit](https://andrew-goad.github.io/metro2-remediation-sandbox/) and [the separate monthly-review queue](https://andrew-goad.github.io/metro2-remediation-sandbox/manual-review/).
+
 **Correct credit histories after a bank error.** Inspect which original months to preserve, which affected months to correct, and what recovery evidence is still needed before a review can close.
 
 [Open the exhibit](https://andrew-goad.github.io/metro2-remediation-sandbox/) · [Account 24064](https://andrew-goad.github.io/metro2-remediation-sandbox/#consumer-decision) · [Explore 25,000 accounts](https://andrew-goad.github.io/metro2-remediation-sandbox/scale/) · [Monthly review queue](https://andrew-goad.github.io/metro2-remediation-sandbox/manual-review/) · [Evidence downloads](https://andrew-goad.github.io/metro2-remediation-sandbox/release.html)

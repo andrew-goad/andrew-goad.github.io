@@ -111,11 +111,13 @@ window.MSBFExplorerPrint = (() => {
       ['balance120','Receivable remaining at day 120', cash(s, 'balance120')]
     ]);
   }
-  window.addEventListener('beforeprint', render);
-  document.addEventListener('msbf-review-queue', updateButton);
-  document.getElementById('print-explorer-selection').addEventListener('click', () => {
-    render();
-    window.print();
-  });
+  if (!window.MSBFRC21Route?.active) {
+    window.addEventListener('beforeprint', render);
+    document.addEventListener('msbf-review-queue', updateButton);
+    document.getElementById('print-explorer-selection').addEventListener('click', () => {
+      render();
+      window.print();
+    });
+  }
   return { set, setUnavailable, setExampleMessage(message) { exampleMessage = message; } };
 })();
