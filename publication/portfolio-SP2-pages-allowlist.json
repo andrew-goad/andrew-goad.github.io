@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "repository": "andrew-goad/andrew-goad.github.io",
-  "baseline_head": "ffd40f1946346d383ec91fa7e79c6d5d6cdaea12",
-  "status": "EXACT_R3.3_BOUNDED_READABILITY_CORRECTION_ALLOWLIST",
+  "baseline_head": "52caee36e984fd21733f776f25a9795dcbe76a2c",
+  "status": "EXACT_RESUME_ABOUT_R6_AUTHORIZED_ALLOWLIST",
   "baseline_source_files": [],
   "files": [
     {
@@ -21190,9 +21190,9 @@
     {
       "path": "index.html",
       "source": "index.html",
-      "bytes": 179760,
-      "sha256": "485fef05f3b8a641611a9ad7bf570f008062b6518c28db03303e63f2049b336a",
-      "git_blob_sha1": "75c357f5c0e1eff4ecae5056d53c8980a81425d6"
+      "bytes": 179937,
+      "sha256": "b4b4812bf092ce59362b4e179b1c0b414eb2825f9e7ccbc3c293ae090deaadf1",
+      "git_blob_sha1": "40a57ae5f9292f8f0091a79793375554cb181da0"
     },
     {
       "path": "merchant-sales-based-financing-strategy-simulator/MSBF_RC21_A3_Windows_Quick_Start.md",
