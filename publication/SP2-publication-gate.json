@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "status": "EXACT_TRANSACTION_GATE_EFFECTIVE_ONLY_ON_AUTHORIZED_PUBLICATION",
-  "revision": "Portfolio presentation R3.2",
-  "candidate_manifest_sha256": "f6f1f5da2703b8d89677de31d41e8ccc8ba1a603321fd8a8b34d677f1b9da49f",
-  "publication_transaction_id": "PORTFOLIO-PUB-R3.2-2026-12-08-P1",
+  "revision": "Portfolio presentation R3.3 bounded readability correction",
+  "candidate_manifest_sha256": "f0e5dbec5fffd48890f6d3f1f66037714f1415426c92f0067546ec03ec59b8aa",
+  "publication_transaction_id": "PORTFOLIO-PUB-R3.3-2026-12-09-C1",
   "exact_public_cutover_approved": true,
   "native_self_service_withdrawn": true,
   "download_content_review_complete": true,
@@ -12,5 +12,5 @@
   "private_execution_required_for_this_edition": false,
   "protection_residual": "PROT-RES-1 HIGH / OPEN / inherited",
   "nonblocking_copy_advisories": "E7-AUD-N1/N2 LOW / deferred / nonblocking",
-  "note": "Proposed exact transaction gate. These flags become effective only upon the separately authorized publication of this transaction. A private copy supplies no permission to update a public branch. E7/P1 and its historical acceptance remain unchanged."
+  "note": "Owner-authorized additive live readability correction bound to this exact complete candidate. Only the three page-local screen readability fixes and required source/build controls change. E7/P1, prior audit histories, financial qualifications, LOW/deferred N1/N2 and HIGH/OPEN/inherited PROT-RES-1 are retained. Independent live retest and owner live acceptance remain separate."
 }
