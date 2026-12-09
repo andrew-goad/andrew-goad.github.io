@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "status": "EXACT_TRANSACTION_GATE_EFFECTIVE_ONLY_ON_AUTHORIZED_PUBLICATION",
-  "revision": "Resume and entryway About R6; bounded owner-approved update",
-  "candidate_manifest_sha256": "400044c8f5920faa887b6ad44115b93f0f3a7d02a0ab9574ac5ed2368505c3d8",
-  "publication_transaction_id": "PORTFOLIO-RESUME-ABOUT-FORENSIC-2026-12-09-R6",
+  "revision": "Repository and release documentation alignment R1; bounded owner-authorized update",
+  "candidate_manifest_sha256": "bee01330b6c269c16f00f97d83ab0c32bd718d1e2762d737f88b4af735d57431",
+  "publication_transaction_id": "PORTFOLIO-REPOSITORY-RELEASE-ALIGNMENT-2026-12-09-R1",
   "exact_public_cutover_approved": true,
   "native_self_service_withdrawn": true,
   "download_content_review_complete": true,
@@ -12,12 +12,28 @@
   "private_execution_required_for_this_edition": false,
   "protection_residual": "PROT-RES-1 HIGH / OPEN / inherited",
   "nonblocking_copy_advisories": "E7-AUD-N1/N2 LOW / deferred / nonblocking",
-  "note": "Owner-authorized resume and About update. Three About paragraphs and two resume links change, with required checksum/gate metadata. The About summary includes the data-quality tool. All other root source, workflow, guards and public payloads remain exact. Separate Forensic README alignment preserves code, Pages and historical releases.",
+  "note": "Owner-authorized documentation alignment changes seven public Markdown files and required checksum/gate controls. Analytical source, recorded evidence, index/About, resume links and Forensic remain unchanged. Historical releases, tags, packages, original qualifications and protection boundaries retain their identities.",
   "prior_publication_binding": {
+    "schema": 1,
     "status": "EXACT_TRANSACTION_GATE_EFFECTIVE_ONLY_ON_AUTHORIZED_PUBLICATION",
-    "revision": "Portfolio presentation R3.3 bounded readability correction",
-    "candidate_manifest_sha256": "f0e5dbec5fffd48890f6d3f1f66037714f1415426c92f0067546ec03ec59b8aa",
-    "publication_transaction_id": "PORTFOLIO-PUB-R3.3-2026-12-09-C1",
-    "note": "Owner-authorized additive live readability correction bound to this exact complete candidate. Only the three page-local screen readability fixes and required source/build controls change. E7/P1, prior audit histories, financial qualifications, LOW/deferred N1/N2 and HIGH/OPEN/inherited PROT-RES-1 are retained. Independent live retest and owner live acceptance remain separate."
+    "revision": "Resume and entryway About R6; bounded owner-approved update",
+    "candidate_manifest_sha256": "400044c8f5920faa887b6ad44115b93f0f3a7d02a0ab9574ac5ed2368505c3d8",
+    "publication_transaction_id": "PORTFOLIO-RESUME-ABOUT-FORENSIC-2026-12-09-R6",
+    "exact_public_cutover_approved": true,
+    "native_self_service_withdrawn": true,
+    "download_content_review_complete": true,
+    "media_disclosure_review_complete": true,
+    "same_url_routing_plan_reviewed": true,
+    "private_execution_required_for_this_edition": false,
+    "protection_residual": "PROT-RES-1 HIGH / OPEN / inherited",
+    "nonblocking_copy_advisories": "E7-AUD-N1/N2 LOW / deferred / nonblocking",
+    "note": "Owner-authorized resume and About update. Three About paragraphs and two resume links change, with required checksum/gate metadata. The About summary includes the data-quality tool. All other root source, workflow, guards and public payloads remain exact. Separate Forensic README alignment preserves code, Pages and historical releases.",
+    "prior_publication_binding": {
+      "status": "EXACT_TRANSACTION_GATE_EFFECTIVE_ONLY_ON_AUTHORIZED_PUBLICATION",
+      "revision": "Portfolio presentation R3.3 bounded readability correction",
+      "candidate_manifest_sha256": "f0e5dbec5fffd48890f6d3f1f66037714f1415426c92f0067546ec03ec59b8aa",
+      "publication_transaction_id": "PORTFOLIO-PUB-R3.3-2026-12-09-C1",
+      "note": "Owner-authorized additive live readability correction bound to this exact complete candidate. Only the three page-local screen readability fixes and required source/build controls change. E7/P1, prior audit histories, financial qualifications, LOW/deferred N1/N2 and HIGH/OPEN/inherited PROT-RES-1 are retained. Independent live retest and owner live acceptance remain separate."
+    }
   }
 }

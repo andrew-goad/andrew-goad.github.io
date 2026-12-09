@@ -1,3 +1,7 @@
+**Publication-status clarification — December 9, 2026.** The original statement below records SP2 while it was a private review candidate. That preparation status is historical. The retained public packages have since been published, with their original filenames, bytes, checksums and qualification limits. The later Enterprise R3.2 presentation received a scoped independent publication-effectiveness PASS; that acceptance does not automatically extend to subsequent repository revisions or every implementation. Fresh licensed SAS qualification remains pending. Read the [current project README](README.md) for the public tools, recorded evidence and edition distinctions.
+
+## Original SP2 preparation statement
+
 # Enterprise SP2 public evidence edition
 
 This private review candidate contains the recorded browser experience, selected results and the generic reconciliation tools. It withholds native CDS engines, input reconstruction and campaign policy-reproduction programs. It has not been published or independently accepted.
