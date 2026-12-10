@@ -20,3 +20,57 @@ body.sps-cds main{max-width:1160px;margin-inline:auto;padding:32px 24px 64px}.sp
     padding-inline: 0;
   }
 }
+
+/* CDS header: compact project navigation aligned with the main content gutter. */
+@media screen {
+  .sps-cds .topnav.sps-shell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    max-width: 1160px;
+    margin-inline: auto;
+    padding: 15px 24px;
+  }
+  .sps-cds .topnav .sps-identity {
+    flex: 0 0 auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sps-cds .topnav .sps-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px 18px;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sps-cds .topnav .sps-identity > a,
+  .sps-cds .topnav .sps-nav a {
+    font: 600 14px/21px system-ui, sans-serif;
+    text-decoration: none;
+  }
+  .sps-cds .topnav .sps-nav a {
+    min-height: 0;
+    border-bottom: 2px solid transparent;
+  }
+  .sps-cds .topnav .sps-nav a[aria-current] {
+    border-bottom-color: var(--sps-link);
+  }
+}
+@media screen and (max-width: 650px) {
+  .sps-cds .topnav.sps-shell {
+    padding-inline: 16px;
+    gap: 8px 18px;
+  }
+  .sps-cds .topnav .sps-nav {
+    justify-content: flex-start;
+  }
+  .sps-cds .topnav .sps-nav a {
+    min-height: 44px;
+  }
+}

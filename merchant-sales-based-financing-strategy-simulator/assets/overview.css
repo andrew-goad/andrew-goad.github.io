@@ -57,3 +57,10 @@ dialog{border:1px solid #8c9b8c;max-width:96vw;width:max-content;padding:.6rem;b
 }
 
 @media(max-width:350px){.cover{padding-block:.7rem}.cover .eyebrow{font-size:.70rem;letter-spacing:.035em}.scope.inner{padding-block:.5rem}.lead{padding-block:.72rem}}
+
+/* Keep the overview identity on the same responsive grid as its hero title. */
+@media screen {
+  body.sps-present:has(> main#overview) > header.topnav {
+    padding-inline: max(clamp(1rem, 3.5vw, 3.5rem), calc((100% - 1380px) / 2));
+  }
+}
