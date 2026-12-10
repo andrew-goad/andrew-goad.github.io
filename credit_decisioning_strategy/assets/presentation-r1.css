@@ -11,3 +11,12 @@ body.sps-cds main{max-width:1160px;margin-inline:auto;padding:32px 24px 64px}.sp
  .sps-cds .ws-hero .ws-stat strong{color:var(--sps-deep)}
  .sps-cds .ws-hero .ws-stat strong span,.sps-cds .ws-hero .ws-stat>span{color:var(--sps-muted)}
 }
+
+/* CDS overview: main owns the page gutter; nested sections must not reapply viewport gutters. */
+@media screen {
+  .sps-cds #main-content > .cds-fixed-proof,
+  .sps-cds #main-content > #policy-ledger,
+  .sps-cds #main-content > .archive-context {
+    padding-inline: 0;
+  }
+}
