@@ -59,6 +59,9 @@ body.entryway-r1 :is(.guide p,.personal,.more-example-list p){font-size:1rem;lin
 body.entryway-r1 .footer{background:var(--sps-paper);color:var(--sps-ink);border-color:var(--sps-rule)}
 body.entryway-r1 .footer a{color:var(--sps-link)}
 @media(max-width:700px){
+ body.entryway-r1 .topbar .wrap{padding-block:6px;gap:8px}
+ body.entryway-r1 .topbar .topnav{gap:8px}
+ body.entryway-r1 .topbar .toplink:not([href="#projects"]){display:none}
  body.entryway-r1 .wrap{padding-inline:16px}
  body.entryway-r1 .brief-grid{padding-block:24px 28px}
  body.entryway-r1 .brief-hero h1{font-size:clamp(2.1rem,8vw,3rem)}
@@ -110,9 +113,12 @@ body.entryway-r1 .footer a{color:var(--sps-link)}
  body.entryway-r1 a{color:#111}
 }
 
-/* R2 rendered correction: the wrapped mobile header is taller than the inherited anchor offset. */
 @media screen and (max-width:700px){
- body.entryway-r1 [id]{scroll-margin-top:128px}
+ html:has(body.entryway-r1){scroll-padding-top:64px}
+ body.entryway-r1 [id]{scroll-margin-top:4px}
+}
+@media screen and (max-width:360px){
+ body.entryway-r1 .topbar .toplink[href="#projects"]{display:none}
 }
 
 /* R3.1 no-script fallback: keep both sections readable in separate grid rows. */

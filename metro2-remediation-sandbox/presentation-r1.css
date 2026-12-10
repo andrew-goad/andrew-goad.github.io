@@ -68,3 +68,42 @@ body.sps-present{background:var(--sps-paper);color:var(--sps-ink);font-size:16px
  .metro-fixed-case-print :is(.decision-months,.decision-followup){display:block}
  .metro-fixed-case-print .decision-months article{break-inside:avoid;margin-bottom:12px}
 }
+
+@media screen {
+  .sps-present .metro-primary .portfolio-shell-inner {
+    width: min(1160px, calc(100% - 3rem));
+    max-width: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 1.5rem;
+    padding: 0 !important;
+    min-height: 3.5rem;
+  }
+  .sps-present .metro-primary .portfolio-shell-row { padding: 0; min-height: 0; }
+  .sps-present:has(> main.evidence-path) .metro-primary .portfolio-shell-inner { max-width: 1000px !important; }
+  .metro-primary .portfolio-tabs .is-parent small { display: none; }
+  .sps-present:has(> main.evidence-path) > .plan-local-nav { width: min(1000px, calc(100% - 2rem)); padding-inline: 0; }
+  .sps-present .mast { background: var(--sps-soft); border-bottom: 1px solid var(--sps-rule); }
+  .sps-present .mast .opening h1 { max-width: 22ch; }
+  .sps-present .mast .actions { margin-bottom: .75rem; }
+  .sps-present #scale-study { padding-top: clamp(1.8rem, 4vw, 3rem); }
+  .treatment-summary { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+  .treatment-summary h2, .treatment-summary .eyebrow { margin-top: 0; }
+  .treatment-summary .study-counts thead { background: var(--sps-soft); }
+  .treatment-summary .study-counts th:first-child { padding-left: .6rem; }
+  #scale-study .plan-local-nav { padding-inline: 0; margin-top: .75rem; }
+}
+@media screen and (max-width: 760px) {
+  .sps-present .metro-primary .portfolio-shell-inner {
+    width: calc(100% - 2rem);
+    flex-direction: column;
+    align-items: stretch;
+    padding-block: .65rem .2rem !important;
+  }
+  .sps-present .metro-primary .portfolio-shell-row { justify-content: flex-start; }
+  .sps-present .metro-primary .portfolio-tabs { margin-top: .25rem !important; }
+  .sps-present .metro-primary ~ main .wrap { width: calc(100% - 2rem); padding-inline: 0; }
+  .sps-present:has(.metro-primary) main.wrap.evidence-path { padding-inline: 0; }
+  .treatment-summary { grid-template-columns: 1fr; gap: .7rem; }
+}

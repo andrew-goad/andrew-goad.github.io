@@ -38,3 +38,11 @@
 #selection-takeaway p:only-child, #selection-takeaway .shared-current { grid-column: 1 / -1; }
 #selection-takeaway .conditional-readout { display: block; margin-top: .35em; }
 #selection-definitions { max-width: 112ch; margin: .7rem 0 0; line-height: 1.45; font-size: .87rem; color: #375752; }
+
+@media screen {
+  body:has(> main.wrap.proof) > .topnav { padding-inline: max(4%, calc((100% - 1220px) / 2)); }
+}
+@media screen and (max-width: 700px) {
+  body:has(> main.wrap.proof) > .topnav { padding-inline: 1rem; }
+  main.wrap.proof { width: calc(100% - 2rem); }
+}
